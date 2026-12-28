@@ -1,4 +1,4 @@
-# Crafting
+# 制造（Crafting）
 
 > 实体 ID：`MelvorBase:Crafting` | 组件：`Action` | 配方数：173
 
@@ -6,321 +6,321 @@
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicButterflyKit` | Basic Butterfly Kit | 20 | 17 | 2.0 | 1 | Stick, 3× String, Glass Jar | Basic Butterfly Kit |  |
-| `MelvorBase:ReinforcedButterflyKit` | Reinforced Butterfly Kits | 55 | 56 | 2.0 | 2 | Stick, Rope, 2× Reinforced String, Glass Jar | Reinforced Butterfly Kit |  |
-| `MelvorBase:FortifiedButterflyKit` | Fortified Butterfly Kits | 85 | 119 | 2.0 | 3 | Stick, Rope, Fortified String, Glass Jar | Fortified Butterfly Kit |  |
+| `MelvorBase:BasicButterflyKit` | 基础捕蝶套组 | 20 | 17 | 2.0 | 1 | 木棒, 3× 线, 玻璃罐 | 基础捕蝶套组 |  |
+| `MelvorBase:ReinforcedButterflyKit` | 加固捕蝶套组 | 55 | 56 | 2.0 | 2 | 木棒, 绳索, 2× 加固的线, 玻璃罐 | 加固捕蝶套组 |  |
+| `MelvorBase:FortifiedButterflyKit` | 强化捕蝶套组 | 85 | 119 | 2.0 | 3 | 木棒, 绳索, 强化的线, 玻璃罐 | 强化捕蝶套组 |  |
 
 ## CraftingBlackOpalJewellery
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:SilverBlackOpalAmulet` | Silver Black Opal Amulet | 75 | 288 | 2.0 | 6 | 2× Silver Bar, Black Opal | Silver Black Opal Amulet |  |
-| `MelvorBase:SilverBlackOpalRing` | Silver Black Opal Ring | 75 | 267 | 2.0 | 6 | Silver Bar, Black Opal | Silver Black Opal Ring |  |
-| `MelvorBase:GoldBlackOpalAmulet` | Gold Black Opal Amulet | 86 | 358 | 2.0 | 7 | 2× Gold Bar, Black Opal | Gold Black Opal Amulet |  |
-| `MelvorBase:GoldBlackOpalRing` | Gold Black Opal Ring | 86 | 333 | 2.0 | 7 | Gold Bar, Black Opal | Gold Black Opal Ring |  |
+| `MelvorBase:SilverBlackOpalRing` | 黑蛋白石银戒指 | 75 | 267 | 2.0 | 6 | 银锭, 黑蛋白石 | 黑蛋白石银戒指 |  |
+| `MelvorBase:SilverBlackOpalAmulet` | 黑蛋白石银护符 | 75 | 288 | 2.0 | 6 | 2× 银锭, 黑蛋白石 | 黑蛋白石银护符 |  |
+| `MelvorBase:GoldBlackOpalRing` | 黑蛋白石金戒指 | 86 | 333 | 2.0 | 7 | 金锭, 黑蛋白石 | 黑蛋白石金戒指 |  |
+| `MelvorBase:GoldBlackOpalAmulet` | 黑蛋白石金护符 | 86 | 358 | 2.0 | 7 | 2× 金锭, 黑蛋白石 | 黑蛋白石金护符 |  |
 
 ## CraftingCaribouLeatherGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:CaribouLeatherVambraces` | Caribou Leather Vambraces | 85 | 238 | 2.0 | 9 | Caribou Leather | Caribou Leather Vambraces |  |
-| `MelvorBase:CaribouLeatherBoots` | Caribou Leather Boots | 87 | 229 | 2.0 | 9 | Caribou Leather | Caribou Leather Boots |  |
-| `MelvorBase:CaribouLeatherCowl` | Caribou Leather Cowl | 89 | 311 | 2.0 | 10 | 2× Caribou Leather | Caribou Leather Cowl |  |
-| `MelvorBase:CaribouLeatherShield` | Caribou Leather Shield | 91 | 332 | 2.0 | 10 | 2× Caribou Leather | Caribou Leather Shield |  |
-| `MelvorBase:CaribouLeatherChaps` | Caribou Leather Chaps | 93 | 419 | 2.0 | 11 | 3× Caribou Leather | Caribou Leather Chaps |  |
-| `MelvorBase:CaribouLeatherBody` | Caribou Leather Body | 95 | 522 | 2.0 | 12 | 4× Caribou Leather | Caribou Leather Body |  |
+| `MelvorBase:CaribouLeatherVambraces` | 驯鹿皮革护腕 | 85 | 238 | 2.0 | 9 | 驯鹿皮革 | 驯鹿皮革护腕 |  |
+| `MelvorBase:CaribouLeatherBoots` | 驯鹿皮革靴 | 87 | 229 | 2.0 | 9 | 驯鹿皮革 | 驯鹿皮革靴 |  |
+| `MelvorBase:CaribouLeatherCowl` | 驯鹿皮革兜帽 | 89 | 311 | 2.0 | 10 | 2× 驯鹿皮革 | 驯鹿皮革兜帽 |  |
+| `MelvorBase:CaribouLeatherShield` | 驯鹿皮革盾牌 | 91 | 332 | 2.0 | 10 | 2× 驯鹿皮革 | 驯鹿皮革盾牌 |  |
+| `MelvorBase:CaribouLeatherChaps` | 驯鹿皮革长裤 | 93 | 419 | 2.0 | 11 | 3× 驯鹿皮革 | 驯鹿皮革长裤 |  |
+| `MelvorBase:CaribouLeatherBody` | 驯鹿皮革背心 | 95 | 522 | 2.0 | 12 | 4× 驯鹿皮革 | 驯鹿皮革背心 |  |
 
 ## CraftingChainmailGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:ChainmailVambraces` | Chainmail Vambraces | 35 | 52 | 2.0 | 5 | 5× Leather, Steel Bar | Chainmail Vambraces |  |
-| `MelvorBase:ChainmailBoots` | Chainmail Boots | 37 | 55 | 2.0 | 5 | 5× Leather, Steel Bar | Chainmail Boots |  |
-| `MelvorBase:ChainmailCowl` | Chainmail Cowl | 39 | 78 | 2.0 | 6 | 6× Leather, 2× Steel Bar | Chainmail Cowl |  |
-| `MelvorBase:ChainmailShield` | Chainmail Shield | 41 | 93 | 2.0 | 6 | 6× Leather, 2× Steel Bar | Chainmail Shield |  |
-| `MelvorBase:ChainmailChaps` | Chainmail Chaps | 43 | 119 | 2.0 | 7 | 7× Leather, 3× Steel Bar | Chainmail Chaps |  |
-| `MelvorBase:ChainmailBody` | Chainmail Body | 45 | 154 | 2.0 | 8 | 8× Leather, 4× Steel Bar | Chainmail Body |  |
+| `MelvorBase:ChainmailVambraces` | 锁子甲护腕 | 35 | 52 | 2.0 | 5 | 5× 皮革, 钢锭 | 锁子甲护腕 |  |
+| `MelvorBase:ChainmailBoots` | 锁子甲靴 | 37 | 55 | 2.0 | 5 | 5× 皮革, 钢锭 | 锁子甲靴 |  |
+| `MelvorBase:ChainmailCowl` | 锁子甲兜帽 | 39 | 78 | 2.0 | 6 | 6× 皮革, 2× 钢锭 | 锁子甲兜帽 |  |
+| `MelvorBase:ChainmailShield` | 锁子甲盾牌 | 41 | 93 | 2.0 | 6 | 6× 皮革, 2× 钢锭 | 锁子甲盾牌 |  |
+| `MelvorBase:ChainmailChaps` | 锁子甲长裤 | 43 | 119 | 2.0 | 7 | 7× 皮革, 3× 钢锭 | 锁子甲长裤 |  |
+| `MelvorBase:ChainmailBody` | 锁子甲背心 | 45 | 154 | 2.0 | 8 | 8× 皮革, 4× 钢锭 | 锁子甲背心 |  |
 
 ## CraftingDiamondJewellery
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AstralSilverDiamondAmulet` | Astral Silver Diamond Amulet | 90 | 299 | 2.0 | 7 | 2× Silver Bar, Diamond, Stardust | Astral Silver Diamond Amulet |  |
-| `MelvorBase:AstralSilverDiamondRing` | Astral Silver Diamond Ring | 90 | 271 | 2.0 | 7 | Silver Bar, Diamond, Stardust | Astral Silver Diamond Ring |  |
-| `MelvorBase:SilverDiamondAmulet` | Silver Diamond Amulet | 90 | 254 | 2.0 | 7 | 2× Silver Bar, Diamond | Silver Diamond Amulet |  |
-| `MelvorBase:SilverDiamondRing` | Silver Diamond Ring | 90 | 228 | 2.0 | 7 | Silver Bar, Diamond | Silver Diamond Ring |  |
-| `MelvorBase:AstralGoldDiamondAmulet` | Astral Gold Diamond Amulet | 92 | 305 | 2.0 | 7 | 2× Gold Bar, Diamond, Stardust | Astral Gold Diamond Amulet |  |
-| `MelvorBase:AstralGoldDiamondRing` | Astral Gold Diamond Ring | 92 | 275 | 2.0 | 7 | Gold Bar, Diamond, Stardust | Astral Gold Diamond Ring |  |
-| `MelvorBase:GoldDiamondAmulet` | Gold Diamond Amulet | 92 | 259 | 2.0 | 7 | 2× Gold Bar, Diamond | Gold Diamond Amulet |  |
-| `MelvorBase:GoldDiamondRing` | Gold Diamond Ring | 92 | 231 | 2.0 | 7 | Gold Bar, Diamond | Gold Diamond Ring |  |
+| `MelvorBase:AstralSilverDiamondRing` | 钻石星象银戒指 | 90 | 271 | 2.0 | 7 | 银锭, 钻石, 星尘 | 钻石星象银戒指 |  |
+| `MelvorBase:AstralSilverDiamondAmulet` | 钻石星象银护符 | 90 | 299 | 2.0 | 7 | 2× 银锭, 钻石, 星尘 | 钻石星象银护符 |  |
+| `MelvorBase:SilverDiamondRing` | 钻石银戒指 | 90 | 228 | 2.0 | 7 | 银锭, 钻石 | 钻石银戒指 |  |
+| `MelvorBase:SilverDiamondAmulet` | 钻石银护符 | 90 | 254 | 2.0 | 7 | 2× 银锭, 钻石 | 钻石银护符 |  |
+| `MelvorBase:AstralGoldDiamondRing` | 钻石星象金戒指 | 92 | 275 | 2.0 | 7 | 金锭, 钻石, 星尘 | 钻石星象金戒指 |  |
+| `MelvorBase:AstralGoldDiamondAmulet` | 钻石星象金护符 | 92 | 305 | 2.0 | 7 | 2× 金锭, 钻石, 星尘 | 钻石星象金护符 |  |
+| `MelvorBase:GoldDiamondRing` | 钻石金戒指 | 92 | 231 | 2.0 | 7 | 金锭, 钻石 | 钻石金戒指 |  |
+| `MelvorBase:GoldDiamondAmulet` | 钻石金护符 | 92 | 259 | 2.0 | 7 | 2× 金锭, 钻石 | 钻石金护符 |  |
 
 ## CraftingElkLeatherGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:ElkLeatherVambraces` | Elk Leather Vambraces | 55 | 85 | 2.0 | 6 | Elk Leather | Elk Leather Vambraces |  |
-| `MelvorBase:ElkLeatherBoots` | Elk Leather Boots | 57 | 89 | 2.0 | 6 | Elk Leather | Elk Leather Boots |  |
-| `MelvorBase:ElkLeatherCowl` | Elk Leather Cowl | 59 | 127 | 2.0 | 7 | 2× Elk Leather | Elk Leather Cowl |  |
-| `MelvorBase:ElkLeatherShield` | Elk Leather Shield | 61 | 146 | 2.0 | 7 | 2× Elk Leather | Elk Leather Shield |  |
-| `MelvorBase:ElkLeatherChaps` | Elk Leather Chaps | 63 | 190 | 2.0 | 8 | 3× Elk Leather | Elk Leather Chaps |  |
-| `MelvorBase:ElkLeatherBody` | Elk Leather Body | 65 | 255 | 2.0 | 9 | 4× Elk Leather | Elk Leather Body |  |
+| `MelvorBase:ElkLeatherVambraces` | 马鹿皮革护腕 | 55 | 85 | 2.0 | 6 | 马鹿皮革 | 马鹿皮革护腕 |  |
+| `MelvorBase:ElkLeatherBoots` | 马鹿皮革靴 | 57 | 89 | 2.0 | 6 | 马鹿皮革 | 马鹿皮革靴 |  |
+| `MelvorBase:ElkLeatherCowl` | 马鹿皮革兜帽 | 59 | 127 | 2.0 | 7 | 2× 马鹿皮革 | 马鹿皮革兜帽 |  |
+| `MelvorBase:ElkLeatherShield` | 马鹿皮革盾牌 | 61 | 146 | 2.0 | 7 | 2× 马鹿皮革 | 马鹿皮革盾牌 |  |
+| `MelvorBase:ElkLeatherChaps` | 马鹿皮革长裤 | 63 | 190 | 2.0 | 8 | 3× 马鹿皮革 | 马鹿皮革长裤 |  |
+| `MelvorBase:ElkLeatherBody` | 马鹿皮革背心 | 65 | 255 | 2.0 | 9 | 4× 马鹿皮革 | 马鹿皮革背心 |  |
 
 ## CraftingEmeraldJewellery
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AstralSilverEmeraldAmulet` | Astral Silver Emerald Amulet | 65 | 198 | 2.0 | 6 | 2× Silver Bar, Emerald, Stardust | Astral Silver Emerald Amulet |  |
-| `MelvorBase:AstralSilverEmeraldRing` | Astral Silver Emerald Ring | 65 | 178 | 2.0 | 6 | Silver Bar, Emerald, Stardust | Astral Silver Emerald Ring |  |
-| `MelvorBase:SilverEmeraldAmulet` | Silver Emerald Amulet | 65 | 166 | 2.0 | 6 | 2× Silver Bar, Emerald | Silver Emerald Amulet |  |
-| `MelvorBase:SilverEmeraldRing` | Silver Emerald Ring | 65 | 148 | 2.0 | 6 | Silver Bar, Emerald | Silver Emerald Ring |  |
-| `MelvorBase:AstralGoldEmeraldAmulet` | Astral Gold Emerald Amulet | 78 | 233 | 2.0 | 6 | 2× Gold Bar, Emerald, Stardust | Astral Gold Emerald Amulet |  |
-| `MelvorBase:AstralGoldEmeraldRing` | Astral Gold Emerald Ring | 78 | 208 | 2.0 | 6 | Gold Bar, Emerald, Stardust | Astral Gold Emerald Ring |  |
-| `MelvorBase:GoldEmeraldAmulet` | Gold Emerald Amulet | 78 | 196 | 2.0 | 6 | 2× Gold Bar, Emerald | Gold Emerald Amulet |  |
-| `MelvorBase:GoldEmeraldRing` | Gold Emerald Ring | 78 | 173 | 2.0 | 6 | Gold Bar, Emerald | Gold Emerald Ring |  |
+| `MelvorBase:AstralSilverEmeraldRing` | 绿宝石星象银戒指 | 65 | 178 | 2.0 | 6 | 银锭, 绿宝石, 星尘 | 绿宝石星象银戒指 |  |
+| `MelvorBase:AstralSilverEmeraldAmulet` | 绿宝石星象银护符 | 65 | 198 | 2.0 | 6 | 2× 银锭, 绿宝石, 星尘 | 绿宝石星象银护符 |  |
+| `MelvorBase:SilverEmeraldRing` | 绿宝石银戒指 | 65 | 148 | 2.0 | 6 | 银锭, 绿宝石 | 绿宝石银戒指 |  |
+| `MelvorBase:SilverEmeraldAmulet` | 绿宝石银护符 | 65 | 166 | 2.0 | 6 | 2× 银锭, 绿宝石 | 绿宝石银护符 |  |
+| `MelvorBase:AstralGoldEmeraldRing` | 绿宝石星象金戒指 | 78 | 208 | 2.0 | 6 | 金锭, 绿宝石, 星尘 | 绿宝石星象金戒指 |  |
+| `MelvorBase:AstralGoldEmeraldAmulet` | 绿宝石星象金护符 | 78 | 233 | 2.0 | 6 | 2× 金锭, 绿宝石, 星尘 | 绿宝石星象金护符 |  |
+| `MelvorBase:GoldEmeraldRing` | 绿宝石金戒指 | 78 | 173 | 2.0 | 6 | 金锭, 绿宝石 | 绿宝石金戒指 |  |
+| `MelvorBase:GoldEmeraldAmulet` | 绿宝石金护符 | 78 | 196 | 2.0 | 6 | 2× 金锭, 绿宝石 | 绿宝石金护符 |  |
 
 ## CraftingGems
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:Topaz` | Topaz | 12 | 5 | 2.0 | 1 | Uncut Topaz | Topaz |  |
-| `MelvorBase:Sapphire` | Sapphire | 32 | 10 | 2.0 | 1 | Uncut Sapphire | Sapphire |  |
-| `MelvorBase:Ruby` | Ruby | 47 | 18 | 2.0 | 1 | Uncut Ruby | Ruby |  |
-| `MelvorBase:Emerald` | Emerald | 65 | 36 | 2.0 | 1 | Uncut Emerald | Emerald |  |
-| `MelvorBase:Diamond` | Diamond | 90 | 59 | 2.0 | 1 | Uncut Diamond | Diamond |  |
-| `MelvorBase:Jadestone` | Jadestone | 97 | 88 | 2.0 | 1 | Uncut Jadestone | Jadestone |  |
+| `MelvorBase:Topaz` | 黄宝石 | 12 | 5 | 2.0 | 1 | 未加工的黄宝石 | 黄宝石 |  |
+| `MelvorBase:Sapphire` | 蓝宝石 | 32 | 10 | 2.0 | 1 | 未加工的蓝宝石 | 蓝宝石 |  |
+| `MelvorBase:Ruby` | 红宝石 | 47 | 18 | 2.0 | 1 | 未加工的红宝石 | 红宝石 |  |
+| `MelvorBase:Emerald` | 绿宝石 | 65 | 36 | 2.0 | 1 | 未加工的绿宝石 | 绿宝石 |  |
+| `MelvorBase:Diamond` | 钻石 | 90 | 59 | 2.0 | 1 | 未加工的钻石 | 钻石 |  |
+| `MelvorBase:Jadestone` | 翡翠 | 97 | 88 | 2.0 | 1 | 未加工的翡翠 | 翡翠 |  |
 
 ## CraftingGlass
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:UnpoweredOrb` | Unpowered Orb | 5 | 6 | 2.0 | 1 | 3× Molten Glass | Unpowered Orb |  |
-| `MelvorBase:EmptyVial` | Pack of Vials | 10 | 7 | 2.0 | 2 | 2× Molten Glass | 20× Pack of Vials |  |
-| `MelvorBase:GlassJar` | Glass Jar | 20 | 8 | 2.0 | 1 | 2× Molten Glass | Glass Jar |  |
-| `MelvorBase:EmptyLantern` | Empty Lantern | 30 | 23 | 2.0 | 1 | 5× Molten Glass | 8× Empty Lantern |  |
+| `MelvorBase:UnpoweredOrb` | 无动力球体 | 5 | 6 | 2.0 | 1 | 3× 熔融玻璃 | 无动力球体 |  |
+| `MelvorBase:EmptyVial` | 药瓶包 | 10 | 7 | 2.0 | 2 | 2× 熔融玻璃 | 20× 药瓶包 |  |
+| `MelvorBase:GlassJar` | 玻璃罐 | 20 | 8 | 2.0 | 1 | 2× 熔融玻璃 | 玻璃罐 |  |
+| `MelvorBase:EmptyLantern` | 空提灯 | 30 | 23 | 2.0 | 1 | 5× 熔融玻璃 | 8× 空提灯 |  |
 
 ## CraftingHardElkLeatherGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:HardElkLeatherVambraces` | Hard Elk Leather Vambraces | 65 | 215 | 2.0 | 7 | 4× Elk Leather | Hard Elk Leather Vambraces |  |
-| `MelvorBase:HardElkLeatherBoots` | Hard Elk Leather Boots | 67 | 218 | 2.0 | 7 | 4× Elk Leather | Hard Elk Leather Boots |  |
-| `MelvorBase:HardElkLeatherCowl` | Hard Elk Leather Cowl | 69 | 266 | 2.0 | 8 | 5× Elk Leather | Hard Elk Leather Cowl |  |
-| `MelvorBase:HardElkLeatherShield` | Hard Elk Leather Shield | 71 | 285 | 2.0 | 8 | 5× Elk Leather | Hard Elk Leather Shield |  |
-| `MelvorBase:HardElkLeatherChaps` | Hard Elk Leather Chaps | 73 | 336 | 2.0 | 9 | 6× Elk Leather | Hard Elk Leather Chaps |  |
-| `MelvorBase:HardElkLeatherBody` | Hard Elk Leather Body | 75 | 405 | 2.0 | 10 | 7× Elk Leather | Hard Elk Leather Body |  |
+| `MelvorBase:HardElkLeatherVambraces` | 硬质马鹿皮革护腕 | 65 | 215 | 2.0 | 7 | 4× 马鹿皮革 | 硬质马鹿皮革护腕 |  |
+| `MelvorBase:HardElkLeatherBoots` | 硬质马鹿皮革靴 | 67 | 218 | 2.0 | 7 | 4× 马鹿皮革 | 硬质马鹿皮革靴 |  |
+| `MelvorBase:HardElkLeatherCowl` | 硬质马鹿皮革兜帽 | 69 | 266 | 2.0 | 8 | 5× 马鹿皮革 | 硬质马鹿皮革兜帽 |  |
+| `MelvorBase:HardElkLeatherShield` | 硬质马鹿皮革盾牌 | 71 | 285 | 2.0 | 8 | 5× 马鹿皮革 | 硬质马鹿皮革盾牌 |  |
+| `MelvorBase:HardElkLeatherChaps` | 硬质马鹿皮革长裤 | 73 | 336 | 2.0 | 9 | 6× 马鹿皮革 | 硬质马鹿皮革长裤 |  |
+| `MelvorBase:HardElkLeatherBody` | 硬质马鹿皮革背心 | 75 | 405 | 2.0 | 10 | 7× 马鹿皮革 | 硬质马鹿皮革背心 |  |
 
 ## CraftingHardLeatherGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:HardLeatherVambraces` | Hard Leather Vambraces | 15 | 18 | 2.0 | 3 | 4× Leather | Hard Leather Vambraces |  |
-| `MelvorBase:HardLeatherBoots` | Hard Leather Boots | 16 | 18 | 2.0 | 3 | 4× Leather | Hard Leather Boots |  |
-| `MelvorBase:HardLeatherCowl` | Hard Leather Cowl | 17 | 25 | 2.0 | 4 | 5× Leather | Hard Leather Cowl |  |
-| `MelvorBase:HardLeatherShield` | Hard Leather Shield | 18 | 26 | 2.0 | 4 | 5× Leather | Hard Leather Shield |  |
-| `MelvorBase:HardLeatherChaps` | Hard Leather Chaps | 20 | 39 | 2.0 | 5 | 6× Leather | Hard Leather Chaps |  |
-| `MelvorBase:HardLeatherBody` | Hard Leather Body | 22 | 48 | 2.0 | 6 | 7× Leather | Hard Leather Body |  |
+| `MelvorBase:HardLeatherVambraces` | 硬质皮革护腕 | 15 | 18 | 2.0 | 3 | 4× 皮革 | 硬质皮革护腕 |  |
+| `MelvorBase:HardLeatherBoots` | 硬质皮革靴 | 16 | 18 | 2.0 | 3 | 4× 皮革 | 硬质皮革靴 |  |
+| `MelvorBase:HardLeatherCowl` | 硬质皮革兜帽 | 17 | 25 | 2.0 | 4 | 5× 皮革 | 硬质皮革兜帽 |  |
+| `MelvorBase:HardLeatherShield` | 硬质皮革盾牌 | 18 | 26 | 2.0 | 4 | 5× 皮革 | 硬质皮革盾牌 |  |
+| `MelvorBase:HardLeatherChaps` | 硬质皮革长裤 | 20 | 39 | 2.0 | 5 | 6× 皮革 | 硬质皮革长裤 |  |
+| `MelvorBase:HardLeatherBody` | 硬质皮革背心 | 22 | 48 | 2.0 | 6 | 7× 皮革 | 硬质皮革背心 |  |
 
 ## CraftingJadestoneJewellery
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AstralSilverJadestoneAmulet` | Astral Silver Jadestone Amulet | 97 | 352 | 2.0 | 8 | 2× Silver Bar, Jadestone, Stardust | Astral Silver Jadestone Amulet |  |
-| `MelvorBase:AstralSilverJadestoneRing` | Astral Silver Jadestone Ring | 97 | 321 | 2.0 | 8 | Silver Bar, Jadestone, Stardust | Astral Silver Jadestone Ring |  |
-| `MelvorBase:SilverJadestoneAmulet` | Silver Jadestone Amulet | 97 | 301 | 2.0 | 8 | 2× Silver Bar, Jadestone | Silver Jadestone Amulet |  |
-| `MelvorBase:SilverJadestoneRing` | Silver Jadestone Ring | 97 | 272 | 2.0 | 8 | Silver Bar, Jadestone | Silver Jadestone Ring |  |
-| `MelvorBase:AstralGoldJadestoneAmulet` | Astral Gold Jadestone Amulet | 98 | 362 | 2.0 | 8 | 2× Gold Bar, Jadestone, Stardust | Astral Gold Jadestone Amulet |  |
-| `MelvorBase:AstralGoldJadestoneRing` | Astral Gold Jadestone Ring | 98 | 329 | 2.0 | 8 | Gold Bar, Jadestone, Stardust | Astral Gold Jadestone Ring |  |
-| `MelvorBase:GoldJadestoneAmulet` | Gold Jadestone Amulet | 98 | 310 | 2.0 | 8 | 2× Gold Bar, Jadestone | Gold Jadestone Amulet |  |
-| `MelvorBase:GoldJadestoneRing` | Gold Jadestone Ring | 98 | 279 | 2.0 | 8 | Gold Bar, Jadestone | Gold Jadestone Ring |  |
+| `MelvorBase:AstralSilverJadestoneRing` | 翡翠星象银戒指 | 97 | 321 | 2.0 | 8 | 银锭, 翡翠, 星尘 | 翡翠星象银戒指 |  |
+| `MelvorBase:AstralSilverJadestoneAmulet` | 翡翠星象银护符 | 97 | 352 | 2.0 | 8 | 2× 银锭, 翡翠, 星尘 | 翡翠星象银护符 |  |
+| `MelvorBase:SilverJadestoneRing` | 翡翠银戒指 | 97 | 272 | 2.0 | 8 | 银锭, 翡翠 | 翡翠银戒指 |  |
+| `MelvorBase:SilverJadestoneAmulet` | 翡翠银护符 | 97 | 301 | 2.0 | 8 | 2× 银锭, 翡翠 | 翡翠银护符 |  |
+| `MelvorBase:AstralGoldJadestoneRing` | 翡翠星象金戒指 | 98 | 329 | 2.0 | 8 | 金锭, 翡翠, 星尘 | 翡翠星象金戒指 |  |
+| `MelvorBase:AstralGoldJadestoneAmulet` | 翡翠星象金护符 | 98 | 362 | 2.0 | 8 | 2× 金锭, 翡翠, 星尘 | 翡翠星象金护符 |  |
+| `MelvorBase:GoldJadestoneRing` | 翡翠金戒指 | 98 | 279 | 2.0 | 8 | 金锭, 翡翠 | 翡翠金戒指 |  |
+| `MelvorBase:GoldJadestoneAmulet` | 翡翠金护符 | 98 | 310 | 2.0 | 8 | 2× 金锭, 翡翠 | 翡翠金护符 |  |
 
 ## CraftingLeatherGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:LeatherVambraces` | Leather Vambraces | 1 | 5 | 2.0 | 2 | Leather | Leather Vambraces |  |
-| `MelvorBase:LeatherBoots` | Leather Boots | 3 | 6 | 2.0 | 2 | Leather | Leather Boots |  |
-| `MelvorBase:LeatherCowl` | Leather Cowl | 5 | 10 | 2.0 | 3 | 2× Leather | Leather Cowl |  |
-| `MelvorBase:LeatherShield` | Leather Shield | 7 | 11 | 2.0 | 3 | 2× Leather | Leather Shield |  |
-| `MelvorBase:LeatherChaps` | Leather Chaps | 9 | 15 | 2.0 | 4 | 3× Leather | Leather Chaps |  |
-| `MelvorBase:LeatherBody` | Leather Body | 11 | 22 | 2.0 | 5 | 4× Leather | Leather Body |  |
+| `MelvorBase:LeatherVambraces` | 皮革护腕 | 1 | 5 | 2.0 | 2 | 皮革 | 皮革护腕 |  |
+| `MelvorBase:LeatherBoots` | 皮革靴 | 3 | 6 | 2.0 | 2 | 皮革 | 皮革靴 |  |
+| `MelvorBase:LeatherCowl` | 皮革兜帽 | 5 | 10 | 2.0 | 3 | 2× 皮革 | 皮革兜帽 |  |
+| `MelvorBase:LeatherShield` | 皮革盾牌 | 7 | 11 | 2.0 | 3 | 2× 皮革 | 皮革盾牌 |  |
+| `MelvorBase:LeatherChaps` | 皮革长裤 | 9 | 15 | 2.0 | 4 | 3× 皮革 | 皮革长裤 |  |
+| `MelvorBase:LeatherBody` | 皮革背心 | 11 | 22 | 2.0 | 5 | 4× 皮革 | 皮革背心 |  |
 
 ## CraftingRubyJewellery
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AstralSilverRubyAmulet` | Astral Silver Ruby Amulet | 47 | 100 | 2.0 | 5 | 2× Silver Bar, Ruby, Stardust | Astral Silver Ruby Amulet |  |
-| `MelvorBase:AstralSilverRubyRing` | Astral Silver Ruby Ring | 47 | 88 | 2.0 | 5 | Silver Bar, Ruby, Stardust | Astral Silver Ruby Ring |  |
-| `MelvorBase:SilverRubyAmulet` | Silver Ruby Amulet | 47 | 83 | 2.0 | 5 | 2× Silver Bar, Ruby | Silver Ruby Amulet |  |
-| `MelvorBase:SilverRubyRing` | Silver Ruby Ring | 47 | 72 | 2.0 | 5 | Silver Bar, Ruby | Silver Ruby Ring |  |
-| `MelvorBase:AstralGoldRubyAmulet` | Astral Gold Ruby Amulet | 58 | 139 | 2.0 | 5 | 2× Gold Bar, Ruby, Stardust | Astral Gold Ruby Amulet |  |
-| `MelvorBase:AstralGoldRubyRing` | Astral Gold Ruby Ring | 58 | 123 | 2.0 | 5 | Gold Bar, Ruby, Stardust | Astral Gold Ruby Ring |  |
-| `MelvorBase:GoldRubyAmulet` | Gold Ruby Amulet | 58 | 116 | 2.0 | 5 | 2× Gold Bar, Ruby | Gold Ruby Amulet |  |
-| `MelvorBase:GoldRubyRing` | Gold Ruby Ring | 58 | 100 | 2.0 | 5 | Gold Bar, Ruby | Gold Ruby Ring |  |
+| `MelvorBase:AstralSilverRubyRing` | 红宝石星象银戒指 | 47 | 88 | 2.0 | 5 | 银锭, 红宝石, 星尘 | 红宝石星象银戒指 |  |
+| `MelvorBase:AstralSilverRubyAmulet` | 红宝石星象银护符 | 47 | 100 | 2.0 | 5 | 2× 银锭, 红宝石, 星尘 | 红宝石星象银护符 |  |
+| `MelvorBase:SilverRubyRing` | 红宝石银戒指 | 47 | 72 | 2.0 | 5 | 银锭, 红宝石 | 红宝石银戒指 |  |
+| `MelvorBase:SilverRubyAmulet` | 红宝石银护符 | 47 | 83 | 2.0 | 5 | 2× 银锭, 红宝石 | 红宝石银护符 |  |
+| `MelvorBase:AstralGoldRubyRing` | 红宝石星象金戒指 | 58 | 123 | 2.0 | 5 | 金锭, 红宝石, 星尘 | 红宝石星象金戒指 |  |
+| `MelvorBase:AstralGoldRubyAmulet` | 红宝石星象金护符 | 58 | 139 | 2.0 | 5 | 2× 金锭, 红宝石, 星尘 | 红宝石星象金护符 |  |
+| `MelvorBase:GoldRubyRing` | 红宝石金戒指 | 58 | 100 | 2.0 | 5 | 金锭, 红宝石 | 红宝石金戒指 |  |
+| `MelvorBase:GoldRubyAmulet` | 红宝石金护符 | 58 | 116 | 2.0 | 5 | 2× 金锭, 红宝石 | 红宝石金护符 |  |
 
 ## CraftingSapphireJewellery
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AstralSilverSapphireAmulet` | Astral Silver Sapphire Amulet | 32 | 56 | 2.0 | 4 | 2× Silver Bar, Sapphire, Stardust | Astral Silver Sapphire Amulet |  |
-| `MelvorBase:AstralSilverSapphireRing` | Astral Silver Sapphire Ring | 32 | 49 | 2.0 | 4 | Silver Bar, Sapphire, Stardust | Astral Silver Sapphire Ring |  |
-| `MelvorBase:SilverSapphireAmulet` | Silver Sapphire Amulet | 32 | 46 | 2.0 | 4 | 2× Silver Bar, Sapphire | Silver Sapphire Amulet |  |
-| `MelvorBase:SilverSapphireRing` | Silver Sapphire Ring | 32 | 39 | 2.0 | 4 | Silver Bar, Sapphire | Silver Sapphire Ring |  |
-| `MelvorBase:AstralGoldSapphireAmulet` | Astral Gold Sapphire Amulet | 48 | 92 | 2.0 | 4 | 2× Gold Bar, Sapphire, Stardust | Astral Gold Sapphire Amulet |  |
-| `MelvorBase:AstralGoldSapphireRing` | Astral Gold Sapphire Ring | 48 | 79 | 2.0 | 4 | Gold Bar, Sapphire, Stardust | Astral Gold Sapphire Ring |  |
-| `MelvorBase:GoldSapphireAmulet` | Gold Sapphire Amulet | 48 | 75 | 2.0 | 4 | 2× Gold Bar, Sapphire | Gold Sapphire Amulet |  |
-| `MelvorBase:GoldSapphireRing` | Gold Sapphire Ring | 48 | 64 | 2.0 | 4 | Gold Bar, Sapphire | Gold Sapphire Ring |  |
+| `MelvorBase:AstralSilverSapphireRing` | 蓝宝石星象银戒指 | 32 | 49 | 2.0 | 4 | 银锭, 蓝宝石, 星尘 | 蓝宝石星象银戒指 |  |
+| `MelvorBase:AstralSilverSapphireAmulet` | 蓝宝石星象银护符 | 32 | 56 | 2.0 | 4 | 2× 银锭, 蓝宝石, 星尘 | 蓝宝石星象银护符 |  |
+| `MelvorBase:SilverSapphireRing` | 蓝宝石银戒指 | 32 | 39 | 2.0 | 4 | 银锭, 蓝宝石 | 蓝宝石银戒指 |  |
+| `MelvorBase:SilverSapphireAmulet` | 蓝宝石银护符 | 32 | 46 | 2.0 | 4 | 2× 银锭, 蓝宝石 | 蓝宝石银护符 |  |
+| `MelvorBase:AstralGoldSapphireRing` | 蓝宝石星象金戒指 | 48 | 79 | 2.0 | 4 | 金锭, 蓝宝石, 星尘 | 蓝宝石星象金戒指 |  |
+| `MelvorBase:AstralGoldSapphireAmulet` | 蓝宝石星象金护符 | 48 | 92 | 2.0 | 4 | 2× 金锭, 蓝宝石, 星尘 | 蓝宝石星象金护符 |  |
+| `MelvorBase:GoldSapphireRing` | 蓝宝石金戒指 | 48 | 64 | 2.0 | 4 | 金锭, 蓝宝石 | 蓝宝石金戒指 |  |
+| `MelvorBase:GoldSapphireAmulet` | 蓝宝石金护符 | 48 | 75 | 2.0 | 4 | 2× 金锭, 蓝宝石 | 蓝宝石金护符 |  |
 
 ## CraftingStringFibres
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:Bowstring` | Bowstring | 1 | 2 | 2.0 | 1 | Flax | Bowstring |  |
-| `MelvorBase:String` | String | 3 | 1 | 2.0 | 1 | Flax | 3× String |  |
-| `MelvorBase:Rope` | Rope | 23 | 3 | 2.0 | 1 | 2× Wool | 3× Rope |  |
-| `MelvorBase:ReinforcedString` | Reinforced String | 44 | 5 | 2.0 | 1 | 3× Flax | 3× Reinforced String |  |
-| `MelvorBase:NightreedBraid` | Nightreed Braid | 45 | 12 | 2.0 | 2 | Nightreed | 3× Nightreed Braid |  |
-| `MelvorBase:FortifiedString` | Fortified String | 80 | 29 | 2.0 | 1 | Spider Silk, Spirit Strand | 3× Fortified String |  |
+| `MelvorBase:Bowstring` | 弓弦 | 1 | 2 | 2.0 | 1 | 亚麻 | 弓弦 |  |
+| `MelvorBase:String` | 线 | 3 | 1 | 2.0 | 1 | 亚麻 | 3× 线 |  |
+| `MelvorBase:Rope` | 绳索 | 23 | 3 | 2.0 | 1 | 2× 羊毛 | 3× 绳索 |  |
+| `MelvorBase:ReinforcedString` | 加固的线 | 44 | 5 | 2.0 | 1 | 3× 亚麻 | 3× 加固的线 |  |
+| `MelvorBase:NightreedBraid` | 夜芦编织物 | 45 | 12 | 2.0 | 2 | 夜芦 | 3× 夜芦编织物 |  |
+| `MelvorBase:FortifiedString` | 强化的线 | 80 | 29 | 2.0 | 1 | 蛛丝, 灵魂绞线 | 3× 强化的线 |  |
 
 ## CraftingStuddedElkLeatherGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:StuddedElkLeatherVambraces` | Studded Elk Leather Vambraces | 75 | 240 | 2.0 | 8 | 2× Elk Leather, Adamantite Bar | Studded Elk Leather Vambraces |  |
-| `MelvorBase:StuddedElkLeatherBoots` | Studded Elk Leather Boots | 77 | 245 | 2.0 | 8 | 2× Elk Leather, Adamantite Bar | Studded Elk Leather Boots |  |
-| `MelvorBase:StuddedElkLeatherCowl` | Studded Elk Leather Cowl | 79 | 346 | 2.0 | 9 | 3× Elk Leather, 2× Adamantite Bar | Studded Elk Leather Cowl |  |
-| `MelvorBase:StuddedElkLeatherShield` | Studded Elk Leather Shield | 81 | 377 | 2.0 | 9 | 3× Elk Leather, 2× Adamantite Bar | Studded Elk Leather Shield |  |
-| `MelvorBase:StuddedElkLeatherChaps` | Studded Elk Leather Chaps | 83 | 487 | 2.0 | 10 | 4× Elk Leather, 3× Adamantite Bar | Studded Elk Leather Chaps |  |
-| `MelvorBase:StuddedElkLeatherBody` | Studded Elk Leather Body | 85 | 624 | 2.0 | 11 | 5× Elk Leather, 4× Adamantite Bar | Studded Elk Leather Body |  |
+| `MelvorBase:StuddedElkLeatherVambraces` | 铆钉马鹿皮革护腕 | 75 | 240 | 2.0 | 8 | 2× 马鹿皮革, 精金锭 | 铆钉马鹿皮革护腕 |  |
+| `MelvorBase:StuddedElkLeatherBoots` | 铆钉马鹿皮革靴 | 77 | 245 | 2.0 | 8 | 2× 马鹿皮革, 精金锭 | 铆钉马鹿皮革靴 |  |
+| `MelvorBase:StuddedElkLeatherCowl` | 铆钉马鹿皮革兜帽 | 79 | 346 | 2.0 | 9 | 3× 马鹿皮革, 2× 精金锭 | 铆钉马鹿皮革兜帽 |  |
+| `MelvorBase:StuddedElkLeatherShield` | 铆钉马鹿皮革盾牌 | 81 | 377 | 2.0 | 9 | 3× 马鹿皮革, 2× 精金锭 | 铆钉马鹿皮革盾牌 |  |
+| `MelvorBase:StuddedElkLeatherChaps` | 铆钉马鹿皮革长裤 | 83 | 487 | 2.0 | 10 | 4× 马鹿皮革, 3× 精金锭 | 铆钉马鹿皮革长裤 |  |
+| `MelvorBase:StuddedElkLeatherBody` | 铆钉马鹿皮革背心 | 85 | 624 | 2.0 | 11 | 5× 马鹿皮革, 4× 精金锭 | 铆钉马鹿皮革背心 |  |
 
 ## CraftingStuddedLeatherGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:StuddedLeatherVambraces` | Studded Leather Vambraces | 25 | 30 | 2.0 | 4 | 2× Leather, Iron Bar | Studded Leather Vambraces |  |
-| `MelvorBase:StuddedLeatherBoots` | Studded Leather Boots | 27 | 31 | 2.0 | 4 | 2× Leather, Iron Bar | Studded Leather Boots |  |
-| `MelvorBase:StuddedLeatherCowl` | Studded Leather Cowl | 29 | 45 | 2.0 | 5 | 3× Leather, 2× Iron Bar | Studded Leather Cowl |  |
-| `MelvorBase:StuddedLeatherShield` | Studded Leather Shield | 31 | 50 | 2.0 | 5 | 3× Leather, 2× Iron Bar | Studded Leather Shield |  |
-| `MelvorBase:StuddedLeatherChaps` | Studded Leather Chaps | 33 | 66 | 2.0 | 6 | 4× Leather, 3× Iron Bar | Studded Leather Chaps |  |
-| `MelvorBase:StuddedLeatherBody` | Studded Leather Body | 35 | 84 | 2.0 | 7 | 5× Leather, 4× Iron Bar | Studded Leather Body |  |
+| `MelvorBase:StuddedLeatherVambraces` | 铆钉皮革护腕 | 25 | 30 | 2.0 | 4 | 2× 皮革, 铁锭 | 铆钉皮革护腕 |  |
+| `MelvorBase:StuddedLeatherBoots` | 铆钉皮革靴 | 27 | 31 | 2.0 | 4 | 2× 皮革, 铁锭 | 铆钉皮革靴 |  |
+| `MelvorBase:StuddedLeatherCowl` | 铆钉皮革兜帽 | 29 | 45 | 2.0 | 5 | 3× 皮革, 2× 铁锭 | 铆钉皮革兜帽 |  |
+| `MelvorBase:StuddedLeatherShield` | 铆钉皮革盾牌 | 31 | 50 | 2.0 | 5 | 3× 皮革, 2× 铁锭 | 铆钉皮革盾牌 |  |
+| `MelvorBase:StuddedLeatherChaps` | 铆钉皮革长裤 | 33 | 66 | 2.0 | 6 | 4× 皮革, 3× 铁锭 | 铆钉皮革长裤 |  |
+| `MelvorBase:StuddedLeatherBody` | 铆钉皮革背心 | 35 | 84 | 2.0 | 7 | 5× 皮革, 4× 铁锭 | 铆钉皮革背心 |  |
 
 ## CraftingTopazJewellery
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AstralSilverTopazAmulet` | Astral Silver Topaz Amulet | 18 | 32 | 2.0 | 3 | 2× Silver Bar, Topaz, Stardust | Astral Silver Topaz Amulet |  |
-| `MelvorBase:AstralSilverTopazRing` | Astral Silver Topaz Ring | 18 | 27 | 2.0 | 3 | Silver Bar, Topaz, Stardust | Astral Silver Topaz Ring |  |
-| `MelvorBase:SilverTopazAmulet` | Silver Topaz Amulet | 18 | 25 | 2.0 | 3 | 2× Silver Bar, Topaz | Silver Topaz Amulet |  |
-| `MelvorBase:SilverTopazRing` | Silver Topaz Ring | 18 | 21 | 2.0 | 3 | Silver Bar, Topaz | Silver Topaz Ring |  |
-| `MelvorBase:AstralGoldTopazAmulet` | Astral Gold Topaz Amulet | 38 | 56 | 2.0 | 3 | 2× Gold Bar, Topaz, Stardust | Astral Gold Topaz Amulet |  |
-| `MelvorBase:AstralGoldTopazRing` | Astral Gold Topaz Ring | 38 | 48 | 2.0 | 3 | Gold Bar, Topaz, Stardust | Astral Gold Topaz Ring |  |
-| `MelvorBase:GoldTopazAmulet` | Gold Topaz Amulet | 38 | 45 | 2.0 | 3 | 2× Gold Bar, Topaz | Gold Topaz Amulet |  |
-| `MelvorBase:GoldTopazRing` | Gold Topaz Ring | 38 | 37 | 2.0 | 3 | Gold Bar, Topaz | Gold Topaz Ring |  |
+| `MelvorBase:AstralSilverTopazRing` | 黄宝石星象银戒指 | 18 | 27 | 2.0 | 3 | 银锭, 黄宝石, 星尘 | 黄宝石星象银戒指 |  |
+| `MelvorBase:AstralSilverTopazAmulet` | 黄宝石星象银护符 | 18 | 32 | 2.0 | 3 | 2× 银锭, 黄宝石, 星尘 | 黄宝石星象银护符 |  |
+| `MelvorBase:SilverTopazRing` | 黄宝石银戒指 | 18 | 21 | 2.0 | 3 | 银锭, 黄宝石 | 黄宝石银戒指 |  |
+| `MelvorBase:SilverTopazAmulet` | 黄宝石银护符 | 18 | 25 | 2.0 | 3 | 2× 银锭, 黄宝石 | 黄宝石银护符 |  |
+| `MelvorBase:AstralGoldTopazRing` | 黄宝石星象金戒指 | 38 | 48 | 2.0 | 3 | 金锭, 黄宝石, 星尘 | 黄宝石星象金戒指 |  |
+| `MelvorBase:AstralGoldTopazAmulet` | 黄宝石星象金护符 | 38 | 56 | 2.0 | 3 | 2× 金锭, 黄宝石, 星尘 | 黄宝石星象金护符 |  |
+| `MelvorBase:GoldTopazRing` | 黄宝石金戒指 | 38 | 37 | 2.0 | 3 | 金锭, 黄宝石 | 黄宝石金戒指 |  |
+| `MelvorBase:GoldTopazAmulet` | 黄宝石金护符 | 38 | 45 | 2.0 | 3 | 2× 金锭, 黄宝石 | 黄宝石金护符 |  |
 
 ## LargeBirdNetTraps
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicLargeBirdNet` | Basic Large Bird Net | 53 | 55 | 2.0 | 1 | Mahogany Log, 3× String, 3× Rope, Runite Bar | Basic Large Bird Net |  |
-| `MelvorBase:ReinforcedLargeBirdNet` | Reinforced Large Bird Net | 73 | 118 | 2.0 | 2 | Magic Log, 2× Reinforced String, 3× Rope, Dawnsteel Bar | Reinforced Large Bird Net |  |
-| `MelvorBase:FortifiedLargeBirdNet` | Fortified Large Bird Net | 86 | 188 | 2.0 | 3 | Hard Oak Log, Fortified String, 3× Rope, Dragonite Bar | Fortified Large Bird Net |  |
+| `MelvorBase:BasicLargeBirdNet` | 基础大型捕鸟用具 | 53 | 55 | 2.0 | 1 | 桃花心木, 3× 线, 3× 绳索, 符文锭 | 基础大型捕鸟用具 |  |
+| `MelvorBase:ReinforcedLargeBirdNet` | 加固大型捕鸟用具 | 73 | 118 | 2.0 | 2 | 魔法木, 2× 加固的线, 3× 绳索, 黎明钢锭 | 加固大型捕鸟用具 |  |
+| `MelvorBase:FortifiedLargeBirdNet` | 强化大型捕鸟用具 | 86 | 188 | 2.0 | 3 | 硬橡木, 强化的线, 3× 绳索, 龙岩锭 | 强化大型捕鸟用具 |  |
 
 ## LeatherTanning
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:Leather` | Leather | 1 | 3 | 2.0 | 1 | Cowhide | 2× Leather |  |
-| `MelvorBase:GreenDragonhideLeather` | Green Dragonhide Leather | 54 | 20 | 2.0 | 1 | Cowhide, Green Dragonhide | 2× Green Dragonhide Leather |  |
-| `MelvorBase:ElkLeather` | Elk Leather | 55 | 42 | 2.0 | 1 | Cowhide, 2× Elk Hide | 2× Elk Leather |  |
-| `MelvorBase:BlueDragonhideLeather` | Blue Dragonhide Leather | 66 | 29 | 2.0 | 1 | Cowhide, Blue Dragonhide | 2× Blue Dragonhide Leather |  |
-| `MelvorBase:StripedHyenaLeather` | Striped Hyena Leather | 66 | 47 | 2.0 | 1 | Cowhide, Striped Hyena Hide | 2× Striped Hyena Leather |  |
-| `MelvorBase:RedDragonhideLeather` | Red Dragonhide Leather | 74 | 33 | 2.0 | 1 | Cowhide, Red Dragonhide | 2× Red Dragonhide Leather |  |
-| `MelvorBase:BlackDragonhideLeather` | Black Dragonhide Leather | 84 | 44 | 2.0 | 1 | Cowhide, Black Dragonhide | 2× Black Dragonhide Leather |  |
-| `MelvorBase:CaribouLeather` | Caribou Leather | 85 | 151 | 2.0 | 1 | Cowhide, 3× Caribou Hide | 2× Caribou Leather |  |
-| `MelvorBase:ToragLeather` | Torag Leather | 90 | 160 | 2.0 | 1 | Cowhide, 3× Torag Hide | 2× Torag Leather |  |
-| `MelvorBase:SandWurmLeather` | Sand Wurm Leather | 92 | 295 | 2.0 | 1 | Cowhide, 3× Sand Wurm Hide | 2× Sand Wurm Leather |  |
-| `MelvorBase:StormDragonhideLeather` | Storm Dragonhide Leather | 92 | 103 | 2.0 | 1 | Cowhide, 3× Storm Dragonhide | 2× Storm Dragonhide Leather |  |
-| `MelvorBase:StormLynxLeather` | Storm Lynx Leather | 92 | 199 | 2.0 | 1 | Cowhide, 3× Storm Lynx Hide | 2× Storm Lynx Leather |  |
+| `MelvorBase:Leather` | 皮革 | 1 | 3 | 2.0 | 1 | 牛皮 | 2× 皮革 |  |
+| `MelvorBase:GreenDragonhideLeather` | 绿龙皮革 | 54 | 20 | 2.0 | 1 | 牛皮, 绿龙皮 | 2× 绿龙皮革 |  |
+| `MelvorBase:ElkLeather` | 马鹿皮革 | 55 | 42 | 2.0 | 1 | 牛皮, 2× 马鹿皮 | 2× 马鹿皮革 |  |
+| `MelvorBase:StripedHyenaLeather` | 条纹鬣狗皮革 | 66 | 47 | 2.0 | 1 | 牛皮, 条纹鬣狗皮 | 2× 条纹鬣狗皮革 |  |
+| `MelvorBase:BlueDragonhideLeather` | 蓝龙皮革 | 66 | 29 | 2.0 | 1 | 牛皮, 蓝龙皮 | 2× 蓝龙皮革 |  |
+| `MelvorBase:RedDragonhideLeather` | 红龙皮革 | 74 | 33 | 2.0 | 1 | 牛皮, 红龙皮 | 2× 红龙皮革 |  |
+| `MelvorBase:BlackDragonhideLeather` | 黑龙皮革 | 84 | 44 | 2.0 | 1 | 牛皮, 黑龙皮 | 2× 黑龙皮革 |  |
+| `MelvorBase:CaribouLeather` | 驯鹿皮革 | 85 | 151 | 2.0 | 1 | 牛皮, 3× 驯鹿皮 | 2× 驯鹿皮革 |  |
+| `MelvorBase:ToragLeather` | 托拉格皮革 | 90 | 160 | 2.0 | 1 | 牛皮, 3× 托拉格皮 | 2× 托拉格皮革 |  |
+| `MelvorBase:SandWurmLeather` | 沙漠地龙皮革 | 92 | 295 | 2.0 | 1 | 牛皮, 3× 沙漠地龙皮 | 2× 沙漠地龙皮革 |  |
+| `MelvorBase:StormLynxLeather` | 风暴猞猁皮革 | 92 | 199 | 2.0 | 1 | 牛皮, 3× 风暴猞猁皮 | 2× 风暴猞猁皮革 |  |
+| `MelvorBase:StormDragonhideLeather` | 风暴龙皮革 | 92 | 103 | 2.0 | 1 | 牛皮, 3× 风暴龙皮 | 2× 风暴龙皮革 |  |
 
 ## NetTraps
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicNet` | Basic Net | 23 | 10 | 2.0 | 1 | 2× Stick, Rope, 3× String | Basic Net |  |
-| `MelvorBase:ReinforcedNet` | Reinforced Net | 49 | 29 | 2.0 | 2 | 2× Stick, 2× Rope, 2× Reinforced String | Reinforced Net |  |
-| `MelvorBase:FortifiedNet` | Fortified Net | 84 | 82 | 2.0 | 3 | 2× Stick, 3× Rope, Fortified String | Fortified Net |  |
+| `MelvorBase:BasicNet` | 基础网 | 23 | 10 | 2.0 | 1 | 2× 木棒, 绳索, 3× 线 | 基础网 |  |
+| `MelvorBase:ReinforcedNet` | 加固网 | 49 | 29 | 2.0 | 2 | 2× 木棒, 2× 绳索, 2× 加固的线 | 加固网 |  |
+| `MelvorBase:FortifiedNet` | 强化网 | 84 | 82 | 2.0 | 3 | 2× 木棒, 3× 绳索, 强化的线 | 强化网 |  |
 
 ## PitfallTraps
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicPitfallTrap` | Basic Pitfall Trap | 46 | 37 | 2.0 | 1 | 4× Ambervine Leaf, 2× String, 2× Stick, 2× Thornback Lizard Spike | Basic Pitfall Trap |  |
-| `MelvorBase:IronsteelPitfallTrap` | Ironsteel Pitfall Trap | 54 | 93 | 2.0 | 3 | 5× Spikemoss Leaf, 6× Nightreed Braid, 5× Stick, 3× Ironsteel Spike | 3× Ironsteel Pitfall Trap |  |
-| `MelvorBase:ReinforcedPitfallTrap` | Reinforced Pitfall Trap | 66 | 86 | 2.0 | 2 | 4× Spikemoss Leaf, 2× Reinforced String, 3× Stick, 2× Thornback Lizard Spike | Reinforced Pitfall Trap |  |
-| `MelvorBase:FortifiedPitfallTrap` | Fortified Pitfall Trap | 88 | 139 | 2.0 | 3 | 4× Duskleaf, Fortified String, 4× Stick, 2× Blood Hawk Spike | Fortified Pitfall Trap |  |
+| `MelvorBase:BasicPitfallTrap` | 基础陷阱坑 | 46 | 37 | 2.0 | 1 | 4× 琥珀藤叶, 2× 线, 2× 木棒, 2× 棘背蜥蜴的尖刺 | 基础陷阱坑 |  |
+| `MelvorBase:IronsteelPitfallTrap` | 钢铁陷阱坑 | 54 | 93 | 2.0 | 3 | 5× 刺苔叶, 6× 夜芦编织物, 5× 木棒, 3× 钢铁尖刺 | 3× 钢铁陷阱坑 |  |
+| `MelvorBase:ReinforcedPitfallTrap` | 加固陷阱坑 | 66 | 86 | 2.0 | 2 | 4× 刺苔叶, 2× 加固的线, 3× 木棒, 2× 棘背蜥蜴的尖刺 | 加固陷阱坑 |  |
+| `MelvorBase:FortifiedPitfallTrap` | 强化陷阱坑 | 88 | 139 | 2.0 | 3 | 4× 暮色叶, 强化的线, 4× 木棒, 2× 血鹰尖刺 | 强化陷阱坑 |  |
 
 ## Quests
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:CactiFilter` | Cacti Filter | 38 | 33 | 2.0 | 5 | 4× Wool, Silkback Fibre, Silt Webbing | Cacti Filter |  |
-| `MelvorBase:FilteredVial` | Filtered Vial | 38 | 33 | 2.0 | 5 | Pack of Vials, Cacti Filter | Filtered Vial |  |
-| `MelvorBase:GasMask` | Gas Mask | 40 | 33 | 2.0 | 10 | 4× Wool, Silkback Fibre, 3× Leather | Gas Mask |  |
-| `MelvorBase:WeightedRockNet` | Weighted Rock Net | 45 | 33 | 2.0 | 5 | 3× Swamp Snakeskin, 2× Teak Log, 5× Stone, 2× Rope, 2× Reinforced String | Weighted Rock Net |  |
-| `MelvorBase:WarmBody` | Warm Body | 55 | 50 | 2.0 | 20 | 8× Elk Leather, 25× Wool | Warm Body |  |
-| `MelvorBase:WarmBoots` | Warm Boots | 55 | 50 | 2.0 | 10 | 5× Elk Leather, 10× Wool | Warm Boots |  |
-| `MelvorBase:WarmGloves` | Warm Gloves | 55 | 50 | 2.0 | 10 | 5× Elk Leather, 10× Wool | Warm Gloves |  |
-| `MelvorBase:WarmHat` | Warm Hat | 55 | 50 | 2.0 | 10 | 5× Elk Leather, 10× Wool | Warm Hat |  |
-| `MelvorBase:WarmLegs` | Warm Legs | 55 | 50 | 2.0 | 15 | 7× Elk Leather, 20× Wool | Warm Legs |  |
-| `MelvorBase:ReinforcedRope` | Reinforced Rope | 65 | 150 | 2.0 | 10 | 2× Rope, 2× Spider Silk, Silt Webbing | Reinforced Rope |  |
-| `MelvorBase:SailCloth` | Sail Cloth | 65 | 300 | 2.0 | 10 | 100× Flax, 50× Silk, 50× Wool, 25× Elk Leather | Sail Cloth |  |
-| `MelvorBase:ShipSailRepair` | Ship Sail Repair | 65 | 2500 | 2.0 | 50 | 100× Yew Log, 10× Reinforced Rope, 10× Sail Cloth, 50× Green Dragonhide | Normal Log (0%) |  |
+| `MelvorBase:CactiFilter` | 仙人掌过滤器 | 38 | 33 | 2.0 | 5 | 4× 羊毛, 丝背圣甲虫纤维, 淤泥蛛丝 | 仙人掌过滤器 |  |
+| `MelvorBase:FilteredVial` | 带过滤器的药瓶 | 38 | 33 | 2.0 | 5 | 药瓶包, 仙人掌过滤器 | 带过滤器的药瓶 |  |
+| `MelvorBase:GasMask` | 防毒面具 | 40 | 33 | 2.0 | 10 | 4× 羊毛, 丝背圣甲虫纤维, 3× 皮革 | 防毒面具 |  |
+| `MelvorBase:WeightedRockNet` | 配重石网 | 45 | 33 | 2.0 | 5 | 3× 沼泽蛇皮, 2× 柚木, 5× 石头, 2× 绳索, 2× 加固的线 | 配重石网 |  |
+| `MelvorBase:WarmHat` | 温暖帽 | 55 | 50 | 2.0 | 10 | 5× 马鹿皮革, 10× 羊毛 | 温暖帽 |  |
+| `MelvorBase:WarmGloves` | 温暖手套 | 55 | 50 | 2.0 | 10 | 5× 马鹿皮革, 10× 羊毛 | 温暖手套 |  |
+| `MelvorBase:WarmLegs` | 温暖护腿 | 55 | 50 | 2.0 | 15 | 7× 马鹿皮革, 20× 羊毛 | 温暖护腿 |  |
+| `MelvorBase:WarmBody` | 温暖背心 | 55 | 50 | 2.0 | 20 | 8× 马鹿皮革, 25× 羊毛 | 温暖背心 |  |
+| `MelvorBase:WarmBoots` | 温暖靴 | 55 | 50 | 2.0 | 10 | 5× 马鹿皮革, 10× 羊毛 | 温暖靴 |  |
+| `MelvorBase:ReinforcedRope` | 加固绳索 | 65 | 150 | 2.0 | 10 | 2× 绳索, 2× 蛛丝, 淤泥蛛丝 | 加固绳索 |  |
+| `MelvorBase:SailCloth` | 帆布 | 65 | 300 | 2.0 | 10 | 100× 亚麻, 50× 丝线, 50× 羊毛, 25× 马鹿皮革 | 帆布 |  |
+| `MelvorBase:ShipSailRepair` | 船帆修理工具 | 65 | 2500 | 2.0 | 50 | 100× 紫衫木, 10× 加固绳索, 10× 帆布, 50× 绿龙皮 | 普通原木 (0%) |  |
 
 ## QuestsMistyReconnaissance
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:ClimbingBoots` | Climbing Boots | 12 | 66 | 2.0 | 10 | 6× Leather, 2× Steel Bar | Climbing Boots |  |
-| `MelvorBase:ClimbingGloves` | Climbing Gloves | 12 | 66 | 2.0 | 10 | 8× Leather, 8× Iron Bar | Climbing Gloves |  |
-| `MelvorBase:ClimbingHarness` | Climbing Harness | 12 | 66 | 2.0 | 10 | 3× Leather, 2× Iron Bar, 2× Rope | Climbing Harness |  |
-| `MelvorBase:ClimbingRope` | Climbing Rope | 12 | 66 | 2.0 | 10 | 2× Wool, 5× Flax | Climbing Rope |  |
+| `MelvorBase:ClimbingGloves` | 攀爬手套 | 12 | 66 | 2.0 | 10 | 8× 皮革, 8× 铁锭 | 攀爬手套 |  |
+| `MelvorBase:ClimbingHarness` | 攀爬系带 | 12 | 66 | 2.0 | 10 | 3× 皮革, 2× 铁锭, 2× 绳索 | 攀爬系带 |  |
+| `MelvorBase:ClimbingRope` | 攀爬绳索 | 12 | 66 | 2.0 | 10 | 2× 羊毛, 5× 亚麻 | 攀爬绳索 |  |
+| `MelvorBase:ClimbingBoots` | 攀爬靴 | 12 | 66 | 2.0 | 10 | 6× 皮革, 2× 钢锭 | 攀爬靴 |  |
 
 ## QuestsRockyRumble
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:SulfurProtectionGloves` | Sulfur Protection Gloves | 18 | 250 | 2.0 | 25 | Hobforge Gloves, 4× Magic Cowhide | Sulfur Protection Gloves |  |
-| `MelvorBase:CanyonSupport` | Canyon Support | 25 | 180 | 2.0 | 10 | 5× Rope, 10× Willow Log, 10× Steel Bar | Canyon Support |  |
+| `MelvorBase:SulfurProtectionGloves` | 硫磺防护手套 | 18 | 250 | 2.0 | 25 | 地精锻造手套, 4× 魔法牛皮 | 硫磺防护手套 |  |
+| `MelvorBase:CanyonSupport` | 峡谷攀登辅助工具 | 25 | 180 | 2.0 | 10 | 5× 绳索, 10× 柳木, 10× 钢锭 | 峡谷攀登辅助工具 |  |
 
 ## SmallBirdCatcherTraps
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicSmallBirdCatcher` | Basic Small Bird Catcher | 10 | 10 | 2.0 | 1 | Oak Log, 3× String, 4× Feathers | Basic Small Bird Catcher |  |
-| `MelvorBase:ReinforcedSmallBirdCatcher` | Reinforced Small Bird Catcher | 47 | 32 | 2.0 | 2 | Maple Log, 2× Reinforced String, 3× Harpy Feather | Reinforced Small Bird Catcher |  |
-| `MelvorBase:FortifiedSmallBirdCatcher` | Fortified Small Bird Catcher | 82 | 102 | 2.0 | 3 | Hard Oak Log, Fortified String, 2× Giant Eagle Feather | Fortified Small Bird Catcher |  |
+| `MelvorBase:BasicSmallBirdCatcher` | 基础小型捕鸟用具 | 10 | 10 | 2.0 | 1 | 橡木, 3× 线, 4× 羽毛 | 基础小型捕鸟用具 |  |
+| `MelvorBase:ReinforcedSmallBirdCatcher` | 加固小型捕鸟用具 | 47 | 32 | 2.0 | 2 | 枫木, 2× 加固的线, 3× 鹰身女妖的羽毛 | 加固小型捕鸟用具 |  |
+| `MelvorBase:FortifiedSmallBirdCatcher` | 强化小型捕鸟用具 | 82 | 102 | 2.0 | 3 | 硬橡木, 强化的线, 2× 巨鹰羽毛 | 强化小型捕鸟用具 |  |
 
 ## SnareTraps
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicSnare` | Basic Snare | 3 | 5 | 2.0 | 1 | 2× Stick, 3× String, Stone | Basic Snare |  |
-| `MelvorBase:ReinforcedSnare` | Reinforced Snare | 44 | 34 | 2.0 | 2 | 2× Stick, 2× Reinforced String, Adamantite Bar | Reinforced Snare |  |
-| `MelvorBase:FortifiedSnare` | Fortified Snare | 80 | 119 | 2.0 | 3 | 2× Stick, Fortified String, Dawnsteel Bar | Fortified Snare |  |
-| `MelvorBase:DragonruneSnare` | Dragonrune Snare | 92 | 166 | 2.0 | 4 | 2× Stick, Fortified String, Dragonrune Bar | Dragonrune Snare |  |
+| `MelvorBase:BasicSnare` | 基础圈套陷阱 | 3 | 5 | 2.0 | 1 | 2× 木棒, 3× 线, 石头 | 基础圈套陷阱 |  |
+| `MelvorBase:ReinforcedSnare` | 加固圈套陷阱 | 44 | 34 | 2.0 | 2 | 2× 木棒, 2× 加固的线, 精金锭 | 加固圈套陷阱 |  |
+| `MelvorBase:FortifiedSnare` | 强化圈套陷阱 | 80 | 119 | 2.0 | 3 | 2× 木棒, 强化的线, 黎明钢锭 | 强化圈套陷阱 |  |
+| `MelvorBase:DragonruneSnare` | 龙符文圈套陷阱 | 92 | 166 | 2.0 | 4 | 2× 木棒, 强化的线, 龙符文锭 | 龙符文圈套陷阱 |  |
 
 ## SpiritBoxTraps
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicSpiritBox` | Basic Spirit Box | 73 | 66 | 2.0 | 1 | Magic Log, 15× Decay Rune | Basic Spirit Box |  |
-| `MelvorBase:ReinforcedSpiritBox` | Reinforced Spirit Box | 81 | 93 | 2.0 | 2 | Hard Oak Log, 15× Blood Rune | Reinforced Spirit Box |  |
-| `MelvorBase:BlackSpiritBox` | Black Spirit Box | 84 | 201 | 2.0 | 2 | Black Opal, Hard Oak Log, 15× Astral Rune | 2× Black Spirit Box |  |
-| `MelvorBase:FortifiedSpiritBox` | Fortified Spirit Box | 90 | 126 | 2.0 | 3 | Redwood Log, 15× Soul Rune | Fortified Spirit Box |  |
+| `MelvorBase:BasicSpiritBox` | 基础灵魂箱子 | 73 | 66 | 2.0 | 1 | 魔法木, 15× 衰败符文 | 基础灵魂箱子 |  |
+| `MelvorBase:ReinforcedSpiritBox` | 加固灵魂箱子 | 81 | 93 | 2.0 | 2 | 硬橡木, 15× 鲜血符文 | 加固灵魂箱子 |  |
+| `MelvorBase:BlackSpiritBox` | 黑暗灵魂箱子 | 84 | 201 | 2.0 | 2 | 黑蛋白石, 硬橡木, 15× 星象符文 | 2× 黑暗灵魂箱子 |  |
+| `MelvorBase:FortifiedSpiritBox` | 强化灵魂箱子 | 90 | 126 | 2.0 | 3 | 红杉木, 15× 灵魂符文 | 强化灵魂箱子 |  |
 
 ## ToragTraps
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicToragTrap` | Basic Torag Trap | 90 | 267 | 2.0 | 1 | Magic Log, 2× Ambervine Leaf, 6× Stick, 5× String, 3× Rope, Runite Bar, 4× Blood Hawk Spike | Basic Torag Trap |  |
-| `MelvorBase:ReinforcedToragTrap` | Reinforced Torag Trap | 94 | 298 | 2.0 | 1 | Hard Oak Log, 3× Spikemoss Leaf, 6× Stick, 4× Reinforced String, 4× Rope, Dawnsteel Bar, 4× Blood Hawk Spike | Reinforced Torag Trap |  |
-| `MelvorBase:FortifiedToragTrap` | Fortified Torag Trap | 97 | 373 | 2.0 | 1 | Redwood Log, 4× Duskleaf, 6× Stick, 2× Fortified String, 5× Rope, Dragonite Bar, 4× Blood Hawk Spike | Fortified Torag Trap |  |
+| `MelvorBase:BasicToragTrap` | 基础托拉格陷阱 | 90 | 267 | 2.0 | 1 | 魔法木, 2× 琥珀藤叶, 6× 木棒, 5× 线, 3× 绳索, 符文锭, 4× 血鹰尖刺 | 基础托拉格陷阱 |  |
+| `MelvorBase:ReinforcedToragTrap` | 加固托拉格陷阱 | 94 | 298 | 2.0 | 1 | 硬橡木, 3× 刺苔叶, 6× 木棒, 4× 加固的线, 4× 绳索, 黎明钢锭, 4× 血鹰尖刺 | 加固托拉格陷阱 |  |
+| `MelvorBase:FortifiedToragTrap` | 强化托拉格陷阱 | 97 | 373 | 2.0 | 1 | 红杉木, 4× 暮色叶, 6× 木棒, 2× 强化的线, 5× 绳索, 龙岩锭, 4× 血鹰尖刺 | 强化托拉格陷阱 |  |

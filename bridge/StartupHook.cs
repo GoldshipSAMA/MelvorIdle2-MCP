@@ -57,7 +57,7 @@ namespace Melvor2Bridge
     internal static class Bridge
     {
         public const int Port = 17817;
-        public const string BridgeVersion = "2.6.0";
+        public const string BridgeVersion = "2.7.0";
 
         private static WeakReference _gameRef;
         private static readonly Queue<Action> _mainJobs = new Queue<Action>();
@@ -317,6 +317,7 @@ namespace Melvor2Bridge
         private static MethodInfo _callableCallDeferred;
         private static object _cachedEmptyVariantArray;
         private static readonly SendOrPostCallback _drainCallback = _ => Drain();
+        private static volatile Dictionary<string, string> _zhMap;
 
         private static SynchronizationContext GetGodotSyncContext()
         {
@@ -497,6 +498,7 @@ namespace Melvor2Bridge
             if (game != null)
             {
                 _gameRef = new WeakReference(game);
+                BuildZhMap();
                 CompatibilityGuard.RunSelfCheck(game);
                 if (!CompatibilityGuard.IsDisabled)
                     PlanScheduler.OnGameAttached(game);
@@ -687,12 +689,167 @@ namespace Melvor2Bridge
             return m.Invoke(obj, args);
         }
 
-        internal static string NameOf(object described)
+        internal static string NameOfRaw(object described)
         {
             if (described == null) return null;
             var display = Prop(described, "DisplayName") ?? described;
             var msg = Prop(display, "Message") ?? Prop(display, "Singular") ?? Prop(display, "Text");
             return msg?.ToString() ?? display.ToString();
+        }
+
+        internal static string NameOf(object described)
+        {
+            return ZhOf(NameOfRaw(described));
+        }
+
+        internal static string EntityName(object entity)
+        {
+            if (entity == null) return null;
+            var n = entity.GetType().Name;
+            if (n.EndsWith("Entity")) n = n.Substring(0, n.Length - 6);
+            return ZhOf(n);
+        }
+
+        internal static string ZhOf(string msg)
+        {
+            if (string.IsNullOrEmpty(msg)) return msg;
+            var map = _zhMap;
+            if (map != null && map.TryGetValue(msg, out var zh) && !string.IsNullOrEmpty(zh))
+                return zh;
+            return msg;
+        }
+
+        internal static void BuildZhMap()
+        {
+            if (_zhMap != null) return;
+            try
+            {
+                // Primary: load compact embedded official zh_CN object-name map
+                // (works regardless of game runtime language setting).
+                var map = LoadEmbeddedZhMap();
+                if (map == null)
+                {
+                    // Fallback: snapshot from Godot TranslationServer when zh_CN is loaded.
+                    map = RunOnMain(() => SnapshotZhMap(), 5000) as Dictionary<string, string>;
+                }
+                if (map != null && map.Count > 0)
+                    _zhMap = map;
+            }
+            catch
+            {
+                // Leave _zhMap null so a later game-attach can retry.
+            }
+        }
+
+        private static Dictionary<string, string> LoadEmbeddedZhMap()
+        {
+            try
+            {
+                using var stream = typeof(Bridge).Assembly.GetManifestResourceStream("zh_map.json");
+                if (stream == null) return null;
+                using var reader = new StreamReader(stream, Encoding.UTF8);
+                var dict = JsonSerializer.Deserialize<Dictionary<string, string>>(reader.ReadToEnd());
+                if (dict == null || dict.Count == 0) return null;
+                return new Dictionary<string, string>(dict, StringComparer.Ordinal);
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+        private static Dictionary<string, string> SnapshotZhMap()
+        {
+            var map = new Dictionary<string, string>(StringComparer.Ordinal);
+            try
+            {
+                Type tsType = null, snType = null, transType = null;
+                foreach (var asm in AppDomain.CurrentDomain.GetAssemblies())
+                {
+                    if (asm.GetName().Name != "GodotSharp") continue;
+                    tsType = asm.GetType("Godot.TranslationServer");
+                    snType = asm.GetType("Godot.StringName");
+                    transType = asm.GetType("Godot.Translation");
+                    break;
+                }
+                if (tsType == null || snType == null || transType == null) return map;
+
+                var singleton = tsType.GetProperty("Singleton", BindingFlags.Public | BindingFlags.Static)?.GetValue(null);
+                if (singleton == null) return map;
+
+                string locale = "zh_CN";
+                var getLocales = tsType.GetMethod("GetLoadedLocales");
+                if (getLocales != null)
+                {
+                    try
+                    {
+                        if (getLocales.Invoke(singleton, null) is IEnumerable locales)
+                        {
+                            foreach (var l in locales)
+                            {
+                                var s = l?.ToString();
+                                if (!string.IsNullOrEmpty(s) && s.StartsWith("zh", StringComparison.OrdinalIgnoreCase))
+                                {
+                                    locale = s;
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                    catch { }
+                }
+
+                object transObj = null;
+                var getTransObj = tsType.GetMethod("GetTranslationObject");
+                if (getTransObj != null)
+                {
+                    try
+                    {
+                        var localeSn = Activator.CreateInstance(snType, new object[] { locale });
+                        transObj = getTransObj.Invoke(singleton, new object[] { localeSn });
+                    }
+                    catch { }
+                }
+                if (transObj == null) return map;
+
+                var getMsgList = transType.GetMethod("GetMessageList");
+                if (getMsgList == null) return map;
+                if (!(getMsgList.Invoke(transObj, null) is IEnumerable msgList)) return map;
+
+                MethodInfo getMsg = null;
+                foreach (var m in transType.GetMethods())
+                {
+                    if (m.Name == "GetMessage" && m.GetParameters().Length >= 1)
+                    {
+                        getMsg = m;
+                        break;
+                    }
+                }
+                if (getMsg == null) return map;
+                var ps = getMsg.GetParameters();
+                var defaultSn = Activator.CreateInstance(snType);
+
+                int count = 0;
+                foreach (var m in msgList)
+                {
+                    if (count++ > 20000) break;
+                    var msgid = m?.ToString();
+                    if (string.IsNullOrEmpty(msgid)) continue;
+                    try
+                    {
+                        var mSn = Activator.CreateInstance(snType, new object[] { msgid });
+                        var args = new object[ps.Length];
+                        args[0] = mSn;
+                        for (int i = 1; i < ps.Length; i++) args[i] = defaultSn;
+                        var translated = getMsg.Invoke(transObj, args);
+                        var zh = translated?.ToString();
+                        if (!string.IsNullOrEmpty(zh)) map[msgid] = zh;
+                    }
+                    catch { }
+                }
+            }
+            catch { }
+            return map;
         }
 
         internal static string NormalizeId(string id)

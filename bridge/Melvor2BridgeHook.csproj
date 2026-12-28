@@ -17,6 +17,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="..\dashboard\index.html" LogicalName="dashboard.html" />
+    <EmbeddedResource Include="zh_map.json" LogicalName="zh_map.json" />
     <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
       <_Parameter1>PlanSchedulerTests</_Parameter1>
     </AssemblyAttribute>

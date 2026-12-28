@@ -4,548 +4,548 @@
 
 | 物品 ID | 名称 | 售价(GP) | 产出方 | 消耗方 |
 |---|---|---|---|---|
-| `MelvorBase:AdamantArrows` | Adamant Arrows | 10 | Combat, Fletching, Thieving | ItemUpgrade |
-| `MelvorBase:AdamantArrowtips` | Adamant Arrowtips | 6 | Smithing | Fletching |
-| `MelvorBase:AdamantBoots` | Adamant Boots | 307 | Smithing | ItemUpgrade |
-| `MelvorBase:AdamantCrossbowHead` | Adamant Crossbow Head | 235 | Smithing | Fletching |
-| `MelvorBase:AdamantHelmet` | Adamant Helmet | 307 | Combat, Smithing, Thieving | ItemUpgrade |
-| `MelvorBase:AdamantJavelinHeads` | Adamant Javelin Heads | 9 | Smithing | Fletching |
-| `MelvorBase:AdamantLantern` | Adamant Lantern | 7 | Smithing, Thieving | Firemaking |
-| `MelvorBase:AdamantPlatebody` | Adamant Platebody | 776 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:AdamantPlatelegs` | Adamant Platelegs | 607 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:AdamantSpearHead` | Adamant Spear Head | 202 | Smithing | Fletching |
-| `MelvorBase:AdamantiteBar` | Adamantite Bar | 76 | Smithing, Thieving | Beastcrafting, Crafting, ItemUpgrade, Shop, Smithing |
-| `MelvorBase:AdamantiteOre` | Adamantite Ore | 22 | Combat, Mining, Thieving | Smithing |
-| `MelvorBase:AirBattlestaff` | Air Battlestaff | 347 | Runecrafting | Shop |
-| `MelvorBase:AirRune` | Air Rune | 1 | Combat, Runecrafting, Thieving | Beastcrafting, ItemUpgrade, Runecrafting, Shop |
-| `MelvorBase:AirWizardBoots` | Air Wizard Boots | 72 | Runecrafting | ItemUpgrade |
-| `MelvorBase:AirWizardBottoms` | Air Wizard Bottoms | 107 | Runecrafting | ItemUpgrade |
-| `MelvorBase:AirWizardHat` | Air Wizard Hat | 67 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:AirWizardRobes` | Air Wizard Robe | 147 | Runecrafting | ItemUpgrade |
-| `MelvorBase:AmalgamationAshes` | Amalgamation Ashes | 1 | Combat | Herblore |
-| `MelvorBase:AmbervineLeaf` | Ambervine Leaf | 3 | Combat, Woodcutting | Crafting, Firemaking, Herblore |
-| `MelvorBase:AmuletOfMagic` | Amulet of Magic | 695 | Combat | ItemUpgrade |
-| `MelvorBase:AmuletOfMelee` | Amulet of Melee | 769 | Combat | ItemUpgrade |
-| `MelvorBase:AmuletOfRanged` | Amulet of Ranged | 656 | Combat | ItemUpgrade |
-| `MelvorBase:Apple` | Apple | 14 | Combat, Farming | Cooking |
-| `MelvorBase:ApplePie` | Apple Pie | 143 | Cooking, Thieving | Shop |
-| `MelvorBase:AppleTreeSeed` | Apple Tree Seed | 270 | Thieving | Farming |
-| `MelvorBase:Ash` | Ash | 3 | Combat, Firemaking | Herblore |
-| `MelvorBase:AshenLog` | Ashen Log | 212 | Farming, Woodcutting | Firemaking, Shop |
-| `MelvorBase:AshenTreeSeed` | Ashen Tree Seed | 7808 | Woodcutting | Farming |
-| `MelvorBase:AstralRune` | Astral Rune | 19 | Combat, Runecrafting, Thieving | Crafting, Herblore, Runecrafting |
-| `MelvorBase:AttunedEssence` | Attuned Essence | 1 | Combat, Mining, Thieving | Herblore |
-| `MelvorBase:Banana` | Banana | 23 | Combat, Farming | Cooking, Herblore |
-| `MelvorBase:BananaTreeSeed` | Banana Tree Seed | 162 | Thieving | Farming |
-| `MelvorBase:BankBox` | Bank Box | 127250 | Thieving | Shop |
-| `MelvorBase:BankChestKeyHalfA` | Bank Chest Key Half (a) | 87590 | Thieving | ItemUpgrade |
-| `MelvorBase:BankChestKeyHalfB` | Bank Chest Key Half (b) | 75674 | Thieving | ItemUpgrade |
-| `MelvorBase:BarrentoeHerb` | Barrentoe Herb | 25 | Farming | Herblore |
-| `MelvorBase:BarrentoeHerbSeed` | Barrentoe Herb Seed | 737 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:BasicBait` | Basic Bait | 1 | Cooking, Thieving | Shop |
-| `MelvorBase:BasicDough` | Basic Dough | 2 | Cooking, Shop, Thieving | Cooking |
-| `MelvorBase:BasicWizardMitts` | Basic Wizard Mitts | 1676 | Combat | Shop |
-| `MelvorBase:BeastChestKeyHalfA` | Beast Chest Key Half (a) | 195358 | Thieving | ItemUpgrade |
-| `MelvorBase:BeastChestKeyHalfB` | Beast Chest Key Half (b) | 326771 | Thieving | ItemUpgrade |
-| `MelvorBase:Beef` | Beef | 10 | Combat, Cooking, Thieving | Cooking, Herblore |
-| `MelvorBase:BeefSandwich` | Beef Sandwich | 104 | Cooking, Thieving | Cooking |
-| `MelvorBase:Beeswax` | Beeswax | 1 | Ranching | Herblore, Shop, Smithing |
-| `MelvorBase:BelraCrystal` | Belra Crystal | 602095 | Hunting | Beastcrafting |
-| `MelvorBase:BigBone` | Big Bone | 8 | Combat, Hunting, Thieving | Beastcrafting, Cooking, Firemaking, Herblore |
-| `MelvorBase:BlackDragonhide` | Black Dragonhide | 176 | Combat, Ranching | Beastcrafting, Crafting, Herblore, Shop |
-| `MelvorBase:BlackDragonhideLeather` | Black Dragonhide Leather | 117 | Crafting, Shop | Beastcrafting |
-| `MelvorBase:BlackDragonscaleShield` | Black Dragonscale Shield | 3065 | Beastcrafting | ItemUpgrade |
-| `MelvorBase:BlackFang` | Black Fang | 84 | Hunting | Beastcrafting, ItemUpgrade |
-| `MelvorBase:Blackstone` | Blackstone | 12 | Combat, Thieving | ItemUpgrade |
-| `MelvorBase:BlackstoneGolemCore` | Blackstone Golem Core | 4372 | Combat | ItemUpgrade, Shop |
-| `MelvorBase:BlackstonePowder` | Blackstone Powder | 3 | Combat, Thieving | Herblore |
-| `MelvorBase:BlessedCore` | Blessed Core | 130 | Combat | Firemaking |
-| `MelvorBase:BlessedFragment` | Blessed Fragments | 1 | Firemaking | Smithing |
-| `MelvorBase:BlessedIronCore` | Blessed Iron Core | 205 | Combat | Firemaking |
-| `MelvorBase:BlessedLog` | Blessed Log | 60 | Combat, Thieving | Firemaking |
-| `MelvorBase:BlessedOakLog` | Blessed Oak Log | 120 | Combat | Firemaking |
-| `MelvorBase:BlessedWillowLog` | Blessed Willow Log | 240 | Combat | Firemaking |
-| `MelvorBase:BloodEssence` | Blood Essence | 1 | Shop | Herblore |
-| `MelvorBase:BloodhawkSpike` | Blood Hawk Spike | 30 | Hunting | Crafting |
-| `MelvorBase:BloodhawkTalon` | Blood Hawk Talon | 1 | Hunting, Thieving | Beastcrafting, Herblore |
-| `MelvorBase:BloodRune` | Blood Rune | 9 | Combat, Runecrafting | Beastcrafting, Crafting, Herblore, Runecrafting |
-| `MelvorBase:BloodSpikesStaff` | Blood Spikes Staff | 145537 | Combat | ItemUpgrade, Shop |
-| `MelvorBase:BlueDragonhide` | Blue Dragonhide | 57 | Combat, Ranching | Crafting, Shop |
-| `MelvorBase:BlueDragonhideLeather` | Blue Dragonhide Leather | 49 | Crafting, Shop | Beastcrafting |
-| `MelvorBase:BodyRune` | Body Rune | 3 | Combat, Runecrafting, Shop, Thieving | Runecrafting, Shop |
-| `MelvorBase:Bone` | Bone | 2 | Combat, Hunting | Beastcrafting, Cooking, Firemaking, Herblore, ItemUpgrade, Shop |
-| `MelvorBase:BoneCasing` | Bone Casing | 0 | Beastcrafting, Combat | ItemUpgrade |
-| `MelvorBase:Bowstring` | Bowstring | 3 | Crafting, Shop, Thieving | Beastcrafting, Fletching, Shop |
-| `MelvorBase:Bread` | Bread | 5 | Cooking, Shop, Thieving | Cooking |
-| `MelvorBase:BucketofSand` | Bucket of Sand | 1 | Combat, Shop, Thieving | Smithing |
-| `MelvorBase:BucketofWater` | Bucket of Water | 1 | Shop, Thieving | Cooking, Shop |
-| `MelvorBase:BugDust` | Bug Dust | 1 | Combat | Herblore |
-| `MelvorBase:Cabbage` | Cabbage | 18 | Farming | Cooking, Farming, Herblore |
-| `MelvorBase:CabbageSeed` | Cabbage Seed | 134 | Thieving | Farming |
-| `MelvorBase:CakeBase` | Cake Base | 27 | Cooking, Shop, Thieving | Cooking |
-| `MelvorBase:CarefulExtractorGloves` | Careful Extractor Gloves | 5877 | Combat | Beastcrafting |
-| `MelvorBase:CaribouAntler` | Caribou Antler | 64 | Hunting, Ranching, Thieving | Beastcrafting |
-| `MelvorBase:CaribouAntlerCarver` | Caribou Antler Carver | 2 | Beastcrafting | Herblore |
-| `MelvorBase:CaribouHide` | Caribou Hide | 302 | Combat, Hunting, Ranching, Thieving | Crafting, Shop |
-| `MelvorBase:CaribouLeather` | Caribou Leather | 409 | Crafting, Shop | Crafting, ItemUpgrade |
-| `MelvorBase:CaribouLeatherBody` | Caribou Leather Body | 1331 | Combat, Crafting | ItemUpgrade |
-| `MelvorBase:CaribouLeatherBoots` | Caribou Leather Boots | 582 | Combat, Crafting | ItemUpgrade |
-| `MelvorBase:CaribouLeatherChaps` | Caribou Leather Chaps | 1082 | Combat, Crafting | ItemUpgrade |
-| `MelvorBase:CaribouLeatherCowl` | Caribou Leather Cowl | 832 | Combat, Crafting | ItemUpgrade |
-| `MelvorBase:Carrot` | Carrot | 11 | Farming | Cooking, Farming |
-| `MelvorBase:CarrotCake` | Carrot Cake | 876 | Cooking | Herblore |
-| `MelvorBase:CarrotSeed` | Carrot Seed | 113 | Thieving | Farming |
-| `MelvorBase:Cauliflower` | Cauliflower | 106 | Farming | Cooking |
-| `MelvorBase:CauliflowerSeed` | Cauliflower Seed | 741 | Thieving | Farming |
-| `MelvorBase:ChainmailBody` | Chainmail Body | 225 | Combat, Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:ChainmailBoots` | Chainmail Boots | 101 | Combat, Crafting | ItemUpgrade |
-| `MelvorBase:ChainmailChaps` | Chainmail Chaps | 184 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:ChainmailCowl` | Chainmail Cowl | 142 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:ChaosRune` | Chaos Rune | 2 | Combat, Runecrafting, Thieving | Herblore, Runecrafting |
-| `MelvorBase:Charcoal` | Charcoal | 3 | Combat, Firemaking, Thieving | Farming, Herblore, Shop |
-| `MelvorBase:Cheese` | Cheese | 4 | Cooking, Shop, Thieving | Cooking |
-| `MelvorBase:Cherry` | Cherry | 26 | Farming | Cooking |
-| `MelvorBase:CherryTreeSeed` | Cherry Tree Seed | 405 | Thieving | Farming |
-| `MelvorBase:Chicken` | Chicken | 20 | Cooking | Cooking, Herblore |
-| `MelvorBase:ChickenSandwich` | Chicken Sandwich | 168 | Cooking, Thieving | Cooking |
-| `MelvorBase:Cinder` | Cinder | 3 | Firemaking | Herblore, Shop |
-| `MelvorBase:Clay` | Clay | 1 | Combat, Mining, Thieving | Herblore |
-| `MelvorBase:ClimbingBoots` | Climbing Boots | 1 | Crafting | Quest(MQ4) |
-| `MelvorBase:ClimbingGloves` | Climbing Gloves | 1 | Crafting | Quest(MQ4) |
-| `MelvorBase:ClimbingHarness` | Climbing Harness | 1 | Crafting | Quest(MQ4) |
-| `MelvorBase:ClimbingHook` | Climbing Hook | 1 | Smithing | Quest(MQ4) |
-| `MelvorBase:ClimbingRope` | Climbing Rope | 1 | Crafting | Quest(MQ4) |
-| `MelvorBase:Coal` | Coal | 5 | Combat, Mining, Thieving | Farming, Herblore, Smithing |
-| `MelvorBase:CombinationPizza` | Combination Pizza | 217 | Cooking | Shop |
-| `MelvorBase:CopperArrowtips` | Copper Arrowtips | 1 | Smithing | Fletching |
-| `MelvorBase:CopperBar` | Copper Bar | 7 | Smithing | Herblore, Shop, Smithing |
-| `MelvorBase:CopperJavelinHeads` | Copper Javelin Heads | 2 | Smithing | Fletching |
-| `MelvorBase:CopperOre` | Copper Ore | 3 | Mining, Thieving | Smithing |
-| `MelvorBase:CopperSword` | Copper Sword | 29 | Combat, Smithing | Quest(MQ2) |
-| `MelvorBase:Corn` | Corn | 8 | Farming, Thieving | Cooking, Farming, Farming(Mill) |
-| `MelvorBase:CornSeed` | Corn Seed | 16 | Thieving | Farming |
-| `MelvorBase:Cowhide` | Cowhide | 8 | Combat, Hunting, Ranching, Thieving | Crafting, Shop |
-| `MelvorBase:CrushedBone` | Crushed Bone | 2 | Beastcrafting | Herblore |
-| `MelvorBase:CulToragCore` | Cul Torag Core | 2638244 | Hunting | Beastcrafting, Smithing |
-| `MelvorBase:DawnsteelArrows` | Dawnsteel Arrows | 12 | Fletching | Herblore |
-| `MelvorBase:DawnsteelArrowtips` | Dawnsteel Arrowtips | 9 | Smithing | Fletching, Herblore |
-| `MelvorBase:DawnsteelBar` | Dawnsteel Bar | 127 | Smithing | Beastcrafting, Crafting, Herblore, ItemUpgrade, Shop, Smithing |
-| `MelvorBase:DawnsteelBoots` | Dawnsteel Boots | 745 | Smithing | ItemUpgrade |
-| `MelvorBase:DawnsteelCrossbowHead` | Dawnsteel Crossbow Head | 410 | Smithing | Beastcrafting, Fletching |
-| `MelvorBase:DawnsteelHelmet` | Dawnsteel Helmet | 745 | Smithing | ItemUpgrade |
-| `MelvorBase:DawnsteelJavelinHeads` | Dawnsteel Javelin Heads | 13 | Smithing | Fletching |
-| `MelvorBase:DawnsteelLantern` | Dawnsteel Lantern | 16 | Smithing | Firemaking |
-| `MelvorBase:DawnsteelOre` | Dawnsteel Ore | 37 | Mining, Thieving | Smithing |
-| `MelvorBase:DawnsteelPlatebody` | Dawnsteel Platebody | 1702 | Combat, Smithing, Thieving | ItemUpgrade |
-| `MelvorBase:DawnsteelPlatelegs` | Dawnsteel Platelegs | 1356 | Smithing | ItemUpgrade |
-| `MelvorBase:DawnsteelSpearHead` | Dawnsteel Spear Head | 351 | Smithing | Fletching |
-| `MelvorBase:DeathRune` | Death Rune | 2 | Combat, Runecrafting, Shop, Thieving | Beastcrafting, Runecrafting |
-| `MelvorBase:DecayRune` | Decay Rune | 5 | Combat, Runecrafting, Thieving | Crafting, Herblore, Runecrafting |
-| `MelvorBase:Diamond` | Diamond | 355 | Combat, Crafting, Thieving | Beastcrafting, Cooking, Crafting, Fletching, Herblore, Shop |
-| `MelvorBase:DiamondBolts` | Diamond Bolts | 69 | Combat, Fletching, Thieving | Herblore, ItemUpgrade |
-| `MelvorBase:DracolithRavagerScale` | Dracolith Ravager Scale | 356299 | Combat | Beastcrafting |
-| `MelvorBase:DracolithSpitfireScale` | Dracolith Spitfire Scale | 303037 | Combat | Beastcrafting |
-| `MelvorBase:DracolithTyrantScale` | Dracolith Tyrant Scale | 296937 | Combat | Beastcrafting |
-| `MelvorBase:DragonArrows` | Dragon Arrows | 29 | Combat, Fletching | Herblore, ItemUpgrade |
-| `MelvorBase:DragonArrowtips` | Dragon Arrowtips | 19 | Smithing | Fletching, Herblore |
-| `MelvorBase:DragonBone` | Dragon Bone | 165 | Combat | Beastcrafting, ItemUpgrade |
-| `MelvorBase:DragonBoots` | Dragon Boots | 1086 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:DragonCrossbowHead` | Dragon Crossbow Head | 922 | Smithing | Beastcrafting, Fletching |
-| `MelvorBase:DragonHelmet` | Dragon Helmet | 1086 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:DragonJavelinHeads` | Dragon Javelin Heads | 28 | Smithing | Fletching |
-| `MelvorBase:DragonLantern` | Dragon Lantern | 19 | Smithing | Firemaking |
-| `MelvorBase:DragonPlatebody` | Dragon Platebody | 2477 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:DragonPlatelegs` | Dragon Platelegs | 1975 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:DragonSpear` | Dragon Spear | 1729 | Combat, Fletching, Thieving | Shop |
-| `MelvorBase:DragonSpearHead` | Dragon Spear Head | 790 | Smithing | Beastcrafting, Fletching |
-| `MelvorBase:DragoniteBar` | Dragonite Bar | 307 | Combat, Smithing | Beastcrafting, Crafting, ItemUpgrade, Shop, Smithing |
-| `MelvorBase:DragoniteOre` | Dragonite Ore | 97 | Combat, Mining, Thieving | Smithing |
-| `MelvorBase:DragonruneBar` | Dragonrune Bar | 558 | Smithing | Beastcrafting, Crafting, Smithing |
-| `MelvorBase:DragonruneLantern` | Dragonrune Lantern | 6 | Smithing | Firemaking |
-| `MelvorBase:DrownedOrb` | Drowned Orb | 256128 | Combat | Shop |
-| `MelvorBase:Duskleaf` | Duskleaf | 11 | Woodcutting | Crafting, Farming, Herblore, Shop |
-| `MelvorBase:DustWizardBoots` | Dust Wizard Boots | 175 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:DustWizardBottoms` | Dust Wizard Bottoms | 222 | Runecrafting | ItemUpgrade |
-| `MelvorBase:DustWizardHat` | Dust Wizard Hat | 167 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:DustWizardRobes` | Dust Wizard Robe | 301 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:EarthBattlestaff` | Earth Battlestaff | 377 | Runecrafting, Thieving | Shop |
-| `MelvorBase:EarthRune` | Earth Rune | 1 | Combat, Runecrafting, Thieving | Beastcrafting, Herblore, ItemUpgrade, Runecrafting |
-| `MelvorBase:EarthWizardBoots` | Earth Wizard Boots | 72 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:EarthWizardBottoms` | Earth Wizard Bottoms | 107 | Runecrafting | ItemUpgrade |
-| `MelvorBase:EarthWizardHat` | Earth Wizard Hat | 67 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:EarthWizardRobes` | Earth Wizard Robe | 147 | Runecrafting | ItemUpgrade |
-| `MelvorBase:Egg` | Egg | 1 | Ranching | Cooking, Shop |
-| `MelvorBase:ElementalWizardBoots` | Elemental Wizard Boots | 1758 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:ElementalWizardBottoms` | Elemental Wizard Bottoms | 1728 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:ElementalWizardHat` | Elemental Wizard Hat | 1529 | Combat, Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:ElementalWizardRobes` | Elemental Wizard Robe | 1957 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:ElkAntler` | Elk Antler | 48 | Hunting, Ranching, Thieving | Beastcrafting, Herblore |
-| `MelvorBase:ElkHide` | Elk Hide | 48 | Combat, Hunting, Ranching, Thieving | Crafting, Shop |
-| `MelvorBase:ElkLeather` | Elk Leather | 141 | Crafting, Shop, Thieving | Beastcrafting, Crafting, ItemUpgrade |
-| `MelvorBase:ElkLeatherBody` | Elk Leather Body | 438 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:ElkLeatherBoots` | Elk Leather Boots | 162 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:ElkLeatherChaps` | Elk Leather Chaps | 346 | Combat, Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:ElkLeatherCowl` | Elk Leather Cowl | 254 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:Emerald` | Emerald | 100 | Crafting, Thieving | Beastcrafting, Crafting, Fletching, Herblore |
-| `MelvorBase:EmeraldBolts` | Emerald Bolts | 28 | Combat, Fletching, Thieving | Herblore, ItemUpgrade |
-| `MelvorBase:EmeraldGemscale` | Emerald Gemscale | 23057 | Combat | ItemUpgrade, Shop, Smithing |
-| `MelvorBase:EmptyLantern` | Empty Lantern | 6 | Crafting, Shop, Thieving | Shop, Smithing |
-| `MelvorBase:Feathers` | Feathers | 1 | Combat, Hunting, Ranching, Thieving | Beastcrafting, Crafting, Fletching, ItemUpgrade, Shop |
-| `MelvorBase:Fertiliser` | Fertiliser | 1 | Ranching | Shop |
-| `MelvorBase:FinToragCore` | Fin Torag Core | 2435303 | Hunting | Beastcrafting |
-| `MelvorBase:FireBattlestaff` | Fire Battlestaff | 397 | Runecrafting, Thieving | Shop |
-| `MelvorBase:FireRune` | Fire Rune | 2 | Combat, Runecrafting, Thieving | Beastcrafting, Herblore, ItemUpgrade, Runecrafting |
-| `MelvorBase:FireStaff` | Fire Staff | 329 | Runecrafting | ItemUpgrade |
-| `MelvorBase:FireWizardBoots` | Fire Wizard Boots | 72 | Runecrafting | ItemUpgrade |
-| `MelvorBase:FireWizardBottoms` | Fire Wizard Bottoms | 107 | Runecrafting | ItemUpgrade |
-| `MelvorBase:FireWizardHat` | Fire Wizard Hat | 67 | Runecrafting | ItemUpgrade |
-| `MelvorBase:FireWizardRobes` | Fire Wizard Robe | 147 | Combat, Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:Flax` | Flax | 1 | Combat, Woodcutting | Crafting, Farming(Mill), Shop |
-| `MelvorBase:Flour` | Flour | 1 | Farming(Mill), Thieving | Cooking, Shop |
-| `MelvorBase:FortifiedString` | Fortified String | 52 | Crafting, Thieving | Beastcrafting, Crafting, Shop, Smithing |
-| `MelvorBase:GarToragCore` | Gar Torag Core | 2300008 | Hunting | Beastcrafting |
-| `MelvorBase:Garlic` | Garlic | 6 | Farming, Thieving | Cooking, Shop |
-| `MelvorBase:GarlicSeed` | Garlic Seed | 6 | Thieving | Farming |
-| `MelvorBase:GemstoneFragment` | Gemstone Fragment | 143 | Ranching, Thieving | Shop |
-| `MelvorBase:GiantEagleFeather` | Giant Eagle Feather | 32 | Hunting | Beastcrafting, Crafting, ItemUpgrade |
-| `MelvorBase:GiantFishBait` | Giant Fish Bait | 19 | Combat, Cooking | Cooking |
-| `MelvorBase:GlassJar` | Glass Jar | 7 | Crafting, Shop | Crafting, ItemUpgrade |
-| `MelvorBase:GlitterDust` | Glitter Dust | 3 | Combat | Herblore |
-| `MelvorBase:GlowSpore` | Glow Spore | 1 | Fishing | Herblore |
-| `MelvorBase:GoldBar` | Gold Bar | 42 | Combat, Smithing, Thieving | Beastcrafting, Crafting, Herblore, ItemUpgrade, Shop |
-| `MelvorBase:GoldOre` | Gold Ore | 16 | Mining, Thieving | Smithing |
-| `MelvorBase:GoldTopazRing` | Gold Topaz Ring | 164 | Crafting, Thieving | Shop |
-| `MelvorBase:GoldenStardust` | Golden Stardust | 1242 | Combat, Mining, Thieving | Smithing |
-| `MelvorBase:GracefulBody` | Graceful Body | 99145 | Shop | ItemUpgrade |
-| `MelvorBase:GracefulBoots` | Graceful Boots | 99145 | Shop | ItemUpgrade |
-| `MelvorBase:GracefulHeadwear` | Graceful Headwear | 99145 | Shop | ItemUpgrade |
-| `MelvorBase:GracefulPants` | Graceful Pants | 99145 | Shop | ItemUpgrade |
-| `MelvorBase:Grain` | Grain | 1 | Farming(Mill), Thieving | Cooking, Shop |
-| `MelvorBase:GreenDragonhide` | Green Dragonhide | 45 | Combat, Ranching | Crafting, Shop |
-| `MelvorBase:GreenDragonhideLeather` | Green Dragonhide Leather | 44 | Crafting, Shop | Beastcrafting |
-| `MelvorBase:GreenToadskin` | Green Toadskin | 57 | Hunting | Beastcrafting |
-| `MelvorBase:GriffinBow` | Griffin Bow | 5198 | Beastcrafting | ItemUpgrade |
-| `MelvorBase:GriffinFeather` | Griffin Feather | 51 | Hunting | Beastcrafting, ItemUpgrade |
-| `MelvorBase:GriffinTalon` | Griffin Talon | 130 | Hunting | Beastcrafting, Herblore |
-| `MelvorBase:GroundDreamleaf` | Ground Dreamleaf | 1 | Beastcrafting | Herblore |
-| `MelvorBase:HardElkLeatherBody` | Hard Elk Leather Body | 1107 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:HardElkLeatherBoots` | Hard Elk Leather Boots | 661 | Combat, Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:HardElkLeatherChaps` | Hard Elk Leather Chaps | 958 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:HardElkLeatherCowl` | Hard Elk Leather Cowl | 810 | Crafting, Thieving | ItemUpgrade |
-| `MelvorBase:HardOakLog` | Hard Oak Log | 248 | Farming, Thieving, Woodcutting | Crafting, Firemaking, Fletching, Runecrafting, Shop |
-| `MelvorBase:HardOakTreeSeed` | Hard Oak Tree Seed | 17308 | Woodcutting | Farming |
-| `MelvorBase:HarpyFeather` | Harpy Feather | 13 | Combat, Hunting | Beastcrafting, Crafting, ItemUpgrade |
-| `MelvorBase:HeadlessArrows` | Headless Arrows | 1 | Combat, Fletching, Shop | Fletching, Shop |
-| `MelvorBase:HeadlessBolts` | Headless Bolts | 3 | Smithing | Fletching |
-| `MelvorBase:Honey` | Honey | 1 | Combat, Ranching | Cooking, Herblore, Shop |
-| `MelvorBase:IronArrows` | Iron Arrows | 5 | Combat, Fletching, Shop, Thieving | Herblore |
-| `MelvorBase:IronArrowtips` | Iron Arrowtips | 2 | Smithing | Fletching |
-| `MelvorBase:IronBar` | Iron Bar | 12 | Smithing | Beastcrafting, Crafting, Shop, Smithing |
-| `MelvorBase:IronCrossbowHead` | Iron Crossbow Head | 58 | Smithing | Fletching |
-| `MelvorBase:IronJavelinHeads` | Iron Javelin Heads | 2 | Smithing | Fletching |
-| `MelvorBase:IronOre` | Iron Ore | 6 | Mining, Thieving | Smithing |
-| `MelvorBase:IronsteelBar` | Ironsteel Bar | 66 | Smithing | Beastcrafting, Shop, Smithing |
-| `MelvorBase:IronsteelSpike` | Ironsteel Spike | 35 | Smithing | Beastcrafting, Crafting, Smithing |
-| `MelvorBase:Jadestone` | Jadestone | 334 | Combat, Crafting, Thieving | Beastcrafting, Crafting, Fletching |
-| `MelvorBase:KelsarinStaff` | Kelsarin Staff | 27765 | Combat | Shop |
-| `MelvorBase:LargeBone` | Large Bone | 85 | Combat, Hunting | Beastcrafting |
-| `MelvorBase:LarxHerb` | Larx Herb | 17 | Farming | Herblore |
-| `MelvorBase:LarxHerbSeed` | Larx Herb Seed | 223 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:LavaWizardBoots` | Lava Wizard Boots | 418 | Runecrafting | ItemUpgrade |
-| `MelvorBase:LavaWizardBottoms` | Lava Wizard Bottoms | 539 | Runecrafting | ItemUpgrade |
-| `MelvorBase:LavaWizardHat` | Lava Wizard Hat | 367 | Runecrafting | ItemUpgrade |
-| `MelvorBase:LavaWizardRobes` | Lava Wizard Robe | 709 | Runecrafting | ItemUpgrade |
-| `MelvorBase:Leather` | Leather | 3 | Combat, Crafting, Shop, Thieving | Beastcrafting, Crafting, ItemUpgrade, Shop |
-| `MelvorBase:Lettuce` | Lettuce | 4 | Farming, Thieving | Cooking, Herblore |
-| `MelvorBase:LettuceSeed` | Lettuce Seed | 5 | Combat, Thieving | Farming |
-| `MelvorBase:MackerelBait` | Mackerel Bait | 1 | Cooking | Quest(MQ3) |
-| `MelvorBase:MagicCowhide` | Magic Cowhide | 1 | Combat | Crafting |
-| `MelvorBase:MagicDust` | Magic Dust | 44 | Combat, Hunting, Thieving | Herblore |
-| `MelvorBase:MagicLog` | Magic Log | 161 | Farming, Thieving, Woodcutting | Beastcrafting, Crafting, Firemaking, Fletching, Shop |
-| `MelvorBase:MagicTreeSeed` | Magic Tree Seed | 8924 | Woodcutting | Farming |
-| `MelvorBase:MahoganyLog` | Mahogany Log | 46 | Farming, Thieving, Woodcutting | Beastcrafting, Crafting, Firemaking, Fletching, Shop |
-| `MelvorBase:MahoganyTreeSeed` | Mahogany Tree Seed | 2701 | Woodcutting | Farming |
-| `MelvorBase:Mango` | Mango | 15 | Farming | Cooking |
-| `MelvorBase:MangoTreeSeed` | Mango Tree Seed | 473 | Thieving | Farming |
-| `MelvorBase:MantalymeHerb` | Mantalyme Herb | 9 | Farming | Firemaking, Herblore |
-| `MelvorBase:MantalymeHerbSeed` | Mantalyme Herb Seed | 32 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:MapleLog` | Maple Log | 33 | Thieving, Woodcutting | Beastcrafting, Crafting, Firemaking, Fletching, Shop |
-| `MelvorBase:MarigoldSeed` | Marigold Seed | 3217 | Combat | Farming, Shop |
-| `MelvorBase:Mealworm` | Mealworm | 3 | Ranching | Herblore |
-| `MelvorBase:MeteoriteBar` | Meteorite Bar | 1656 | Smithing | Fletching, Smithing |
-| `MelvorBase:MeteoriteJavelinHead` | Meteorite Javelin Head | 128 | Smithing | Fletching |
-| `MelvorBase:MeteoriteOre` | Meteorite Ore | 89 | Combat, Mining | Smithing |
-| `MelvorBase:MeteoriteRod` | Meteorite Rod | 439 | Smithing | Runecrafting |
-| `MelvorBase:Milk` | Milk | 1 | Ranching, Thieving | Cooking, Shop |
-| `MelvorBase:MindRune` | Mind Rune | 1 | Combat, Runecrafting, Thieving | Beastcrafting, Herblore, Runecrafting |
-| `MelvorBase:MistWizardBoots` | Mist Wizard Boots | 418 | Runecrafting | ItemUpgrade |
-| `MelvorBase:MistWizardBottoms` | Mist Wizard Bottoms | 539 | Runecrafting | ItemUpgrade |
-| `MelvorBase:MistWizardHat` | Mist Wizard Hat | 367 | Runecrafting | ItemUpgrade |
-| `MelvorBase:MistWizardRobes` | Mist Wizard Robe | 709 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:MithrilArrows` | Mithril Arrows | 11 | Combat, Fletching, Thieving | Herblore, ItemUpgrade |
-| `MelvorBase:MithrilArrowtips` | Mithril Arrowtips | 5 | Smithing | Fletching |
-| `MelvorBase:MithrilBar` | Mithril Bar | 56 | Smithing | Beastcrafting, ItemUpgrade, Shop, Smithing |
-| `MelvorBase:MithrilBoots` | Mithril Boots | 161 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:MithrilCrossbowHead` | Mithril Crossbow Head | 194 | Smithing | Fletching |
-| `MelvorBase:MithrilHelmet` | Mithril Helmet | 161 | Smithing | ItemUpgrade |
-| `MelvorBase:MithrilJavelinHeads` | Mithril Javelin Heads | 7 | Smithing | Fletching |
-| `MelvorBase:MithrilLantern` | Mithril Lantern | 5 | Smithing | Firemaking |
-| `MelvorBase:MithrilOre` | Mithril Ore | 18 | Mining, Thieving | Smithing |
-| `MelvorBase:MithrilPlatebody` | Mithril Platebody | 407 | Smithing, Thieving | ItemUpgrade |
-| `MelvorBase:MithrilPlatelegs` | Mithril Platelegs | 318 | Smithing | ItemUpgrade |
-| `MelvorBase:MithrilSpearHead` | Mithril Spear Head | 167 | Smithing | Fletching |
-| `MelvorBase:MoltenGlass` | Molten Glass | 2 | Combat, Firemaking, Smithing, Thieving | Crafting, Shop |
-| `MelvorBase:Moonscale` | Moonscale | 176 | Hunting | Beastcrafting, Herblore |
-| `MelvorBase:MudWizardBoots` | Mud Wizard Boots | 311 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:MudWizardBottoms` | Mud Wizard Bottoms | 393 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:MudWizardHat` | Mud Wizard Hat | 289 | Combat, Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:MudWizardRobes` | Mud Wizard Robe | 324 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:MulletStew` | Mullet Stew | 77 | Cooking | Herblore |
-| `MelvorBase:MystifyWand` | Mystify Wand | 22111 | Thieving | Smithing |
-| `MelvorBase:Nightreed` | Nightreed | 1 | Combat, Farming | Crafting, Herblore |
-| `MelvorBase:NightreedBraid` | Nightreed Braid | 4 | Crafting | Beastcrafting, Crafting, Runecrafting |
-| `MelvorBase:NightreedSeed` | Nightreed Seed | 7 | Combat, Hunting | Farming |
-| `MelvorBase:NomelHerb` | Nomel Herb | 9 | Farming | Firemaking, Herblore |
-| `MelvorBase:NomelHerbSeed` | Nomel Herb Seed | 65 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:NormalLog` | Normal Log | 3 | Combat, Crafting, Farming, Hunting, Smithing, Thieving, Woodcutting | Firemaking, Fletching, Quest(AGlitteringTrap), Quest(HarvestFestival), Quest(LifesABeach), Quest(MageintheMaking), Quest(MorallyEthicalGraverobbing), Quest(PackingLunch), Quest(SeedsofSustenance), Quest(SettingDownRoots), Quest(TheFourSentries), Quest(TheSealedGrove), Shop |
-| `MelvorBase:OakBow` | Oak Bow | 48 | Combat, Fletching, Thieving | Herblore |
-| `MelvorBase:OakLog` | Oak Log | 6 | Combat, Farming, Thieving, Woodcutting | Cooking, Crafting, Firemaking, Fletching, Quest(AGlitteringTrap), Quest(HarvestFestival), Quest(LifesABeach), Quest(MageintheMaking), Quest(MorallyEthicalGraverobbing), Quest(PackingLunch), Quest(SeedsofSustenance), Quest(SettingDownRoots), Quest(TheFourSentries), Quest(TheSealedGrove), Shop |
-| `MelvorBase:OakTreeSeed` | Oak Tree Seed | 486 | Combat, Woodcutting | Farming |
-| `MelvorBase:Onion` | Onion | 3 | Farming, Thieving | Cooking, Farming, Shop |
-| `MelvorBase:OnionSeed` | Onion Seed | 2 | Combat, Thieving | Farming |
-| `MelvorBase:Orange` | Orange | 13 | Farming | Cooking, Herblore |
-| `MelvorBase:OrangeTreeSeed` | Orange Tree Seed | 386 | Thieving | Farming |
-| `MelvorBase:OxilymeHerb` | Oxilyme Herb | 8 | Farming | Herblore |
-| `MelvorBase:OxilymeHerbSeed` | Oxilyme Herb Seed | 74 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:EmptyVial` | Pack of Vials | 1 | Crafting, Firemaking, Shop, Thieving | Crafting, Herblore |
-| `MelvorBase:PeachTreeSeed` | Peach Tree Seed | 360 | Thieving | Farming |
-| `MelvorBase:PenrilHerb` | Penril Herb | 5 | Farming | Cooking, Herblore |
-| `MelvorBase:PenrilHerbSeed` | Penril Herb Seed | 10 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:PhantomVeil` | Phantom Veil | 127 | Hunting | Beastcrafting |
-| `MelvorBase:PlaguewingHeart` | Plaguewing Heart | 164 | Combat | ItemUpgrade, Shop |
-| `MelvorBase:PoisonFishPotionP1A` | Poison Fish Potion P1-A | 1 | Herblore | Shop |
-| `MelvorBase:PoisonousGland` | Poisonous Gland | 3 | Combat | Herblore |
-| `MelvorBase:PoisonousSack` | Poisonous Sack | 11 | Combat | Herblore |
-| `MelvorBase:PoisonousStem` | Poisonous Stem | 4 | Combat | Herblore |
-| `MelvorBase:Potato` | Potato | 2 | Combat, Farming, Thieving | Cooking |
-| `MelvorBase:PotatoSeed` | Potato Seed | 1 | Combat, Thieving | Farming |
-| `MelvorBase:Pumpkin` | Pumpkin | 57 | Combat, Farming | Cooking |
-| `MelvorBase:PumpkinSeed` | Pumpkin Seed | 170 | Combat, Thieving | Farming |
-| `MelvorBase:PureEssence` | Pure Essence | 11 | Combat, Mining, Thieving | Herblore, Runecrafting, Smithing |
-| `MelvorBase:RabbitFoot` | Rabbit Foot | 509 | Hunting | Beastcrafting |
-| `MelvorBase:RabbitFur` | Rabbit Fur | 39 | Hunting | Beastcrafting, Herblore |
-| `MelvorBase:RainbowSlime` | Rainbow Slime | 483 | Combat | ItemUpgrade, Shop |
-| `MelvorBase:RanchersChestKeyHalfA` | Rancher's Chest Key Half (a) | 15037 | Thieving | ItemUpgrade |
-| `MelvorBase:RanchersChestKeyHalfB` | Rancher's Chest Key Half (b) | 54388 | Thieving | ItemUpgrade |
-| `MelvorBase:RanchingPotionP2A` | Ranching Potion P2-A | 4 | Herblore | Shop |
-| `MelvorBase:RaptorTalon` | Raptor Talon | 61 | Hunting | Beastcrafting |
-| `MelvorBase:RawBeef` | Raw Beef | 1 | Combat, Hunting, Ranching, Thieving | Cooking |
-| `MelvorBase:RawChicken` | Raw Chicken | 2 | Combat, Hunting, Ranching, Thieving | Cooking |
-| `MelvorBase:RawCod` | Raw Cod | 87 | Combat, Fishing | Cooking, Herblore |
-| `MelvorBase:RawGiantEel` | Raw Giant Eel | 1100 | Fishing | Cooking |
-| `MelvorBase:RawGlowfin` | Raw Glowfin | 28 | Combat, Fishing | Cooking |
-| `MelvorBase:RawGlowingJellyfish` | Raw Glowing Jellyfish | 314 | Combat, Fishing | Cooking, Herblore |
-| `MelvorBase:RawGlowingSquid` | Raw Glowing Squid | 613 | Combat, Fishing | Cooking |
-| `MelvorBase:RawGriffinSteak` | Raw Griffin Steak | 1 | Hunting | Cooking |
-| `MelvorBase:RawHerring` | Raw Herring | 15 | Fishing, Thieving | Cooking |
-| `MelvorBase:RawLionfish` | Raw Lionfish | 165 | Combat, Fishing | Cooking |
-| `MelvorBase:RawLobster` | Raw Lobster | 80 | Fishing, Thieving | Cooking |
-| `MelvorBase:RawMackerel` | Raw Mackerel | 16 | Combat, Fishing | Cooking, Herblore |
-| `MelvorBase:RawMantaRay` | Raw Manta Ray | 830 | Fishing | Cooking |
-| `MelvorBase:RawMeat` | Raw Meat | 1 | Hunting, Ranching | Beastcrafting, Cooking |
-| `MelvorBase:RawMoonlightMinnow` | Raw Moonlight Minnow | 22 | Fishing | Cooking, Herblore |
-| `MelvorBase:RawPerch` | Raw Perch | 26 | Fishing, Thieving | Cooking |
-| `MelvorBase:RawPike` | Raw Pike | 65 | Fishing, Thieving | Cooking |
-| `MelvorBase:RawSalmon` | Raw Salmon | 65 | Combat, Fishing, Thieving | Cooking |
-| `MelvorBase:RawSardine` | Raw Sardine | 13 | Fishing, Thieving | Cooking |
-| `MelvorBase:RawSeaBass` | Raw Sea Bass | 179 | Combat, Fishing | Cooking |
-| `MelvorBase:RawSeaBream` | Raw Sea Bream | 84 | Fishing | Cooking |
-| `MelvorBase:RawShark` | Raw Shark | 513 | Fishing | Cooking |
-| `MelvorBase:RawShrimp` | Raw Shrimp | 5 | Fishing, Thieving | Cooking, Shop |
-| `MelvorBase:RawSoulfin` | Raw Soulfin | 1 | Fishing | Herblore |
-| `MelvorBase:RawStripedMullet` | Raw Striped Mullet | 151 | Fishing | Cooking |
-| `MelvorBase:RawTrout` | Raw Trout | 42 | Combat, Fishing | Cooking |
-| `MelvorBase:RawTuna` | Raw Tuna | 313 | Combat, Fishing | Cooking |
-| `MelvorBase:RawWhale` | Raw Whale | 4500 | Fishing | Cooking |
-| `MelvorBase:RedDragonhide` | Red Dragonhide | 58 | Combat, Ranching | Crafting, Herblore, Shop |
-| `MelvorBase:RedDragonhideLeather` | Red Dragonhide Leather | 77 | Crafting, Shop | Beastcrafting, Shop |
-| `MelvorBase:RedwoodLog` | Redwood Log | 342 | Farming, Thieving, Woodcutting | Beastcrafting, Crafting, Firemaking, Fletching, Shop |
-| `MelvorBase:RedwoodTreeSeed` | Redwood Tree Seed | 21026 | Woodcutting | Farming |
-| `MelvorBase:RefinedMeteoriteBar` | Refined Meteorite Bar | 6076 | Smithing | Fletching, Smithing |
-| `MelvorBase:RefinedMeteoriteJavelinHead` | Refined Meteorite Javelin Head | 397 | Smithing | Fletching |
-| `MelvorBase:RefinedMeteoriteRod` | Refined Meteorite Rod | 1424 | Smithing | Runecrafting |
-| `MelvorBase:ReinforcedString` | Reinforced String | 6 | Crafting, Thieving | Beastcrafting, Crafting, Shop, Smithing |
-| `MelvorBase:ReliefRationsMeat` | Relief Rations (Meat) | 1 | Cooking | Quest(MQ9) |
-| `MelvorBase:ReliefRationsSeafood` | Relief Rations (Seafood) | 1 | Cooking | Quest(MQ9) |
-| `MelvorBase:ReliefRationsVeggie` | Relief Rations (Veggie) | 1 | Cooking | Quest(MQ9) |
-| `MelvorBase:Rope` | Rope | 5 | Combat, Crafting, Fishing, Thieving | Crafting, Herblore, Shop |
-| `MelvorBase:RoyalHoney` | Royal Honey | 354 | Combat | ItemUpgrade, Shop |
-| `MelvorBase:Ruby` | Ruby | 64 | Crafting, Thieving | Beastcrafting, Crafting, Fletching |
-| `MelvorBase:RubyBolts` | Ruby Bolts | 22 | Combat, Fletching, Thieving | ItemUpgrade |
-| `MelvorBase:RubyGemscale` | Ruby Gemscale | 19049 | Combat | ItemUpgrade |
-| `MelvorBase:RuneArrows` | Rune Arrows | 15 | Combat, Fletching, Thieving | ItemUpgrade |
-| `MelvorBase:RuneArrowtips` | Rune Arrowtips | 10 | Combat, Smithing | Fletching |
-| `MelvorBase:RuneBoots` | Rune Boots | 365 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:RuneCrossbowHead` | Rune Crossbow Head | 413 | Smithing | Beastcrafting, Fletching |
-| `MelvorBase:RuneEssence` | Rune Essence | 1 | Mining, Thieving | Runecrafting |
-| `MelvorBase:RuneHelmet` | Rune Helmet | 365 | Combat, Smithing, Thieving | ItemUpgrade |
-| `MelvorBase:RuneJavelinHeads` | Rune Javelin Heads | 14 | Smithing | Fletching |
-| `MelvorBase:RuneLantern` | Rune Lantern | 7 | Smithing | Firemaking |
-| `MelvorBase:RuneMallet` | Rune Mallet | 667 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:RunePlatebody` | Rune Platebody | 835 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:RunePlatelegs` | Rune Platelegs | 667 | Combat, Smithing | ItemUpgrade |
-| `MelvorBase:RuneSpearHead` | Rune Spear Head | 354 | Smithing | Fletching |
-| `MelvorBase:RuniteBar` | Runite Bar | 137 | Combat, Smithing, Thieving | Beastcrafting, Crafting, ItemUpgrade, Shop, Smithing |
-| `MelvorBase:RuniteOre` | Runite Ore | 30 | Combat, Mining, Thieving | Smithing |
-| `MelvorBase:SalmonSoup` | Salmon Soup | 31 | Cooking, Thieving | Cooking |
-| `MelvorBase:SandCrystal` | Sand Crystal | 11 | Combat | Shop |
-| `MelvorBase:SandDrakeScale` | Sand Drake Scale | 29 | Combat | ItemUpgrade |
-| `MelvorBase:SandWurmLeather` | Sand Wurm Leather | 892 | Crafting | Beastcrafting |
-| `MelvorBase:Sandstone` | Sandstone | 25 | Combat | Herblore |
-| `MelvorBase:Sapphire` | Sapphire | 54 | Combat, Crafting, Thieving | Beastcrafting, Crafting, Fletching, Herblore |
-| `MelvorBase:SapphireBolts` | Sapphire Bolts | 20 | Combat, Fletching, Thieving | ItemUpgrade |
-| `MelvorBase:SapphireGemscale` | Sapphire Gemscale | 19361 | Combat | ItemUpgrade |
-| `MelvorBase:ScabjawBeastHorn` | Scabjaw Beast Horn | 173 | Hunting, Thieving | Beastcrafting, Herblore |
-| `MelvorBase:ScampToadskin` | Scamp Toadskin | 72 | Hunting | Beastcrafting |
-| `MelvorBase:ScorpionTail` | Scorpion Tail | 5194 | Combat | ItemUpgrade |
-| `MelvorBase:SeaGriffinArrow` | Sea Griffin Arrow | 1 | Fletching | Quest(MQ11) |
-| `MelvorBase:SeaGriffinFeather` | Sea Griffin Feather | 1 | Combat | Fletching |
-| `MelvorBase:SeersIncense` | Seer's Incense | 1 | Herblore | Firemaking |
-| `MelvorBase:ShadowFoxFur` | Shadow Fox Fur | 349 | Hunting | Beastcrafting |
-| `MelvorBase:Silk` | Silk | 2 | Ranching, Thieving | Beastcrafting, Crafting, Runecrafting, Shop |
-| `MelvorBase:SilkbackFibre` | Silkback Fibre | 1 | Combat | Crafting |
-| `MelvorBase:SiltWebbing` | Silt Webbing | 1 | Combat | Crafting |
-| `MelvorBase:SilverBar` | Silver Bar | 24 | Combat, Smithing, Thieving | Beastcrafting, Crafting, ItemUpgrade, Quest(MQ6) |
-| `MelvorBase:SilverDiamondRing` | Silver Diamond Ring | 785 | Combat, Crafting, Thieving | Herblore |
-| `MelvorBase:SilverOre` | Silver Ore | 10 | Mining, Thieving | Herblore, Smithing |
-| `MelvorBase:SilverRubyAmulet` | Silver Ruby Amulet | 272 | Combat, Crafting | ItemUpgrade |
-| `MelvorBase:SilverRubyRing` | Silver Ruby Ring | 221 | Combat, Crafting | ItemUpgrade |
-| `MelvorBase:SkullButterflyinaJar` | Skull Butterfly in a Jar | 604 | Hunting | Beastcrafting |
-| `MelvorBase:Slime` | Slime | 1 | Combat | Herblore, Shop |
-| `MelvorBase:SmallBlackDragonscale` | Small Black Dragonscale | 1 | Combat, Ranching | Beastcrafting |
-| `MelvorBase:SmallBlueDragonscale` | Small Blue Dragonscale | 1 | Combat, Ranching | Beastcrafting |
-| `MelvorBase:SmallDragonBone` | Small Dragon Bone | 105 | Combat | Beastcrafting |
-| `MelvorBase:SmallGreenDragonscale` | Small Green Dragonscale | 1 | Combat, Ranching | Beastcrafting |
-| `MelvorBase:SmallRedDragonscale` | Small Red Dragonscale | 1 | Combat, Ranching | Beastcrafting, Shop |
-| `MelvorBase:SmokeWizardBoots` | Smoke Wizard Boots | 311 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:SmokeWizardBottoms` | Smoke Wizard Bottoms | 393 | Runecrafting | ItemUpgrade |
-| `MelvorBase:SmokeWizardHat` | Smoke Wizard Hat | 289 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:SmokeWizardRobes` | Smoke Wizard Robe | 324 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:SnakeFang` | Snake Fang | 60 | Hunting | Beastcrafting, Herblore |
-| `MelvorBase:SnapeGrassSeed` | Snape Grass Seed | 36 | Thieving | Farming |
-| `MelvorBase:Soot` | Soot | 3 | Firemaking, Thieving | Herblore, Shop |
-| `MelvorBase:SoulRune` | Soul Rune | 10 | Combat, Runecrafting | Beastcrafting, Crafting, Herblore, ItemUpgrade |
-| `MelvorBase:Soulroot` | Soulroot | 1 | Woodcutting | Herblore |
-| `MelvorBase:SoupBase` | Soup Base | 35 | Cooking, Shop | Cooking |
-| `MelvorBase:SourweedHerb` | Sourweed Herb | 7 | Farming | Firemaking, Herblore |
-| `MelvorBase:SourweedHerbSeed` | Sourweed Herb Seed | 11 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:SpectreArrow` | Spectre Arrows | 26 | Combat, ItemUpgrade | Herblore |
-| `MelvorBase:SpectreEctoplasm` | Spectre Ectoplasm | 335 | Hunting | Beastcrafting, ItemUpgrade, Shop |
-| `MelvorBase:SpiderSilk` | Spider Silk | 44 | Combat, Hunting, Thieving | Beastcrafting, Crafting, Herblore, Shop |
-| `MelvorBase:SpikemossLeaf` | Spikemoss Leaf | 5 | Combat, Woodcutting | Crafting, Herblore |
-| `MelvorBase:SpiritStrand` | Spirit Strand | 183 | Hunting | Crafting |
-| `MelvorBase:SporlyleHerb` | Sporlyle Herb | 12 | Farming | Herblore |
-| `MelvorBase:SporlyleHerbSeed` | Sporlyle Herb Seed | 113 | Combat, Hunting, Thieving | Farming |
-| `MelvorBase:StarblightPowderSack` | Starblight Powder Sack | 17 | Combat | Herblore |
-| `MelvorBase:Stardust` | Stardust | 17 | Combat, Mining, Thieving | Crafting, Herblore, Runecrafting |
-| `MelvorBase:SteamWizardBoots` | Steam Wizard Boots | 167 | Runecrafting | ItemUpgrade |
-| `MelvorBase:SteamWizardBottoms` | Steam Wizard Bottoms | 222 | Runecrafting | ItemUpgrade |
-| `MelvorBase:SteamWizardHat` | Steam Wizard Hat | 175 | Runecrafting | ItemUpgrade |
-| `MelvorBase:SteamWizardRobes` | Steam Wizard Robe | 301 | Runecrafting | ItemUpgrade |
-| `MelvorBase:SteelArrows` | Steel Arrows | 7 | Combat, Fletching, Shop, Thieving | ItemUpgrade |
-| `MelvorBase:SteelArrowtips` | Steel Arrowtips | 3 | Smithing | Fletching |
-| `MelvorBase:SteelBar` | Steel Bar | 29 | Combat, Smithing | Beastcrafting, Crafting, ItemUpgrade, Shop, Smithing |
-| `MelvorBase:SteelCrossbowHead` | Steel Crossbow Head | 104 | Smithing | Fletching |
-| `MelvorBase:SteelGloves` | Steel Gloves | 131 | Smithing | Shop |
-| `MelvorBase:SteelJavelinHeads` | Steel Javelin Heads | 4 | Smithing | Fletching |
-| `MelvorBase:SteelLantern` | Steel Lantern | 5 | Smithing | Firemaking |
-| `MelvorBase:SteelPlatebody` | Steel Platebody | 325 | Smithing | Quest(MQ9) |
-| `MelvorBase:SteelRockAnchor` | Steel Rock Anchor | 1 | Smithing | Quest(MQ5) |
-| `MelvorBase:SteelShield` | Steel Shield | 195 | Combat, Smithing | Quest(MQ9) |
-| `MelvorBase:SteelSpearHead` | Steel Spear Head | 89 | Smithing | Fletching |
-| `MelvorBase:SteelSword` | Steel Sword | 131 | Smithing | Quest(MQ9) |
-| `MelvorBase:Stick` | Stick | 1 | Combat, Thieving, Woodcutting | Beastcrafting, Crafting, Herblore |
-| `MelvorBase:Stinger` | Stinger | 41 | Combat | ItemUpgrade |
-| `MelvorBase:Stone` | Stone | 2 | Combat, Mining, Thieving | Crafting, Shop, Smithing |
-| `MelvorBase:StoneArrows` | Stone Arrows | 3 | Combat, Fletching | Quest(MQ1) |
-| `MelvorBase:StoneArrowtips` | Stone Arrowtips | 1 | Smithing | Fletching |
-| `MelvorBase:StormDragonhide` | Storm Dragonhide | 25 | Combat | Crafting |
-| `MelvorBase:StormDragonhideLeather` | Storm Dragonhide Leather | 261 | Crafting | Beastcrafting |
-| `MelvorBase:StormDragonhideVambraces` | Storm Dragonhide Vambraces | 113730 | Combat | Shop |
-| `MelvorBase:StormElementalCore` | Storm Elemental Core | 68 | Combat | Beastcrafting |
-| `MelvorBase:StormEssence` | Storm Essence | 21 | Combat | Herblore |
-| `MelvorBase:StormFang` | Storm Fang | 434 | Combat | Beastcrafting |
-| `MelvorBase:StormLynxHide` | Storm Lynx Hide | 57 | Combat | Crafting |
-| `MelvorBase:StormLynxLeather` | Storm Lynx Leather | 518 | Crafting | Beastcrafting |
-| `MelvorBase:Strawberry` | Strawberry | 6 | Farming | Cooking |
-| `MelvorBase:StrawberryCake` | Strawberry Cake | 338 | Cooking, Thieving | Quest(MQ7) |
-| `MelvorBase:StrawberrySeed` | Strawberry Seed | 11 | Thieving | Farming |
-| `MelvorBase:String` | String | 1 | Crafting, Thieving | Beastcrafting, Crafting, Herblore, Shop |
-| `MelvorBase:StripedHyenaHide` | Striped Hyena Hide | 102 | Hunting, Thieving | Beastcrafting, Crafting, Shop |
-| `MelvorBase:StripedHyenaLeather` | Striped Hyena Leather | 103 | Crafting, Shop | Beastcrafting, Shop |
-| `MelvorBase:StuddedElkLeatherBody` | Studded Elk Leather Body | 1516 | Crafting | ItemUpgrade |
-| `MelvorBase:StuddedElkLeatherBoots` | Studded Elk Leather Boots | 663 | Crafting | ItemUpgrade |
-| `MelvorBase:StuddedElkLeatherChaps` | Studded Elk Leather Chaps | 1232 | Crafting | ItemUpgrade |
-| `MelvorBase:StuddedElkLeatherCowl` | Studded Elk Leather Cowl | 948 | Crafting | ItemUpgrade |
-| `MelvorBase:StuddedLeatherVambraces` | Studded Leather Vambraces | 69 | Combat, Crafting | Shop |
-| `MelvorBase:Sugar` | Sugar | 1 | Farming(Mill), Thieving | Cooking, Shop |
-| `MelvorBase:Sugarcane` | Sugarcane | 1 | Farming | Farming(Mill) |
-| `MelvorBase:SugarcaneStalk` | Sugarcane Stalk | 15 | Thieving | Farming |
-| `MelvorBase:Sulfur` | Sulfur | 1 | Mining | Runecrafting |
-| `MelvorBase:SunflowerSeed` | Sunflower Seed | 1609 | Combat | Farming, Shop |
-| `MelvorBase:SuperSlowPotionP2A` | Super Slow Potion P2-A | 2 | Herblore | Shop |
-| `MelvorBase:SushiBase` | Sushi Base | 22 | Cooking, Shop, Thieving | Cooking |
-| `MelvorBase:SwampSnakeskin` | Swamp Snakeskin | 71 | Hunting | Beastcrafting, Crafting |
-| `MelvorBase:SweetDough` | Sweet Dough | 23 | Cooking, Shop, Thieving | Cooking |
-| `MelvorBase:SwiftBody` | Swift Body | 3385 | Shop | ItemUpgrade |
-| `MelvorBase:SwiftBoots` | Swift Boots | 3385 | Shop | ItemUpgrade |
-| `MelvorBase:SwiftHeadwear` | Swift Headwear | 3385 | Shop | ItemUpgrade |
-| `MelvorBase:SwiftPants` | Swift Pants | 3385 | Shop | ItemUpgrade |
-| `MelvorBase:TeakLog` | Teak Log | 25 | Farming, Thieving, Woodcutting | Crafting, Firemaking, Fletching, Quest(MQ9), Runecrafting, Shop |
-| `MelvorBase:TeakTreeSeed` | Teak Tree Seed | 1635 | Woodcutting | Farming |
-| `MelvorBase:ThornbackLizardSpike` | Thornback Lizard Spike | 24 | Hunting | Beastcrafting, Crafting, Herblore, Smithing |
-| `MelvorBase:ThugChestKeyHalfA` | Thug Chest Key Half (a) | 2765 | Thieving | ItemUpgrade |
-| `MelvorBase:ThugChestKeyHalfB` | Thug Chest Key Half (b) | 13487 | Thieving | ItemUpgrade |
-| `MelvorBase:Tomato` | Tomato | 10 | Farming | Cooking |
-| `MelvorBase:TomatoSeed` | Tomato Seed | 81 | Thieving | Farming |
-| `MelvorBase:Topaz` | Topaz | 29 | Crafting, Thieving | Beastcrafting, Crafting, Fletching, Herblore |
-| `MelvorBase:ToragHide` | Torag Hide | 265 | Hunting | Crafting |
-| `MelvorBase:ToragLeather` | Torag Leather | 553 | Crafting | Beastcrafting, Shop |
-| `MelvorBase:ToxicButterflyinaJar` | Toxic Butterfly in a Jar | 1 | Hunting | Herblore |
-| `MelvorBase:ToxicResin` | Toxic Resin | 1 | Combat | Firemaking |
-| `MelvorBase:TreantRemains` | Treant Remains | 1 | Woodcutting | Firemaking |
-| `MelvorBase:TroutSushi` | Trout Sushi | 34 | Cooking, Thieving | Cooking |
-| `MelvorBase:TrueShotPotion` | True-Shot Potion | 1 | Herblore | Quest(MQ11) |
-| `MelvorBase:TunaSharkSushi` | Tuna Shark Sushi | 384 | Cooking | Herblore |
-| `MelvorBase:UncutDiamond` | Uncut Diamond | 254 | Combat, Mining, Ranching, Thieving | Crafting, Herblore |
-| `MelvorBase:UncutEmerald` | Uncut Emerald | 90 | Combat, Mining, Ranching, Thieving | Crafting, Herblore |
-| `MelvorBase:UncutJadestone` | Uncut Jadestone | 449 | Mining, Ranching, Thieving | Crafting |
-| `MelvorBase:UncutRuby` | Uncut Ruby | 60 | Combat, Mining, Ranching, Thieving | Crafting |
-| `MelvorBase:UncutSapphire` | Uncut Sapphire | 36 | Combat, Mining, Ranching, Thieving | Crafting |
-| `MelvorBase:UncutTopaz` | Uncut Topaz | 20 | Mining, Ranching, Thieving | Crafting |
-| `MelvorBase:UnpoweredOrb` | Unpowered Orb | 9 | Combat, Crafting, Shop, Thieving | Beastcrafting, Runecrafting |
-| `MelvorBase:VampireFang` | Vampire Fang | 15 | Combat | Herblore |
-| `MelvorBase:VolatileFireRune` | Volatile Fire Rune | 1 | Runecrafting | Quest(MQ5) |
-| `MelvorBase:VultureFeather` | Vulture Feather | 18 | Hunting | Beastcrafting |
-| `MelvorBase:WaterBattlestaff` | Water Battlestaff | 362 | Runecrafting, Thieving | Shop |
-| `MelvorBase:WaterRune` | Water Rune | 1 | Combat, Runecrafting, Thieving | Beastcrafting, ItemUpgrade, Runecrafting |
-| `MelvorBase:WaterWizardBoots` | Water Wizard Boots | 72 | Runecrafting, Thieving | ItemUpgrade |
-| `MelvorBase:WaterWizardBottoms` | Water Wizard Bottoms | 107 | Runecrafting | ItemUpgrade |
-| `MelvorBase:WaterWizardHat` | Water Wizard Hat | 67 | Runecrafting | ItemUpgrade |
-| `MelvorBase:WaterWizardRobes` | Water Wizard Robe | 147 | Combat, Runecrafting | ItemUpgrade |
-| `MelvorBase:WatermelonSeed` | Watermelon Seed | 29 | Thieving | Farming |
-| `MelvorBase:Wheat` | Wheat | 1 | Farming, Thieving | Farming(Mill) |
-| `MelvorBase:WheatSeed` | Wheat Seed | 15 | Thieving | Farming |
-| `MelvorBase:WildebeastHorn` | Wildebeast Horn | 71 | Hunting | Beastcrafting |
-| `MelvorBase:WillowBoomerang` | Willow Boomerang | 13 | Fletching, Shop | Herblore |
-| `MelvorBase:WillowLog` | Willow Log | 17 | Combat, Farming, Thieving, Woodcutting | Crafting, Firemaking, Fletching, Runecrafting, Shop, Smithing |
-| `MelvorBase:WillowTreeSeed` | Willow Tree Seed | 984 | Combat, Woodcutting | Farming |
-| `MelvorBase:WindRipperScale` | Wind Ripper Scale | 1000 | Combat | ItemUpgrade, Shop |
-| `MelvorBase:Wine` | Wine | 20 | Shop | Cooking, Shop |
-| `MelvorBase:WolfFang` | Wolf Fang | 3 | Combat, Hunting, Ranching | Beastcrafting, Herblore |
-| `MelvorBase:WolfFur` | Wolf Fur | 41 | Combat, Hunting, Ranching, Thieving | Beastcrafting |
-| `MelvorBase:Wool` | Wool | 3 | Ranching, Thieving | Crafting, Runecrafting |
-| `MelvorBase:WurmLure` | Wurm Lure | 2955 | Combat | Shop |
-| `MelvorBase:WyvernHorn` | Wyvern Horn | 4 | Combat | Herblore |
-| `MelvorBase:YewLog` | Yew Log | 73 | Farming, Thieving, Woodcutting | Beastcrafting, Crafting, Firemaking, Fletching, Herblore, Runecrafting, Shop, Smithing |
-| `MelvorBase:YewTreeSeed` | Yew Tree Seed | 4831 | Woodcutting | Farming |
+| `MelvorBase:BucketofWater` | 一桶水 | 1 | 商店, 扒窃 | 烹饪, 商店 |
+| `MelvorBase:BucketofSand` | 一桶沙 | 1 | 战斗, 商店, 扒窃 | 锻造 |
+| `MelvorBase:MarigoldSeed` | 万寿菊种子 | 3217 | 战斗 | 农务, 商店 |
+| `MelvorBase:VolatileFireRune` | 不稳定的火焰符文 | 1 | 符文锻造 | Quest(MQ5) |
+| `MelvorBase:Silk` | 丝线 | 2 | 畜牧, 扒窃 | 猎物加工, 制造, 符文锻造, 商店 |
+| `MelvorBase:SilkbackFibre` | 丝背圣甲虫纤维 | 1 | 战斗 | 制造 |
+| `MelvorBase:Flax` | 亚麻 | 1 | 战斗, 伐木 | 制造, Farming(Mill), 商店 |
+| `MelvorBase:WyvernHorn` | 亚龙角 | 4 | 战斗 | 草药学 |
+| `MelvorBase:BankBox` | 仓库盒 | 127250 | 扒窃 | 商店 |
+| `MelvorBase:GracefulHeadwear` | 优雅帽子 | 99145 | 商店 | ItemUpgrade |
+| `MelvorBase:GracefulBody` | 优雅背心 | 99145 | 商店 | ItemUpgrade |
+| `MelvorBase:GracefulPants` | 优雅裤子 | 99145 | 商店 | ItemUpgrade |
+| `MelvorBase:GracefulBoots` | 优雅靴 | 99145 | 商店 | ItemUpgrade |
+| `MelvorBase:ElementalWizardBottoms` | 元素巫师下装 | 1728 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:ElementalWizardHat` | 元素巫师帽 | 1529 | 战斗, 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ElementalWizardRobes` | 元素巫师长袍 | 1957 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:ElementalWizardBoots` | 元素巫师靴 | 1758 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:SeersIncense` | 先知熏香 | 1 | 草药学 | 生火 |
+| `MelvorBase:RabbitFur` | 兔毛 | 39 | 狩猎 | 猎物加工, 草药学 |
+| `MelvorBase:RabbitFoot` | 兔脚 | 509 | 狩猎 | 猎物加工 |
+| `MelvorBase:KelsarinStaff` | 凯尔萨林法杖 | 27765 | 战斗 | 商店 |
+| `MelvorBase:SpikemossLeaf` | 刺苔叶 | 5 | 战斗, 伐木 | 制造, 草药学 |
+| `MelvorBase:ToxicResin` | 剧毒树脂 | 1 | 战斗 | 生火 |
+| `MelvorBase:PoisonousStem` | 剧毒树茎 | 4 | 战斗 | 草药学 |
+| `MelvorBase:PoisonousGland` | 剧毒腺体 | 3 | 战斗 | 草药学 |
+| `MelvorBase:ReinforcedString` | 加固的线 | 6 | 制造, 扒窃 | 猎物加工, 制造, 商店, 锻造 |
+| `MelvorBase:GarToragCore` | 加尔·托拉格核心 | 2300008 | 狩猎 | 猎物加工 |
+| `MelvorBase:Fertiliser` | 化肥 | 1 | 畜牧 | 商店 |
+| `MelvorBase:BankChestKeyHalfA` | 半把仓库宝箱钥匙（a） | 87590 | 扒窃 | ItemUpgrade |
+| `MelvorBase:BankChestKeyHalfB` | 半把仓库宝箱钥匙（b） | 75674 | 扒窃 | ItemUpgrade |
+| `MelvorBase:ThugChestKeyHalfA` | 半把恶棍宝箱钥匙（a） | 2765 | 扒窃 | ItemUpgrade |
+| `MelvorBase:ThugChestKeyHalfB` | 半把恶棍宝箱钥匙（b） | 13487 | 扒窃 | ItemUpgrade |
+| `MelvorBase:RanchersChestKeyHalfA` | 半把牧场主宝箱钥匙（a） | 15037 | 扒窃 | ItemUpgrade |
+| `MelvorBase:RanchersChestKeyHalfB` | 半把牧场主宝箱钥匙（b） | 54388 | 扒窃 | ItemUpgrade |
+| `MelvorBase:BeastChestKeyHalfA` | 半把野兽宝箱钥匙（a） | 195358 | 扒窃 | ItemUpgrade |
+| `MelvorBase:BeastChestKeyHalfB` | 半把野兽宝箱钥匙（b） | 326771 | 扒窃 | ItemUpgrade |
+| `MelvorBase:AttunedEssence` | 协调精华 | 1 | 战斗, 采矿, 扒窃 | 草药学 |
+| `MelvorBase:Pumpkin` | 南瓜 | 57 | 战斗, 农务 | 烹饪 |
+| `MelvorBase:PumpkinSeed` | 南瓜种子 | 170 | 战斗, 扒窃 | 农务 |
+| `MelvorBase:Cabbage` | 卷心菜 | 18 | 农务 | 烹饪, 农务, 草药学 |
+| `MelvorBase:CabbageSeed` | 卷心菜种子 | 134 | 扒窃 | 农务 |
+| `MelvorBase:Slime` | 史莱姆 | 1 | 战斗 | 草药学, 商店 |
+| `MelvorBase:SunflowerSeed` | 向日葵种子 | 1609 | 战斗 | 农务, 商店 |
+| `MelvorBase:VampireFang` | 吸血鬼獠牙 | 15 | 战斗 | 草药学 |
+| `MelvorBase:Potato` | 土豆 | 2 | 战斗, 农务, 扒窃 | 烹饪 |
+| `MelvorBase:PotatoSeed` | 土豆种子 | 1 | 战斗, 扒窃 | 农务 |
+| `MelvorBase:WurmLure` | 地龙诱饵 | 2955 | 战斗 | 商店 |
+| `MelvorBase:BasicWizardMitts` | 基础巫师拳套 | 1676 | 战斗 | 商店 |
+| `MelvorBase:BasicBait` | 基础诱饵 | 1 | 烹饪, 扒窃 | 商店 |
+| `MelvorBase:BasicDough` | 基础面团 | 2 | 烹饪, 商店, 扒窃 | 烹饪 |
+| `MelvorBase:Nightreed` | 夜芦 | 1 | 战斗, 农务 | 制造, 草药学 |
+| `MelvorBase:NightreedSeed` | 夜芦种子 | 7 | 战斗, 狩猎 | 农务 |
+| `MelvorBase:NightreedBraid` | 夜芦编织物 | 4 | 制造 | 猎物加工, 制造, 符文锻造 |
+| `MelvorBase:EarthWizardBottoms` | 大地巫师下装 | 107 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:EarthWizardHat` | 大地巫师帽 | 67 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:EarthWizardRobes` | 大地巫师长袍 | 147 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:EarthWizardBoots` | 大地巫师靴 | 72 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:EarthBattlestaff` | 大地战斗法杖 | 377 | 符文锻造, 扒窃 | 商店 |
+| `MelvorBase:EarthRune` | 大地符文 | 1 | 战斗, 符文锻造, 扒窃 | 猎物加工, 草药学, ItemUpgrade, 符文锻造 |
+| `MelvorBase:BigBone` | 大型骨头 | 8 | 战斗, 狩猎, 扒窃 | 猎物加工, 烹饪, 生火, 草药学 |
+| `MelvorBase:CombinationPizza` | 大杂烩披萨 | 217 | 烹饪 | 商店 |
+| `MelvorBase:AirWizardBottoms` | 大气巫师下装 | 107 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:AirWizardHat` | 大气巫师帽 | 67 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:AirWizardRobes` | 大气巫师长袍 | 147 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:AirWizardBoots` | 大气巫师靴 | 72 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:AirBattlestaff` | 大气战斗法杖 | 347 | 符文锻造 | 商店 |
+| `MelvorBase:AirRune` | 大气符文 | 1 | 战斗, 符文锻造, 扒窃 | 猎物加工, ItemUpgrade, 符文锻造, 商店 |
+| `MelvorBase:Garlic` | 大蒜 | 6 | 农务, 扒窃 | 烹饪, 商店 |
+| `MelvorBase:GarlicSeed` | 大蒜种子 | 6 | 扒窃 | 农务 |
+| `MelvorBase:OxilymeHerb` | 奥克西利姆草 | 8 | 农务 | 草药学 |
+| `MelvorBase:OxilymeHerbSeed` | 奥克西利姆草种子 | 74 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:Cheese` | 奶酪 | 4 | 烹饪, 商店, 扒窃 | 烹饪 |
+| `MelvorBase:GemstoneFragment` | 宝石碎片 | 143 | 畜牧, 扒窃 | 商店 |
+| `MelvorBase:SushiBase` | 寿司醋饭 | 22 | 烹饪, 商店, 扒窃 | 烹饪 |
+| `MelvorBase:SmallRedDragonscale` | 小型红龙鳞 | 1 | 战斗, 畜牧 | 猎物加工, 商店 |
+| `MelvorBase:SmallGreenDragonscale` | 小型绿龙鳞 | 1 | 战斗, 畜牧 | 猎物加工 |
+| `MelvorBase:SmallBlueDragonscale` | 小型蓝龙鳞 | 1 | 战斗, 畜牧 | 猎物加工 |
+| `MelvorBase:SmallBlackDragonscale` | 小型黑龙鳞 | 1 | 战斗, 畜牧 | 猎物加工 |
+| `MelvorBase:SmallDragonBone` | 小型龙骨 | 105 | 战斗 | 猎物加工 |
+| `MelvorBase:Wheat` | 小麦 | 1 | 农务, 扒窃 | Farming(Mill) |
+| `MelvorBase:WheatSeed` | 小麦种子 | 15 | 扒窃 | 农务 |
+| `MelvorBase:LavaWizardBottoms` | 岩浆巫师下装 | 539 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:LavaWizardHat` | 岩浆巫师帽 | 367 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:LavaWizardRobes` | 岩浆巫师长袍 | 709 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:LavaWizardBoots` | 岩浆巫师靴 | 418 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:LargeBone` | 巨型骨头 | 85 | 战斗, 狩猎 | 猎物加工 |
+| `MelvorBase:GiantFishBait` | 巨型鱼饵 | 19 | 战斗, 烹饪 | 烹饪 |
+| `MelvorBase:GiantEagleFeather` | 巨鹰羽毛 | 32 | 狩猎 | 猎物加工, 制造, ItemUpgrade |
+| `MelvorBase:BarrentoeHerb` | 巴伦托尔草 | 25 | 农务 | 草药学 |
+| `MelvorBase:BarrentoeHerbSeed` | 巴伦托尔草种子 | 737 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:SpectreArrow` | 幽灵箭矢 | 26 | 战斗, ItemUpgrade | 草药学 |
+| `MelvorBase:SpectreEctoplasm` | 幽灵虚无质 | 335 | 狩猎 | 猎物加工, ItemUpgrade, 商店 |
+| `MelvorBase:CulToragCore` | 库尔·托拉格核心 | 2638244 | 狩猎 | 猎物加工, 锻造 |
+| `MelvorBase:Bowstring` | 弓弦 | 3 | 制造, 商店, 扒窃 | 猎物加工, 弓匠, 商店 |
+| `MelvorBase:FortifiedString` | 强化的线 | 52 | 制造, 扒窃 | 猎物加工, 制造, 商店, 锻造 |
+| `MelvorBase:RainbowSlime` | 彩虹史莱姆 | 483 | 战斗 | ItemUpgrade, 商店 |
+| `MelvorBase:MindRune` | 心灵符文 | 1 | 战斗, 符文锻造, 扒窃 | 猎物加工, 草药学, 符文锻造 |
+| `MelvorBase:ToragHide` | 托拉格皮 | 265 | 狩猎 | 制造 |
+| `MelvorBase:ToragLeather` | 托拉格皮革 | 553 | 制造 | 猎物加工, 商店 |
+| `MelvorBase:LarxHerb` | 拉克斯草 | 17 | 农务 | 草药学 |
+| `MelvorBase:LarxHerbSeed` | 拉克斯草种子 | 223 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:ClimbingGloves` | 攀爬手套 | 1 | 制造 | Quest(MQ4) |
+| `MelvorBase:ClimbingHarness` | 攀爬系带 | 1 | 制造 | Quest(MQ4) |
+| `MelvorBase:ClimbingRope` | 攀爬绳索 | 1 | 制造 | Quest(MQ4) |
+| `MelvorBase:ClimbingHook` | 攀爬钩 | 1 | 锻造 | Quest(MQ4) |
+| `MelvorBase:ClimbingBoots` | 攀爬靴 | 1 | 制造 | Quest(MQ4) |
+| `MelvorBase:ReliefRationsSeafood` | 救济口粮（海鲜） | 1 | 烹饪 | Quest(MQ9) |
+| `MelvorBase:ReliefRationsVeggie` | 救济口粮（素食） | 1 | 烹饪 | Quest(MQ9) |
+| `MelvorBase:ReliefRationsMeat` | 救济口粮（肉类） | 1 | 烹饪 | Quest(MQ9) |
+| `MelvorBase:SporlyleHerb` | 斯波里尔草 | 12 | 农务 | 草药学 |
+| `MelvorBase:SporlyleHerbSeed` | 斯波里尔草种子 | 113 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:UnpoweredOrb` | 无动力球体 | 9 | 战斗, 制造, 商店, 扒窃 | 猎物加工, 符文锻造 |
+| `MelvorBase:HeadlessBolts` | 无头弩箭 | 3 | 锻造 | 弓匠 |
+| `MelvorBase:HeadlessArrows` | 无头箭 | 1 | 战斗, 弓匠, 商店 | 弓匠, 商店 |
+| `MelvorBase:Stardust` | 星尘 | 17 | 战斗, 采矿, 扒窃 | 制造, 草药学, 符文锻造 |
+| `MelvorBase:StarblightPowderSack` | 星蚀粉尘袋 | 17 | 战斗 | 草药学 |
+| `MelvorBase:AstralRune` | 星象符文 | 19 | 战斗, 符文锻造, 扒窃 | 制造, 草药学, 符文锻造 |
+| `MelvorBase:NormalLog` | 普通原木 | 3 | 战斗, 制造, 农务, 狩猎, 锻造, 扒窃, 伐木 | 生火, 弓匠, Quest(AGlitteringTrap), Quest(HarvestFestival), Quest(LifesABeach), Quest(MageintheMaking), Quest(MorallyEthicalGraverobbing), Quest(PackingLunch), Quest(SeedsofSustenance), Quest(SettingDownRoots), Quest(TheFourSentries), Quest(TheSealedGrove), 商店 |
+| `MelvorBase:ShadowFoxFur` | 暗影狐毛 | 349 | 狩猎 | 猎物加工 |
+| `MelvorBase:Duskleaf` | 暮色叶 | 11 | 伐木 | 制造, 农务, 草药学, 商店 |
+| `MelvorBase:MantalymeHerb` | 曼塔里姆草 | 9 | 农务 | 生火, 草药学 |
+| `MelvorBase:MantalymeHerbSeed` | 曼塔里姆草种子 | 32 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:Moonscale` | 月鳞 | 176 | 狩猎 | 猎物加工, 草药学 |
+| `MelvorBase:Stick` | 木棒 | 1 | 战斗, 扒窃, 伐木 | 猎物加工, 制造, 草药学 |
+| `MelvorBase:UncutRuby` | 未加工的红宝石 | 60 | 战斗, 采矿, 畜牧, 扒窃 | 制造 |
+| `MelvorBase:UncutEmerald` | 未加工的绿宝石 | 90 | 战斗, 采矿, 畜牧, 扒窃 | 制造, 草药学 |
+| `MelvorBase:UncutJadestone` | 未加工的翡翠 | 449 | 采矿, 畜牧, 扒窃 | 制造 |
+| `MelvorBase:UncutSapphire` | 未加工的蓝宝石 | 36 | 战斗, 采矿, 畜牧, 扒窃 | 制造 |
+| `MelvorBase:UncutDiamond` | 未加工的钻石 | 254 | 战斗, 采矿, 畜牧, 扒窃 | 制造, 草药学 |
+| `MelvorBase:UncutTopaz` | 未加工的黄宝石 | 20 | 采矿, 畜牧, 扒窃 | 制造 |
+| `MelvorBase:StripedHyenaHide` | 条纹鬣狗皮 | 102 | 狩猎, 扒窃 | 猎物加工, 制造, 商店 |
+| `MelvorBase:StripedHyenaLeather` | 条纹鬣狗皮革 | 103 | 制造, 商店 | 猎物加工, 商店 |
+| `MelvorBase:MapleLog` | 枫木 | 33 | 扒窃, 伐木 | 猎物加工, 制造, 生火, 弓匠, 商店 |
+| `MelvorBase:TeakLog` | 柚木 | 25 | 农务, 扒窃, 伐木 | 制造, 生火, 弓匠, Quest(MQ9), 符文锻造, 商店 |
+| `MelvorBase:TeakTreeSeed` | 柚树种子 | 1635 | 伐木 | 农务 |
+| `MelvorBase:WillowLog` | 柳木 | 17 | 战斗, 农务, 扒窃, 伐木 | 制造, 生火, 弓匠, 符文锻造, 商店, 锻造 |
+| `MelvorBase:WillowBoomerang` | 柳木回旋镖 | 13 | 弓匠, 商店 | 草药学 |
+| `MelvorBase:WillowTreeSeed` | 柳树种子 | 984 | 战斗, 伐木 | 农务 |
+| `MelvorBase:TreantRemains` | 树人残骸 | 1 | 伐木 | 生火 |
+| `MelvorBase:PeachTreeSeed` | 桃树种子 | 360 | 扒窃 | 农务 |
+| `MelvorBase:MahoganyLog` | 桃花心木 | 46 | 农务, 扒窃, 伐木 | 猎物加工, 制造, 生火, 弓匠, 商店 |
+| `MelvorBase:MahoganyTreeSeed` | 桃花心木种子 | 2701 | 伐木 | 农务 |
+| `MelvorBase:ThornbackLizardSpike` | 棘背蜥蜴的尖刺 | 24 | 狩猎 | 猎物加工, 制造, 草药学, 锻造 |
+| `MelvorBase:Cherry` | 樱桃 | 26 | 农务 | 烹饪 |
+| `MelvorBase:CherryTreeSeed` | 樱桃树种子 | 405 | 扒窃 | 农务 |
+| `MelvorBase:Orange` | 橘子 | 13 | 农务 | 烹饪, 草药学 |
+| `MelvorBase:OrangeTreeSeed` | 橘树种子 | 386 | 扒窃 | 农务 |
+| `MelvorBase:OakLog` | 橡木 | 6 | 战斗, 农务, 扒窃, 伐木 | 烹饪, 制造, 生火, 弓匠, Quest(AGlitteringTrap), Quest(HarvestFestival), Quest(LifesABeach), Quest(MageintheMaking), Quest(MorallyEthicalGraverobbing), Quest(PackingLunch), Quest(SeedsofSustenance), Quest(SettingDownRoots), Quest(TheFourSentries), Quest(TheSealedGrove), 商店 |
+| `MelvorBase:OakBow` | 橡木弓 | 48 | 战斗, 弓匠, 扒窃 | 草药学 |
+| `MelvorBase:OakTreeSeed` | 橡树种子 | 486 | 战斗, 伐木 | 农务 |
+| `MelvorBase:DeathRune` | 死亡符文 | 2 | 战斗, 符文锻造, 商店, 扒窃 | 猎物加工, 符文锻造 |
+| `MelvorBase:PoisonousSack` | 毒药袋 | 11 | 战斗 | 草药学 |
+| `MelvorBase:PoisonFishPotionP1A` | 毒鱼药水P1-A | 1 | 草药学 | 商店 |
+| `MelvorBase:SoupBase` | 汤底 | 35 | 烹饪, 商店 | 烹饪 |
+| `MelvorBase:DrownedOrb` | 沉渊之球 | 256128 | 战斗 | 商店 |
+| `MelvorBase:DustWizardBottoms` | 沙尘巫师下装 | 222 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:DustWizardHat` | 沙尘巫师帽 | 167 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:DustWizardRobes` | 沙尘巫师长袍 | 301 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:DustWizardBoots` | 沙尘巫师靴 | 175 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:SandWurmLeather` | 沙漠地龙皮革 | 892 | 制造 | 猎物加工 |
+| `MelvorBase:SandDrakeScale` | 沙龙蜥鳞片 | 29 | 战斗 | ItemUpgrade |
+| `MelvorBase:SwampSnakeskin` | 沼泽蛇皮 | 71 | 狩猎 | 猎物加工, 制造 |
+| `MelvorBase:MudWizardBottoms` | 泥土巫师下装 | 393 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:MudWizardHat` | 泥土巫师帽 | 289 | 战斗, 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:MudWizardRobes` | 泥土巫师长袍 | 324 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:MudWizardBoots` | 泥土巫师靴 | 311 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:Onion` | 洋葱 | 3 | 农务, 扒窃 | 烹饪, 农务, 商店 |
+| `MelvorBase:OnionSeed` | 洋葱种子 | 2 | 战斗, 扒窃 | 农务 |
+| `MelvorBase:SnapeGrassSeed` | 活血草种子 | 36 | 扒窃 | 农务 |
+| `MelvorBase:WaterWizardBottoms` | 流水巫师下装 | 107 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:WaterWizardHat` | 流水巫师帽 | 67 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:WaterWizardRobes` | 流水巫师长袍 | 147 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:WaterWizardBoots` | 流水巫师靴 | 72 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:WaterBattlestaff` | 流水战斗法杖 | 362 | 符文锻造, 扒窃 | 商店 |
+| `MelvorBase:WaterRune` | 流水符文 | 1 | 战斗, 符文锻造, 扒窃 | 猎物加工, ItemUpgrade, 符文锻造 |
+| `MelvorBase:SeaGriffinArrow` | 海狮鹫箭矢 | 1 | 弓匠 | Quest(MQ11) |
+| `MelvorBase:SeaGriffinFeather` | 海狮鹫羽毛 | 1 | 战斗 | 弓匠 |
+| `MelvorBase:SiltWebbing` | 淤泥蛛丝 | 1 | 战斗 | 制造 |
+| `MelvorBase:ChaosRune` | 混沌符文 | 2 | 战斗, 符文锻造, 扒窃 | 草药学, 符文锻造 |
+| `MelvorBase:BlackFang` | 漆黑獠牙 | 84 | 狩猎 | 猎物加工, ItemUpgrade |
+| `MelvorBase:PenrilHerb` | 潘利尔草 | 5 | 农务 | 烹饪, 草药学 |
+| `MelvorBase:PenrilHerbSeed` | 潘利尔草种子 | 10 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:FireWizardBottoms` | 火焰巫师下装 | 107 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:FireWizardHat` | 火焰巫师帽 | 67 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:FireWizardRobes` | 火焰巫师长袍 | 147 | 战斗, 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:FireWizardBoots` | 火焰巫师靴 | 72 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:FireBattlestaff` | 火焰战斗法杖 | 397 | 符文锻造, 扒窃 | 商店 |
+| `MelvorBase:FireStaff` | 火焰法杖 | 329 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:FireRune` | 火焰符文 | 2 | 战斗, 符文锻造, 扒窃 | 猎物加工, 草药学, ItemUpgrade, 符文锻造 |
+| `MelvorBase:Ash` | 灰烬 | 3 | 战斗, 生火 | 草药学 |
+| `MelvorBase:AshenLog` | 灰烬原木 | 212 | 农务, 伐木 | 生火, 商店 |
+| `MelvorBase:AshenTreeSeed` | 灰烬树种子 | 7808 | 伐木 | 农务 |
+| `MelvorBase:SoulRune` | 灵魂符文 | 10 | 战斗, 符文锻造 | 猎物加工, 制造, 草药学, ItemUpgrade |
+| `MelvorBase:SpiritStrand` | 灵魂绞线 | 183 | 狩猎 | 制造 |
+| `MelvorBase:SmokeWizardBottoms` | 烟霭巫师下装 | 393 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:SmokeWizardHat` | 烟霭巫师帽 | 289 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:SmokeWizardRobes` | 烟霭巫师长袍 | 324 | 战斗, 符文锻造 | ItemUpgrade |
+| `MelvorBase:SmokeWizardBoots` | 烟霭巫师靴 | 311 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:Charcoal` | 焦炭 | 3 | 战斗, 生火, 扒窃 | 农务, 草药学, 商店 |
+| `MelvorBase:Cinder` | 煤渣 | 3 | 生火 | 草药学, 商店 |
+| `MelvorBase:Coal` | 煤炭 | 5 | 战斗, 采矿, 扒窃 | 农务, 草药学, 锻造 |
+| `MelvorBase:Soot` | 煤烟 | 3 | 生火, 扒窃 | 草药学, 商店 |
+| `MelvorBase:MoltenGlass` | 熔融玻璃 | 2 | 战斗, 生火, 锻造, 扒窃 | 制造, 商店 |
+| `MelvorBase:Milk` | 牛奶 | 1 | 畜牧, 扒窃 | 烹饪, 商店 |
+| `MelvorBase:Cowhide` | 牛皮 | 8 | 战斗, 狩猎, 畜牧, 扒窃 | 制造, 商店 |
+| `MelvorBase:Beef` | 牛肉 | 10 | 战斗, 烹饪, 扒窃 | 烹饪, 草药学 |
+| `MelvorBase:BeefSandwich` | 牛肉三明治 | 104 | 烹饪, 扒窃 | 烹饪 |
+| `MelvorBase:GriffinTalon` | 狮鹫利爪 | 130 | 狩猎 | 猎物加工, 草药学 |
+| `MelvorBase:GriffinBow` | 狮鹫弓 | 5198 | 猎物加工 | ItemUpgrade |
+| `MelvorBase:GriffinFeather` | 狮鹫羽毛 | 51 | 狩猎 | 猎物加工, ItemUpgrade |
+| `MelvorBase:WolfFur` | 狼毛 | 41 | 战斗, 狩猎, 畜牧, 扒窃 | 猎物加工 |
+| `MelvorBase:WolfFang` | 狼牙 | 3 | 战斗, 狩猎, 畜牧 | 猎物加工, 草药学 |
+| `MelvorBase:RaptorTalon` | 猛禽利爪 | 61 | 狩猎 | 猎物加工 |
+| `MelvorBase:Corn` | 玉米 | 8 | 农务, 扒窃 | 烹饪, 农务, Farming(Mill) |
+| `MelvorBase:CornSeed` | 玉米种子 | 16 | 扒窃 | 农务 |
+| `MelvorBase:GlassJar` | 玻璃罐 | 7 | 制造, 商店 | 制造, ItemUpgrade |
+| `MelvorBase:AmbervineLeaf` | 琥珀藤叶 | 3 | 战斗, 伐木 | 制造, 生火, 草药学 |
+| `MelvorBase:ToxicButterflyinaJar` | 瓶中毒蝶 | 1 | 狩猎 | 草药学 |
+| `MelvorBase:SkullButterflyinaJar` | 瓶中骷髅蝶 | 604 | 狩猎 | 猎物加工 |
+| `MelvorBase:Sugarcane` | 甘蔗 | 1 | 农务 | Farming(Mill) |
+| `MelvorBase:SugarcaneStalk` | 甘蔗杆 | 15 | 扒窃 | 农务 |
+| `MelvorBase:SweetDough` | 甜面团 | 23 | 烹饪, 商店, 扒窃 | 烹饪 |
+| `MelvorBase:RawGlowingSquid` | 生发光乌贼 | 613 | 战斗, 钓鱼 | 烹饪 |
+| `MelvorBase:RawGlowingJellyfish` | 生发光水母 | 314 | 战斗, 钓鱼 | 烹饪, 草药学 |
+| `MelvorBase:RawGiantEel` | 生巨鳗 | 1100 | 钓鱼 | 烹饪 |
+| `MelvorBase:RawMoonlightMinnow` | 生月光鲦鱼 | 22 | 钓鱼 | 烹饪, 草药学 |
+| `MelvorBase:RawSardine` | 生沙丁鱼 | 13 | 钓鱼, 扒窃 | 烹饪 |
+| `MelvorBase:RawSeaBass` | 生海鲈鱼 | 179 | 战斗, 钓鱼 | 烹饪 |
+| `MelvorBase:RawSeaBream` | 生海鲷 | 84 | 钓鱼 | 烹饪 |
+| `MelvorBase:RawBeef` | 生牛肉 | 1 | 战斗, 狩猎, 畜牧, 扒窃 | 烹饪 |
+| `MelvorBase:RawPike` | 生狗鱼 | 65 | 钓鱼, 扒窃 | 烹饪 |
+| `MelvorBase:RawLionfish` | 生狮子鱼 | 165 | 战斗, 钓鱼 | 烹饪 |
+| `MelvorBase:RawGriffinSteak` | 生狮鹫肉排 | 1 | 狩猎 | 烹饪 |
+| `MelvorBase:RawMeat` | 生肉 | 1 | 狩猎, 畜牧 | 猎物加工, 烹饪 |
+| `MelvorBase:RawGlowfin` | 生荧光鳍鱼 | 28 | 战斗, 钓鱼 | 烹饪 |
+| `MelvorBase:Lettuce` | 生菜 | 4 | 农务, 扒窃 | 烹饪, 草药学 |
+| `MelvorBase:LettuceSeed` | 生菜种子 | 5 | 战斗, 扒窃 | 农务 |
+| `MelvorBase:RawShrimp` | 生虾 | 5 | 钓鱼, 扒窃 | 烹饪, 商店 |
+| `MelvorBase:RawMantaRay` | 生蝠鲼 | 830 | 钓鱼 | 烹饪 |
+| `MelvorBase:RawTuna` | 生金枪鱼 | 313 | 战斗, 钓鱼 | 烹饪 |
+| `MelvorBase:RawSoulfin` | 生魂鳍鱼 | 1 | 钓鱼 | 草药学 |
+| `MelvorBase:RawPerch` | 生鲈鱼 | 26 | 钓鱼, 扒窃 | 烹饪 |
+| `MelvorBase:RawSalmon` | 生鲑鱼 | 65 | 战斗, 钓鱼, 扒窃 | 烹饪 |
+| `MelvorBase:RawShark` | 生鲨鱼 | 513 | 钓鱼 | 烹饪 |
+| `MelvorBase:RawMackerel` | 生鲭鱼 | 16 | 战斗, 钓鱼 | 烹饪, 草药学 |
+| `MelvorBase:RawHerring` | 生鲱鱼 | 15 | 钓鱼, 扒窃 | 烹饪 |
+| `MelvorBase:RawWhale` | 生鲸鱼 | 4500 | 钓鱼 | 烹饪 |
+| `MelvorBase:RawStripedMullet` | 生鲻鱼 | 151 | 钓鱼 | 烹饪 |
+| `MelvorBase:RawCod` | 生鳕鱼 | 87 | 战斗, 钓鱼 | 烹饪, 草药学 |
+| `MelvorBase:RawTrout` | 生鳟鱼 | 42 | 战斗, 钓鱼 | 烹饪 |
+| `MelvorBase:RawChicken` | 生鸡肉 | 2 | 战斗, 狩猎, 畜牧, 扒窃 | 烹饪 |
+| `MelvorBase:RawLobster` | 生龙虾 | 80 | 钓鱼, 扒窃 | 烹饪 |
+| `MelvorBase:RanchingPotionP2A` | 畜牧药水P2-A | 4 | 草药学 | 商店 |
+| `MelvorBase:Tomato` | 番茄 | 10 | 农务 | 烹饪 |
+| `MelvorBase:TomatoSeed` | 番茄种子 | 81 | 扒窃 | 农务 |
+| `MelvorBase:ScabjawBeastHorn` | 疤颚兽角 | 173 | 狩猎, 扒窃 | 猎物加工, 草药学 |
+| `MelvorBase:PlaguewingHeart` | 瘟翼之心 | 164 | 战斗 | ItemUpgrade, 商店 |
+| `MelvorBase:RoyalHoney` | 皇族蜂蜜 | 354 | 战斗 | ItemUpgrade, 商店 |
+| `MelvorBase:Leather` | 皮革 | 3 | 战斗, 制造, 商店, 扒窃 | 猎物加工, 制造, ItemUpgrade, 商店 |
+| `MelvorBase:StoneArrowtips` | 石制箭头 | 1 | 锻造 | 弓匠 |
+| `MelvorBase:StoneArrows` | 石制箭矢 | 3 | 战斗, 弓匠 | Quest(MQ1) |
+| `MelvorBase:Stone` | 石头 | 2 | 战斗, 采矿, 扒窃 | 制造, 商店, 锻造 |
+| `MelvorBase:Sandstone` | 砂石 | 25 | 战斗 | 草药学 |
+| `MelvorBase:SandCrystal` | 砂石结晶 | 11 | 战斗 | 商店 |
+| `MelvorBase:GroundDreamleaf` | 研磨后的梦境之叶 | 1 | 猎物加工 | 草药学 |
+| `MelvorBase:CrushedBone` | 破碎骨头 | 2 | 猎物加工 | 草药学 |
+| `MelvorBase:Sulfur` | 硫磺 | 1 | 采矿 | 符文锻造 |
+| `MelvorBase:HardOakLog` | 硬橡木 | 248 | 农务, 扒窃, 伐木 | 制造, 生火, 弓匠, 符文锻造, 商店 |
+| `MelvorBase:HardOakTreeSeed` | 硬橡树种子 | 17308 | 伐木 | 农务 |
+| `MelvorBase:HardElkLeatherCowl` | 硬质马鹿皮革兜帽 | 810 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:HardElkLeatherBody` | 硬质马鹿皮革背心 | 1107 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:HardElkLeatherChaps` | 硬质马鹿皮革长裤 | 958 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:HardElkLeatherBoots` | 硬质马鹿皮革靴 | 661 | 战斗, 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:BlessedLog` | 祝福原木 | 60 | 战斗, 扒窃 | 生火 |
+| `MelvorBase:BlessedWillowLog` | 祝福柳木 | 240 | 战斗 | 生火 |
+| `MelvorBase:BlessedCore` | 祝福核心 | 130 | 战斗 | 生火 |
+| `MelvorBase:BlessedOakLog` | 祝福橡木 | 120 | 战斗 | 生火 |
+| `MelvorBase:BlessedFragment` | 祝福碎片 | 1 | 生火 | 锻造 |
+| `MelvorBase:BlessedIronCore` | 祝福铁核心 | 205 | 战斗 | 生火 |
+| `MelvorBase:MystifyWand` | 神秘魔杖 | 22111 | 扒窃 | 锻造 |
+| `MelvorBase:VultureFeather` | 秃鹫羽毛 | 18 | 狩猎 | 猎物加工 |
+| `MelvorBase:MithrilCrossbowHead` | 秘银十字弩臂 | 194 | 锻造 | 弓匠 |
+| `MelvorBase:MithrilHelmet` | 秘银头盔 | 161 | 锻造 | ItemUpgrade |
+| `MelvorBase:MithrilLantern` | 秘银提灯 | 5 | 锻造 | 生火 |
+| `MelvorBase:MithrilJavelinHeads` | 秘银标枪头 | 7 | 锻造 | 弓匠 |
+| `MelvorBase:MithrilSpearHead` | 秘银矛头 | 167 | 锻造 | 弓匠 |
+| `MelvorBase:MithrilOre` | 秘银矿石 | 18 | 采矿, 扒窃 | 锻造 |
+| `MelvorBase:MithrilArrowtips` | 秘银箭头 | 5 | 锻造 | 弓匠 |
+| `MelvorBase:MithrilArrows` | 秘银箭矢 | 11 | 战斗, 弓匠, 扒窃 | 草药学, ItemUpgrade |
+| `MelvorBase:MithrilPlatelegs` | 秘银胫甲 | 318 | 锻造 | ItemUpgrade |
+| `MelvorBase:MithrilPlatebody` | 秘银胸甲 | 407 | 锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:MithrilBar` | 秘银锭 | 56 | 锻造 | 猎物加工, ItemUpgrade, 商店, 锻造 |
+| `MelvorBase:MithrilBoots` | 秘银靴 | 161 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:EmptyLantern` | 空提灯 | 6 | 制造, 商店, 扒窃 | 商店, 锻造 |
+| `MelvorBase:RuneCrossbowHead` | 符文十字弩臂 | 413 | 锻造 | 猎物加工, 弓匠 |
+| `MelvorBase:RuneMallet` | 符文大锤 | 667 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:RuneHelmet` | 符文头盔 | 365 | 战斗, 锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:RuneLantern` | 符文提灯 | 7 | 锻造 | 生火 |
+| `MelvorBase:RuneJavelinHeads` | 符文标枪头 | 14 | 锻造 | 弓匠 |
+| `MelvorBase:RuneSpearHead` | 符文矛头 | 354 | 锻造 | 弓匠 |
+| `MelvorBase:RuniteOre` | 符文矿石 | 30 | 战斗, 采矿, 扒窃 | 锻造 |
+| `MelvorBase:RuneArrowtips` | 符文箭头 | 10 | 战斗, 锻造 | 弓匠 |
+| `MelvorBase:RuneArrows` | 符文箭矢 | 15 | 战斗, 弓匠, 扒窃 | ItemUpgrade |
+| `MelvorBase:RuneEssence` | 符文精华 | 1 | 采矿, 扒窃 | 符文锻造 |
+| `MelvorBase:RunePlatelegs` | 符文胫甲 | 667 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:RunePlatebody` | 符文胸甲 | 835 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:RuniteBar` | 符文锭 | 137 | 战斗, 锻造, 扒窃 | 猎物加工, 制造, ItemUpgrade, 商店, 锻造 |
+| `MelvorBase:RuneBoots` | 符文靴 | 365 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:BugDust` | 粉尘 | 1 | 战斗 | 草药学 |
+| `MelvorBase:TrueShotPotion` | 精准射击药水 | 1 | 草药学 | Quest(MQ11) |
+| `MelvorBase:RefinedMeteoriteRod` | 精炼陨石杆 | 1424 | 锻造 | 符文锻造 |
+| `MelvorBase:RefinedMeteoriteJavelinHead` | 精炼陨石标枪头 | 397 | 锻造 | 弓匠 |
+| `MelvorBase:RefinedMeteoriteBar` | 精炼陨石锭 | 6076 | 锻造 | 弓匠, 锻造 |
+| `MelvorBase:CarefulExtractorGloves` | 精细萃取手套 | 5877 | 战斗 | 猎物加工 |
+| `MelvorBase:AdamantCrossbowHead` | 精金十字弩臂 | 235 | 锻造 | 弓匠 |
+| `MelvorBase:AdamantHelmet` | 精金头盔 | 307 | 战斗, 锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:AdamantLantern` | 精金提灯 | 7 | 锻造, 扒窃 | 生火 |
+| `MelvorBase:AdamantJavelinHeads` | 精金标枪头 | 9 | 锻造 | 弓匠 |
+| `MelvorBase:AdamantSpearHead` | 精金矛头 | 202 | 锻造 | 弓匠 |
+| `MelvorBase:AdamantiteOre` | 精金矿石 | 22 | 战斗, 采矿, 扒窃 | 锻造 |
+| `MelvorBase:AdamantArrowtips` | 精金箭头 | 6 | 锻造 | 弓匠 |
+| `MelvorBase:AdamantArrows` | 精金箭矢 | 10 | 战斗, 弓匠, 扒窃 | ItemUpgrade |
+| `MelvorBase:AdamantPlatelegs` | 精金胫甲 | 607 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:AdamantPlatebody` | 精金胸甲 | 776 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:AdamantiteBar` | 精金锭 | 76 | 锻造, 扒窃 | 猎物加工, 制造, ItemUpgrade, 商店, 锻造 |
+| `MelvorBase:AdamantBoots` | 精金靴 | 307 | 锻造 | ItemUpgrade |
+| `MelvorBase:Sugar` | 糖 | 1 | Farming(Mill), 扒窃 | 烹饪, 商店 |
+| `MelvorBase:YewLog` | 紫衫木 | 73 | 农务, 扒窃, 伐木 | 猎物加工, 制造, 生火, 弓匠, 草药学, 符文锻造, 商店, 锻造 |
+| `MelvorBase:YewTreeSeed` | 紫衫树种子 | 4831 | 伐木 | 农务 |
+| `MelvorBase:Ruby` | 红宝石 | 64 | 制造, 扒窃 | 猎物加工, 制造, 弓匠 |
+| `MelvorBase:RubyBolts` | 红宝石弩箭 | 22 | 战斗, 弓匠, 扒窃 | ItemUpgrade |
+| `MelvorBase:RubyGemscale` | 红宝石碎片 | 19049 | 战斗 | ItemUpgrade |
+| `MelvorBase:SilverRubyRing` | 红宝石银戒指 | 221 | 战斗, 制造 | ItemUpgrade |
+| `MelvorBase:SilverRubyAmulet` | 红宝石银护符 | 272 | 战斗, 制造 | ItemUpgrade |
+| `MelvorBase:RedwoodLog` | 红杉木 | 342 | 农务, 扒窃, 伐木 | 猎物加工, 制造, 生火, 弓匠, 商店 |
+| `MelvorBase:RedwoodTreeSeed` | 红杉树种子 | 21026 | 伐木 | 农务 |
+| `MelvorBase:RedDragonhide` | 红龙皮 | 58 | 战斗, 畜牧 | 制造, 草药学, 商店 |
+| `MelvorBase:RedDragonhideLeather` | 红龙皮革 | 77 | 制造, 商店 | 猎物加工, 商店 |
+| `MelvorBase:PureEssence` | 纯净精华 | 11 | 战斗, 采矿, 扒窃 | 草药学, 符文锻造, 锻造 |
+| `MelvorBase:String` | 线 | 1 | 制造, 扒窃 | 猎物加工, 制造, 草药学, 商店 |
+| `MelvorBase:Rope` | 绳索 | 5 | 战斗, 制造, 钓鱼, 扒窃 | 制造, 草药学, 商店 |
+| `MelvorBase:Emerald` | 绿宝石 | 100 | 制造, 扒窃 | 猎物加工, 制造, 弓匠, 草药学 |
+| `MelvorBase:EmeraldBolts` | 绿宝石弩箭 | 28 | 战斗, 弓匠, 扒窃 | 草药学, ItemUpgrade |
+| `MelvorBase:EmeraldGemscale` | 绿宝石碎片 | 23057 | 战斗 | ItemUpgrade, 商店, 锻造 |
+| `MelvorBase:GreenToadskin` | 绿色蟾蜍皮 | 57 | 狩猎 | 猎物加工 |
+| `MelvorBase:GreenDragonhide` | 绿龙皮 | 45 | 战斗, 畜牧 | 制造, 商店 |
+| `MelvorBase:GreenDragonhideLeather` | 绿龙皮革 | 44 | 制造, 商店 | 猎物加工 |
+| `MelvorBase:Wool` | 羊毛 | 3 | 畜牧, 扒窃 | 制造, 符文锻造 |
+| `MelvorBase:Feathers` | 羽毛 | 1 | 战斗, 狩猎, 畜牧, 扒窃 | 猎物加工, 制造, 弓匠, ItemUpgrade, 商店 |
+| `MelvorBase:Jadestone` | 翡翠 | 334 | 战斗, 制造, 扒窃 | 猎物加工, 制造, 弓匠 |
+| `MelvorBase:Carrot` | 胡萝卜 | 11 | 农务 | 烹饪, 农务 |
+| `MelvorBase:CarrotSeed` | 胡萝卜种子 | 113 | 扒窃 | 农务 |
+| `MelvorBase:CarrotCake` | 胡萝卜蛋糕 | 876 | 烹饪 | 草药学 |
+| `MelvorBase:Mango` | 芒果 | 15 | 农务 | 烹饪 |
+| `MelvorBase:MangoTreeSeed` | 芒果树种子 | 473 | 扒窃 | 农务 |
+| `MelvorBase:FinToragCore` | 芬·托拉格核心 | 2435303 | 狩猎 | 猎物加工 |
+| `MelvorBase:Cauliflower` | 花椰菜 | 106 | 农务 | 烹饪 |
+| `MelvorBase:CauliflowerSeed` | 花椰菜种子 | 741 | 扒窃 | 农务 |
+| `MelvorBase:Apple` | 苹果 | 14 | 战斗, 农务 | 烹饪 |
+| `MelvorBase:AppleTreeSeed` | 苹果树种子 | 270 | 扒窃 | 农务 |
+| `MelvorBase:ApplePie` | 苹果馅饼 | 143 | 烹饪, 扒窃 | 商店 |
+| `MelvorBase:Strawberry` | 草莓 | 6 | 农务 | 烹饪 |
+| `MelvorBase:StrawberrySeed` | 草莓种子 | 11 | 扒窃 | 农务 |
+| `MelvorBase:StrawberryCake` | 草莓蛋糕 | 338 | 烹饪, 扒窃 | Quest(MQ7) |
+| `MelvorBase:GlowSpore` | 荧光孢子 | 1 | 钓鱼 | 草药学 |
+| `MelvorBase:EmptyVial` | 药瓶包 | 1 | 制造, 生火, 商店, 扒窃 | 制造, 草药学 |
+| `MelvorBase:SteamWizardBottoms` | 蒸汽巫师下装 | 222 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:SteamWizardHat` | 蒸汽巫师帽 | 175 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:SteamWizardRobes` | 蒸汽巫师长袍 | 301 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:SteamWizardBoots` | 蒸汽巫师靴 | 167 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:Sapphire` | 蓝宝石 | 54 | 战斗, 制造, 扒窃 | 猎物加工, 制造, 弓匠, 草药学 |
+| `MelvorBase:SapphireBolts` | 蓝宝石弩箭 | 20 | 战斗, 弓匠, 扒窃 | ItemUpgrade |
+| `MelvorBase:SapphireGemscale` | 蓝宝石碎片 | 19361 | 战斗 | ItemUpgrade |
+| `MelvorBase:BlueDragonhide` | 蓝龙皮 | 57 | 战斗, 畜牧 | 制造, 商店 |
+| `MelvorBase:BlueDragonhideLeather` | 蓝龙皮革 | 49 | 制造, 商店 | 猎物加工 |
+| `MelvorBase:SnakeFang` | 蛇牙 | 60 | 狩猎 | 猎物加工, 草药学 |
+| `MelvorBase:CakeBase` | 蛋糕胚 | 27 | 烹饪, 商店, 扒窃 | 烹饪 |
+| `MelvorBase:SpiderSilk` | 蛛丝 | 44 | 战斗, 狩猎, 扒窃 | 猎物加工, 制造, 草药学, 商店 |
+| `MelvorBase:Stinger` | 蛰刺者 | 41 | 战斗 | ItemUpgrade |
+| `MelvorBase:Honey` | 蜂蜜 | 1 | 战斗, 畜牧 | 烹饪, 草药学, 商店 |
+| `MelvorBase:Beeswax` | 蜂蜡 | 1 | 畜牧 | 草药学, 商店, 锻造 |
+| `MelvorBase:ScorpionTail` | 蝎尾 | 5194 | 战斗 | ItemUpgrade |
+| `MelvorBase:AmalgamationAshes` | 融合怪灰烬 | 1 | 战斗 | 草药学 |
+| `MelvorBase:BloodhawkTalon` | 血鹰利爪 | 1 | 狩猎, 扒窃 | 猎物加工, 草药学 |
+| `MelvorBase:BloodhawkSpike` | 血鹰尖刺 | 30 | 狩猎 | 制造 |
+| `MelvorBase:DecayRune` | 衰败符文 | 5 | 战斗, 符文锻造, 扒窃 | 制造, 草药学, 符文锻造 |
+| `MelvorBase:WindRipperScale` | 裂风者鳞片 | 1000 | 战斗 | ItemUpgrade, 商店 |
+| `MelvorBase:WatermelonSeed` | 西瓜种子 | 29 | 扒窃 | 农务 |
+| `MelvorBase:NomelHerb` | 诺梅尔草 | 9 | 农务 | 生火, 草药学 |
+| `MelvorBase:NomelHerbSeed` | 诺梅尔草种子 | 65 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:Grain` | 谷物 | 1 | Farming(Mill), 扒窃 | 烹饪, 商店 |
+| `MelvorBase:BelraCrystal` | 贝尔拉结晶 | 602095 | 狩猎 | 猎物加工 |
+| `MelvorBase:SuperSlowPotionP2A` | 超级减速药水P2-A | 2 | 草药学 | 商店 |
+| `MelvorBase:ScampToadskin` | 蹦跳蟾蜍皮 | 72 | 狩猎 | 猎物加工 |
+| `MelvorBase:BodyRune` | 躯体符文 | 3 | 战斗, 符文锻造, 商店, 扒窃 | 符文锻造, 商店 |
+| `MelvorBase:SwiftHeadwear` | 迅捷帽子 | 3385 | 商店 | ItemUpgrade |
+| `MelvorBase:SwiftBody` | 迅捷背心 | 3385 | 商店 | ItemUpgrade |
+| `MelvorBase:SwiftPants` | 迅捷裤子 | 3385 | 商店 | ItemUpgrade |
+| `MelvorBase:SwiftBoots` | 迅捷靴 | 3385 | 商店 | ItemUpgrade |
+| `MelvorBase:AmuletOfMelee` | 近战护符 | 769 | 战斗 | ItemUpgrade |
+| `MelvorBase:AmuletOfRanged` | 远程护符 | 656 | 战斗 | ItemUpgrade |
+| `MelvorBase:MistWizardBottoms` | 迷雾巫师下装 | 539 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:MistWizardHat` | 迷雾巫师帽 | 367 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:MistWizardRobes` | 迷雾巫师长袍 | 709 | 符文锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:MistWizardBoots` | 迷雾巫师靴 | 418 | 符文锻造 | ItemUpgrade |
+| `MelvorBase:Wine` | 酒 | 20 | 商店 | 烹饪, 商店 |
+| `MelvorBase:SourweedHerb` | 酸模草 | 7 | 农务 | 生火, 草药学 |
+| `MelvorBase:SourweedHerbSeed` | 酸模草种子 | 11 | 战斗, 狩猎, 扒窃 | 农务 |
+| `MelvorBase:WildebeastHorn` | 野兽角 | 71 | 狩猎 | 猎物加工 |
+| `MelvorBase:TunaSharkSushi` | 金枪鱼鲨鱼寿司 | 384 | 烹饪 | 草药学 |
+| `MelvorBase:GoldOre` | 金矿石 | 16 | 采矿, 扒窃 | 锻造 |
+| `MelvorBase:GoldenStardust` | 金色星尘 | 1242 | 战斗, 采矿, 扒窃 | 锻造 |
+| `MelvorBase:GoldBar` | 金锭 | 42 | 战斗, 锻造, 扒窃 | 猎物加工, 制造, 草药学, ItemUpgrade, 商店 |
+| `MelvorBase:SteelSword` | 钢制剑 | 131 | 锻造 | Quest(MQ9) |
+| `MelvorBase:SteelCrossbowHead` | 钢制十字弩臂 | 104 | 锻造 | 弓匠 |
+| `MelvorBase:SteelRockAnchor` | 钢制岩锚 | 1 | 锻造 | Quest(MQ5) |
+| `MelvorBase:SteelGloves` | 钢制手套 | 131 | 锻造 | 商店 |
+| `MelvorBase:SteelLantern` | 钢制提灯 | 5 | 锻造 | 生火 |
+| `MelvorBase:SteelJavelinHeads` | 钢制标枪头 | 4 | 锻造 | 弓匠 |
+| `MelvorBase:SteelShield` | 钢制盾牌 | 195 | 战斗, 锻造 | Quest(MQ9) |
+| `MelvorBase:SteelSpearHead` | 钢制矛头 | 89 | 锻造 | 弓匠 |
+| `MelvorBase:SteelArrowtips` | 钢制箭头 | 3 | 锻造 | 弓匠 |
+| `MelvorBase:SteelArrows` | 钢制箭矢 | 7 | 战斗, 弓匠, 商店, 扒窃 | ItemUpgrade |
+| `MelvorBase:SteelPlatebody` | 钢制胸甲 | 325 | 锻造 | Quest(MQ9) |
+| `MelvorBase:IronsteelSpike` | 钢铁尖刺 | 35 | 锻造 | 猎物加工, 制造, 锻造 |
+| `MelvorBase:IronsteelBar` | 钢铁锭 | 66 | 锻造 | 猎物加工, 商店, 锻造 |
+| `MelvorBase:SteelBar` | 钢锭 | 29 | 战斗, 锻造 | 猎物加工, 制造, ItemUpgrade, 商店, 锻造 |
+| `MelvorBase:Diamond` | 钻石 | 355 | 战斗, 制造, 扒窃 | 猎物加工, 烹饪, 制造, 弓匠, 草药学, 商店 |
+| `MelvorBase:DiamondBolts` | 钻石弩箭 | 69 | 战斗, 弓匠, 扒窃 | 草药学, ItemUpgrade |
+| `MelvorBase:SilverDiamondRing` | 钻石银戒指 | 785 | 战斗, 制造, 扒窃 | 草药学 |
+| `MelvorBase:IronCrossbowHead` | 铁制十字弩臂 | 58 | 锻造 | 弓匠 |
+| `MelvorBase:IronJavelinHeads` | 铁制标枪头 | 2 | 锻造 | 弓匠 |
+| `MelvorBase:IronArrowtips` | 铁制箭头 | 2 | 锻造 | 弓匠 |
+| `MelvorBase:IronArrows` | 铁制箭矢 | 5 | 战斗, 弓匠, 商店, 扒窃 | 草药学 |
+| `MelvorBase:IronOre` | 铁矿石 | 6 | 采矿, 扒窃 | 锻造 |
+| `MelvorBase:IronBar` | 铁锭 | 12 | 锻造 | 猎物加工, 制造, 商店, 锻造 |
+| `MelvorBase:StuddedLeatherVambraces` | 铆钉皮革护腕 | 69 | 战斗, 制造 | 商店 |
+| `MelvorBase:StuddedElkLeatherCowl` | 铆钉马鹿皮革兜帽 | 948 | 制造 | ItemUpgrade |
+| `MelvorBase:StuddedElkLeatherBody` | 铆钉马鹿皮革背心 | 1516 | 制造 | ItemUpgrade |
+| `MelvorBase:StuddedElkLeatherChaps` | 铆钉马鹿皮革长裤 | 1232 | 制造 | ItemUpgrade |
+| `MelvorBase:StuddedElkLeatherBoots` | 铆钉马鹿皮革靴 | 663 | 制造 | ItemUpgrade |
+| `MelvorBase:CopperSword` | 铜制剑 | 29 | 战斗, 锻造 | Quest(MQ2) |
+| `MelvorBase:CopperJavelinHeads` | 铜制标枪头 | 2 | 锻造 | 弓匠 |
+| `MelvorBase:CopperArrowtips` | 铜制箭头 | 1 | 锻造 | 弓匠 |
+| `MelvorBase:CopperOre` | 铜矿石 | 3 | 采矿, 扒窃 | 锻造 |
+| `MelvorBase:CopperBar` | 铜锭 | 7 | 锻造 | 草药学, 商店, 锻造 |
+| `MelvorBase:SilverOre` | 银矿石 | 10 | 采矿, 扒窃 | 草药学, 锻造 |
+| `MelvorBase:SilverBar` | 银锭 | 24 | 战斗, 锻造, 扒窃 | 猎物加工, 制造, ItemUpgrade, Quest(MQ6) |
+| `MelvorBase:ChainmailCowl` | 锁子甲兜帽 | 142 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ChainmailBody` | 锁子甲背心 | 225 | 战斗, 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ChainmailChaps` | 锁子甲长裤 | 184 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ChainmailBoots` | 锁子甲靴 | 101 | 战斗, 制造 | ItemUpgrade |
+| `MelvorBase:GlitterDust` | 闪光粉尘 | 3 | 战斗 | 草药学 |
+| `MelvorBase:MeteoriteRod` | 陨石杆 | 439 | 锻造 | 符文锻造 |
+| `MelvorBase:MeteoriteJavelinHead` | 陨石标枪头 | 128 | 锻造 | 弓匠 |
+| `MelvorBase:MeteoriteOre` | 陨石矿石 | 89 | 战斗, 采矿 | 锻造 |
+| `MelvorBase:MeteoriteBar` | 陨石锭 | 1656 | 锻造 | 弓匠, 锻造 |
+| `MelvorBase:Clay` | 陶土 | 1 | 战斗, 采矿, 扒窃 | 草药学 |
+| `MelvorBase:Bread` | 面包 | 5 | 烹饪, 商店, 扒窃 | 烹饪 |
+| `MelvorBase:Mealworm` | 面包虫 | 3 | 畜牧 | 草药学 |
+| `MelvorBase:Flour` | 面粉 | 1 | Farming(Mill), 扒窃 | 烹饪, 商店 |
+| `MelvorBase:StormElementalCore` | 风暴元素核心 | 68 | 战斗 | 猎物加工 |
+| `MelvorBase:StormLynxHide` | 风暴猞猁皮 | 57 | 战斗 | 制造 |
+| `MelvorBase:StormLynxLeather` | 风暴猞猁皮革 | 518 | 制造 | 猎物加工 |
+| `MelvorBase:StormFang` | 风暴獠牙 | 434 | 战斗 | 猎物加工 |
+| `MelvorBase:StormEssence` | 风暴精华 | 21 | 战斗 | 草药学 |
+| `MelvorBase:StormDragonhide` | 风暴龙皮 | 25 | 战斗 | 制造 |
+| `MelvorBase:StormDragonhideVambraces` | 风暴龙皮护腕 | 113730 | 战斗 | 商店 |
+| `MelvorBase:StormDragonhideLeather` | 风暴龙皮革 | 261 | 制造 | 猎物加工 |
+| `MelvorBase:Banana` | 香蕉 | 23 | 战斗, 农务 | 烹饪, 草药学 |
+| `MelvorBase:BananaTreeSeed` | 香蕉树种子 | 162 | 扒窃 | 农务 |
+| `MelvorBase:ElkHide` | 马鹿皮 | 48 | 战斗, 狩猎, 畜牧, 扒窃 | 制造, 商店 |
+| `MelvorBase:ElkLeather` | 马鹿皮革 | 141 | 制造, 商店, 扒窃 | 猎物加工, 制造, ItemUpgrade |
+| `MelvorBase:ElkLeatherCowl` | 马鹿皮革兜帽 | 254 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ElkLeatherBody` | 马鹿皮革背心 | 438 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ElkLeatherChaps` | 马鹿皮革长裤 | 346 | 战斗, 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ElkLeatherBoots` | 马鹿皮革靴 | 162 | 制造, 扒窃 | ItemUpgrade |
+| `MelvorBase:ElkAntler` | 马鹿角 | 48 | 狩猎, 畜牧, 扒窃 | 猎物加工, 草药学 |
+| `MelvorBase:CaribouHide` | 驯鹿皮 | 302 | 战斗, 狩猎, 畜牧, 扒窃 | 制造, 商店 |
+| `MelvorBase:CaribouLeather` | 驯鹿皮革 | 409 | 制造, 商店 | 制造, ItemUpgrade |
+| `MelvorBase:CaribouLeatherCowl` | 驯鹿皮革兜帽 | 832 | 战斗, 制造 | ItemUpgrade |
+| `MelvorBase:CaribouLeatherBody` | 驯鹿皮革背心 | 1331 | 战斗, 制造 | ItemUpgrade |
+| `MelvorBase:CaribouLeatherChaps` | 驯鹿皮革长裤 | 1082 | 战斗, 制造 | ItemUpgrade |
+| `MelvorBase:CaribouLeatherBoots` | 驯鹿皮革靴 | 582 | 战斗, 制造 | ItemUpgrade |
+| `MelvorBase:CaribouAntler` | 驯鹿角 | 64 | 狩猎, 畜牧, 扒窃 | 猎物加工 |
+| `MelvorBase:CaribouAntlerCarver` | 驯鹿角雕刻刀 | 2 | 猎物加工 | 草药学 |
+| `MelvorBase:BoneCasing` | 骨制外壳 | 0 | 猎物加工, 战斗 | ItemUpgrade |
+| `MelvorBase:Bone` | 骨头 | 2 | 战斗, 狩猎 | 猎物加工, 烹饪, 生火, 草药学, ItemUpgrade, 商店 |
+| `MelvorBase:Soulroot` | 魂根 | 1 | 伐木 | 草药学 |
+| `MelvorBase:PhantomVeil` | 魅影面纱 | 127 | 狩猎 | 猎物加工 |
+| `MelvorBase:MagicDust` | 魔法尘 | 44 | 战斗, 狩猎, 扒窃 | 草药学 |
+| `MelvorBase:AmuletOfMagic` | 魔法护符 | 695 | 战斗 | ItemUpgrade |
+| `MelvorBase:MagicLog` | 魔法木 | 161 | 农务, 扒窃, 伐木 | 猎物加工, 制造, 生火, 弓匠, 商店 |
+| `MelvorBase:MagicTreeSeed` | 魔法树种子 | 8924 | 伐木 | 农务 |
+| `MelvorBase:MagicCowhide` | 魔法牛皮 | 1 | 战斗 | 制造 |
+| `MelvorBase:SalmonSoup` | 鲑鱼汤 | 31 | 烹饪, 扒窃 | 烹饪 |
+| `MelvorBase:BloodSpikesStaff` | 鲜血尖刺法杖 | 145537 | 战斗 | ItemUpgrade, 商店 |
+| `MelvorBase:BloodRune` | 鲜血符文 | 9 | 战斗, 符文锻造 | 猎物加工, 制造, 草药学, 符文锻造 |
+| `MelvorBase:BloodEssence` | 鲜血精华 | 1 | 商店 | 草药学 |
+| `MelvorBase:MackerelBait` | 鲭鱼饵 | 1 | 烹饪 | Quest(MQ3) |
+| `MelvorBase:MulletStew` | 鲻鱼炖菜 | 77 | 烹饪 | 草药学 |
+| `MelvorBase:TroutSushi` | 鳟鱼寿司 | 34 | 烹饪, 扒窃 | 烹饪 |
+| `MelvorBase:Chicken` | 鸡肉 | 20 | 烹饪 | 烹饪, 草药学 |
+| `MelvorBase:ChickenSandwich` | 鸡肉三明治 | 168 | 烹饪, 扒窃 | 烹饪 |
+| `MelvorBase:Egg` | 鸡蛋 | 1 | 畜牧 | 烹饪, 商店 |
+| `MelvorBase:HarpyFeather` | 鹰身女妖的羽毛 | 13 | 战斗, 狩猎 | 猎物加工, 制造, ItemUpgrade |
+| `MelvorBase:Topaz` | 黄宝石 | 29 | 制造, 扒窃 | 猎物加工, 制造, 弓匠, 草药学 |
+| `MelvorBase:GoldTopazRing` | 黄宝石金戒指 | 164 | 制造, 扒窃 | 商店 |
+| `MelvorBase:DawnsteelCrossbowHead` | 黎明钢十字弩臂 | 410 | 锻造 | 猎物加工, 弓匠 |
+| `MelvorBase:DawnsteelHelmet` | 黎明钢头盔 | 745 | 锻造 | ItemUpgrade |
+| `MelvorBase:DawnsteelLantern` | 黎明钢提灯 | 16 | 锻造 | 生火 |
+| `MelvorBase:DawnsteelJavelinHeads` | 黎明钢标枪头 | 13 | 锻造 | 弓匠 |
+| `MelvorBase:DawnsteelSpearHead` | 黎明钢矛头 | 351 | 锻造 | 弓匠 |
+| `MelvorBase:DawnsteelOre` | 黎明钢矿石 | 37 | 采矿, 扒窃 | 锻造 |
+| `MelvorBase:DawnsteelArrowtips` | 黎明钢箭头 | 9 | 锻造 | 弓匠, 草药学 |
+| `MelvorBase:DawnsteelArrows` | 黎明钢箭矢 | 12 | 弓匠 | 草药学 |
+| `MelvorBase:DawnsteelPlatelegs` | 黎明钢胫甲 | 1356 | 锻造 | ItemUpgrade |
+| `MelvorBase:DawnsteelPlatebody` | 黎明钢胸甲 | 1702 | 战斗, 锻造, 扒窃 | ItemUpgrade |
+| `MelvorBase:DawnsteelBar` | 黎明钢锭 | 127 | 锻造 | 猎物加工, 制造, 草药学, ItemUpgrade, 商店, 锻造 |
+| `MelvorBase:DawnsteelBoots` | 黎明钢靴 | 745 | 锻造 | ItemUpgrade |
+| `MelvorBase:Blackstone` | 黑石 | 12 | 战斗, 扒窃 | ItemUpgrade |
+| `MelvorBase:BlackstonePowder` | 黑石粉末 | 3 | 战斗, 扒窃 | 草药学 |
+| `MelvorBase:BlackstoneGolemCore` | 黑石魔像核心 | 4372 | 战斗 | ItemUpgrade, 商店 |
+| `MelvorBase:BlackDragonhide` | 黑龙皮 | 176 | 战斗, 畜牧 | 猎物加工, 制造, 草药学, 商店 |
+| `MelvorBase:BlackDragonhideLeather` | 黑龙皮革 | 117 | 制造, 商店 | 猎物加工 |
+| `MelvorBase:BlackDragonscaleShield` | 黑龙鳞盾牌 | 3065 | 猎物加工 | ItemUpgrade |
+| `MelvorBase:DragonCrossbowHead` | 龙岩十字弩臂 | 922 | 锻造 | 猎物加工, 弓匠 |
+| `MelvorBase:DragonHelmet` | 龙岩头盔 | 1086 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:DragonLantern` | 龙岩提灯 | 19 | 锻造 | 生火 |
+| `MelvorBase:DragonJavelinHeads` | 龙岩标枪头 | 28 | 锻造 | 弓匠 |
+| `MelvorBase:DragonSpear` | 龙岩矛 | 1729 | 战斗, 弓匠, 扒窃 | 商店 |
+| `MelvorBase:DragonSpearHead` | 龙岩矛头 | 790 | 锻造 | 猎物加工, 弓匠 |
+| `MelvorBase:DragoniteOre` | 龙岩矿石 | 97 | 战斗, 采矿, 扒窃 | 锻造 |
+| `MelvorBase:DragonArrowtips` | 龙岩箭头 | 19 | 锻造 | 弓匠, 草药学 |
+| `MelvorBase:DragonArrows` | 龙岩箭矢 | 29 | 战斗, 弓匠 | 草药学, ItemUpgrade |
+| `MelvorBase:DragonPlatelegs` | 龙岩胫甲 | 1975 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:DragonPlatebody` | 龙岩胸甲 | 2477 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:DragoniteBar` | 龙岩锭 | 307 | 战斗, 锻造 | 猎物加工, 制造, ItemUpgrade, 商店, 锻造 |
+| `MelvorBase:DragonBoots` | 龙岩靴 | 1086 | 战斗, 锻造 | ItemUpgrade |
+| `MelvorBase:DragonruneLantern` | 龙符文提灯 | 6 | 锻造 | 生火 |
+| `MelvorBase:DragonruneBar` | 龙符文锭 | 558 | 锻造 | 猎物加工, 制造, 锻造 |
+| `MelvorBase:DracolithSpitfireScale` | 龙纹岩喷火者鳞片 | 303037 | 战斗 | 猎物加工 |
+| `MelvorBase:DracolithRavagerScale` | 龙纹岩掠夺者鳞片 | 356299 | 战斗 | 猎物加工 |
+| `MelvorBase:DracolithTyrantScale` | 龙纹岩暴君鳞片 | 296937 | 战斗 | 猎物加工 |
+| `MelvorBase:DragonBone` | 龙骨 | 165 | 战斗 | 猎物加工, ItemUpgrade |

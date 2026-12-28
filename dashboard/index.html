@@ -999,21 +999,21 @@ function renderState() {
   const gp = cur['MelvorBase:GoldPieces'] ?? lastState.gold_pieces ?? 0;
   const sc = cur['MelvorBase:SlayerCoins'] ?? 0;
   document.getElementById('stGp').textContent = Number(gp).toLocaleString();
-  document.getElementById('stSlayer').textContent = sc ? `Slayer Coins: ${Number(sc).toLocaleString()}` : '主货币余额';
+  document.getElementById('stSlayer').textContent = sc ? `屠杀者硬币: ${Number(sc).toLocaleString()}` : '主货币余额';
 
   const acts = lastState.active_actions || [];
   let activeEntityShort = '';
   if (acts.length > 0) {
     const a = acts[0];
     activeEntityShort = shortId(a.entity);
-    document.getElementById('stAction').textContent = `${activeEntityShort} · ${a.action || shortId(a.action_id)}`;
+    document.getElementById('stAction').textContent = `${a.entity_name || activeEntityShort} · ${a.action || shortId(a.action_id)}`;
     document.getElementById('stActionSub').textContent = a.timer_wait_ms ? `周期 ${(a.timer_wait_ms / 1000).toFixed(2)}s` : (a.started ? '运行中' : '已暂停');
   } else if (lastState.active && lastState.active.entity) {
     activeEntityShort = lastState.active.entity;
-    document.getElementById('stAction').textContent = `${lastState.active.entity} · ${lastState.active.action}`;
+    document.getElementById('stAction').textContent = `${lastState.active.entity_name || lastState.active.entity} · ${lastState.active.action}`;
     document.getElementById('stActionSub').textContent = '存档记录动作';
   } else {
-    document.getElementById('stAction').textContent = '空闲 (Idle)';
+    document.getElementById('stAction').textContent = '空闲';
     document.getElementById('stActionSub').textContent = '当前无活跃主动作';
   }
 
@@ -1056,7 +1056,7 @@ function renderState() {
       const tip = `${val.mastery_rank_name || ('Rank ' + mRank)} · ${mPts}/${mTot} pt (${mPct}%)${nextBonus ? '\n' + nextBonus : ''}`;
       rankCell = `<span title="${esc(tip)}"><span class="rank-tag ${rCls}">R${mRank}</span><span class="mini-bar"><span class="mini-bar-fill" style="width:${barW}%"></span></span> <span class="num muted" style="font-size:11px">${mPct.toFixed(0)}%</span></span>`;
     }
-    return `<tr class="${isAct ? 'is-active' : ''}"><td>${esc(name)}</td><td class="sk-lvl">${lvl}</td><td style="text-align:right;white-space:nowrap">${rankCell}</td></tr>`;
+    return `<tr class="${isAct ? 'is-active' : ''}"><td>${esc(val.name || name)}</td><td class="sk-lvl">${lvl}</td><td style="text-align:right;white-space:nowrap">${rankCell}</td></tr>`;
   }).join('');
   document.getElementById('skillsBody').innerHTML = rowsHtml || '<tr><td colspan="3" class="muted">无技能数据</td></tr>';
   document.getElementById('stMastery').textContent = `专精 Rank ≥ 2：${r2Plus} / ${entries.length || 25} 项技能`;
@@ -1069,13 +1069,13 @@ function renderState() {
   if (claimIds.length) {
     qHtml += `<div class="q-group-title">可领取奖励 (${claimIds.length})</div>`;
     claimIds.forEach(id => {
-      qHtml += `<div class="q-row claimable"><span class="q-id">${esc(shortId(id))}</span><span class="q-st">CLAIMABLE</span></div>`;
+      qHtml += `<div class="q-row claimable"><span class="q-id">${esc(shortId(id))}</span><span class="q-st">可领取</span></div>`;
     });
   }
   if (activeIds.length) {
     qHtml += `<div class="q-group-title">进行中 (${activeIds.length})</div>`;
     activeIds.forEach(id => {
-      qHtml += `<div class="q-row active"><span class="q-id">${esc(shortId(id))}</span><span class="q-st">IN PROGRESS</span></div>`;
+      qHtml += `<div class="q-row active"><span class="q-id">${esc(shortId(id))}</span><span class="q-st">进行中</span></div>`;
     });
   }
   qHtml += `<div class="q-group-title">累计归档</div>`;

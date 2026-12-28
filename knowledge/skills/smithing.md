@@ -1,4 +1,4 @@
-# Smithing
+# 锻造（Smithing）
 
 > 实体 ID：`MelvorBase:Smithing` | 组件：`Action` | 配方数：208
 
@@ -6,282 +6,282 @@
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AbyssalBar` | Abyssal Bar | 50 | 300 | 2.0 | 5 | 5× Adamantite Ore, Golden Stardust, Blessed Fragments, Abyssal Fragment | Abyssal Bar |  |
-| `MelvorBase:AbyssalVaultKey` | Abyssal Vault Key | 50 | 300 | 2.0 | 10 | Abyssal Bar | Abyssal Vault Key | ToolbeltItemEquipped({'Item': 'AbyssalVaultKeyMould', 'Quantity': 1}) |
-| `MelvorBase:ShipKeelRepair` | Ship Keel Repair | 65 | 2500 | 2.0 | 50 | 100× Ironsteel Spike, 150× Runite Bar, 200× Yew Log, 500× Beeswax | Normal Log (0%) |  |
+| `MelvorBase:AbyssalVaultKey` | 深渊宝库钥匙 | 50 | 300 | 2.0 | 10 | 深渊矿石锭 | 深渊宝库钥匙 | ToolbeltItemEquipped({'Item': 'AbyssalVaultKeyMould', 'Quantity': 1}) |
+| `MelvorBase:AbyssalBar` | 深渊矿石锭 | 50 | 300 | 2.0 | 5 | 5× 精金矿石, 金色星尘, 祝福碎片, 深渊碎片 | 深渊矿石锭 |  |
+| `MelvorBase:ShipKeelRepair` | 船龙骨修理工具 | 65 | 2500 | 2.0 | 50 | 100× 钢铁尖刺, 150× 符文锭, 200× 紫衫木, 500× 蜂蜡 | 普通原木 (0%) |  |
 
 ## QuestsDungeonBreakout
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:ReinforcedWoodcuttersAxe` | Reinforced Woodcutter's Axe | 25 | 294 | 2.0 | 25 | 25× Steel Bar, 25× Willow Log, 25× Thornback Lizard Spike | Reinforced Woodcutter's Axe |  |
+| `MelvorBase:ReinforcedWoodcuttersAxe` | 加固木匠斧 | 25 | 294 | 2.0 | 25 | 25× 钢锭, 25× 柳木, 25× 棘背蜥蜴的尖刺 | 加固木匠斧 |  |
 
 ## QuestsMistyReconnaissance
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:ClimbingHook` | Climbing Hook | 12 | 13 | 2.0 | 8 | 2× Iron Bar | Climbing Hook |  |
+| `MelvorBase:ClimbingHook` | 攀爬钩 | 12 | 13 | 2.0 | 8 | 2× 铁锭 | 攀爬钩 |  |
 
 ## QuestsRockyRumble
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:SteelRockAnchor` | Steel Rock Anchor | 22 | 31 | 2.0 | 8 | 10× Steel Bar, 20× Coal | Steel Rock Anchor |  |
+| `MelvorBase:SteelRockAnchor` | 钢制岩锚 | 22 | 31 | 2.0 | 8 | 10× 钢锭, 20× 煤炭 | 钢制岩锚 |  |
 
 ## SmithingArmour
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:StoneBoots` | Stone Boots | 2 | 9 | 2.0 | 3 | 3× Stone | Stone Boots |  |
-| `MelvorBase:StoneGloves` | Stone Gloves | 2 | 9 | 2.0 | 3 | 3× Stone | Stone Gloves |  |
-| `MelvorBase:StoneHelmet` | Stone Helmet | 2 | 9 | 2.0 | 3 | 3× Stone | Stone Helmet |  |
-| `MelvorBase:StonePlatelegs` | Stone Platelegs | 4 | 12 | 2.0 | 4 | 4× Stone | Stone Platelegs |  |
-| `MelvorBase:CopperDefender` | Copper Defender | 5 | 8 | 2.0 | 2 | Copper Bar | Copper Defender |  |
-| `MelvorBase:StonePlatebody` | Stone Platebody | 5 | 17 | 2.0 | 5 | 5× Stone | Stone Platebody |  |
-| `MelvorBase:CopperGloves` | Copper Gloves | 6 | 13 | 2.0 | 3 | 2× Copper Bar | Copper Gloves |  |
-| `MelvorBase:CopperBoots` | Copper Boots | 7 | 13 | 2.0 | 3 | 2× Copper Bar | Copper Boots |  |
-| `MelvorBase:CopperHelmet` | Copper Helmet | 7 | 13 | 2.0 | 3 | 2× Copper Bar | Copper Helmet |  |
-| `MelvorBase:CopperShield` | Copper Shield | 8 | 19 | 2.0 | 4 | 3× Copper Bar | Copper Shield |  |
-| `MelvorBase:CopperPlatelegs` | Copper Platelegs | 10 | 25 | 2.0 | 5 | 4× Copper Bar | Copper Platelegs |  |
-| `MelvorBase:IronDefender` | Iron Defender | 10 | 10 | 2.0 | 2 | Iron Bar | Iron Defender |  |
-| `MelvorBase:IronGloves` | Iron Gloves | 11 | 16 | 2.0 | 3 | 2× Iron Bar | Iron Gloves |  |
-| `MelvorBase:CopperPlatebody` | Copper Platebody | 12 | 30 | 2.0 | 6 | 5× Copper Bar | Copper Platebody |  |
-| `MelvorBase:IronBoots` | Iron Boots | 12 | 16 | 2.0 | 3 | 2× Iron Bar | Iron Boots |  |
-| `MelvorBase:IronHelmet` | Iron Helmet | 12 | 16 | 2.0 | 3 | 2× Iron Bar | Iron Helmet |  |
-| `MelvorBase:IronShield` | Iron Shield | 13 | 23 | 2.0 | 4 | 3× Iron Bar | Iron Shield |  |
-| `MelvorBase:IronPlatelegs` | Iron Platelegs | 18 | 34 | 2.0 | 5 | 4× Iron Bar | Iron Platelegs |  |
-| `MelvorBase:IronPlatebody` | Iron Platebody | 20 | 44 | 2.0 | 6 | 5× Iron Bar | Iron Platebody |  |
-| `MelvorBase:SteelDefender` | Steel Defender | 25 | 23 | 2.0 | 3 | Steel Bar | Steel Defender |  |
-| `MelvorBase:SteelGloves` | Steel Gloves | 26 | 35 | 2.0 | 4 | 2× Steel Bar | Steel Gloves |  |
-| `MelvorBase:SteelBoots` | Steel Boots | 27 | 35 | 2.0 | 4 | 2× Steel Bar | Steel Boots |  |
-| `MelvorBase:SteelHelmet` | Steel Helmet | 27 | 35 | 2.0 | 4 | 2× Steel Bar | Steel Helmet |  |
-| `MelvorBase:SteelShield` | Steel Shield | 29 | 47 | 2.0 | 5 | 3× Steel Bar | Steel Shield |  |
-| `MelvorBase:SteelPlatelegs` | Steel Platelegs | 33 | 59 | 2.0 | 6 | 4× Steel Bar | Steel Platelegs |  |
-| `MelvorBase:MithrilDefender` | Mithril Defender | 35 | 40 | 2.0 | 4 | Mithril Bar | Mithril Defender |  |
-| `MelvorBase:SteelPlatebody` | Steel Platebody | 35 | 100 | 2.0 | 7 | 5× Steel Bar | Steel Platebody |  |
-| `MelvorBase:MithrilGloves` | Mithril Gloves | 36 | 59 | 2.0 | 5 | 2× Mithril Bar | Mithril Gloves |  |
-| `MelvorBase:MithrilBoots` | Mithril Boots | 37 | 59 | 2.0 | 5 | 2× Mithril Bar | Mithril Boots |  |
-| `MelvorBase:MithrilHelmet` | Mithril Helmet | 37 | 59 | 2.0 | 5 | 2× Mithril Bar | Mithril Helmet |  |
-| `MelvorBase:MithrilShield` | Mithril Shield | 39 | 78 | 2.0 | 6 | 3× Mithril Bar | Mithril Shield |  |
-| `MelvorBase:MithrilPlatelegs` | Mithril Platelegs | 43 | 97 | 2.0 | 7 | 4× Mithril Bar | Mithril Platelegs |  |
-| `MelvorBase:AdamantDefender` | Adamant Defender | 45 | 63 | 2.0 | 5 | Adamantite Bar | Adamant Defender |  |
-| `MelvorBase:MithrilPlatebody` | Mithril Platebody | 45 | 116 | 2.0 | 8 | 5× Mithril Bar | Mithril Platebody |  |
-| `MelvorBase:AdamantGloves` | Adamant Gloves | 46 | 91 | 2.0 | 6 | 2× Adamantite Bar | Adamant Gloves |  |
-| `MelvorBase:AdamantBoots` | Adamant Boots | 47 | 91 | 2.0 | 6 | 2× Adamantite Bar | Adamant Boots |  |
-| `MelvorBase:AdamantHelmet` | Adamant Helmet | 47 | 91 | 2.0 | 6 | 2× Adamantite Bar | Adamant Helmet |  |
-| `MelvorBase:AdamantShield` | Adamant Shield | 49 | 120 | 2.0 | 7 | 3× Adamantite Bar | Adamant Shield |  |
-| `MelvorBase:IronsteelGloves` | Ironsteel Gloves | 51 | 84 | 2.0 | 6 | 2× Ironsteel Bar | Ironsteel Gloves |  |
-| `MelvorBase:IronsteelBoots` | Ironsteel Boots | 52 | 87 | 2.0 | 6 | 2× Ironsteel Bar | Ironsteel Boots |  |
-| `MelvorBase:IronsteelHelmet` | Ironsteel Helmet | 52 | 85 | 2.0 | 6 | 2× Ironsteel Bar | Ironsteel Helmet |  |
-| `MelvorBase:AdamantPlatelegs` | Adamant Platelegs | 53 | 149 | 2.0 | 8 | 4× Adamantite Bar | Adamant Platelegs |  |
-| `MelvorBase:IronsteelSpikeShield` | Ironsteel Spike Shield | 54 | 151 | 2.0 | 7 | 3× Ironsteel Bar, 3× Ironsteel Spike | Ironsteel Spike Shield |  |
-| `MelvorBase:AdamantPlatebody` | Adamant Platebody | 55 | 177 | 2.0 | 9 | 5× Adamantite Bar | Adamant Platebody |  |
-| `MelvorBase:RuneDefender` | Rune Defender | 55 | 99 | 2.0 | 6 | Runite Bar | Rune Defender |  |
-| `MelvorBase:IronsteelPlatelegs` | Ironsteel Platelegs | 58 | 162 | 2.0 | 8 | 4× Ironsteel Bar | Ironsteel Platelegs |  |
-| `MelvorBase:RuneGloves` | Rune Gloves | 58 | 143 | 2.0 | 7 | 2× Runite Bar | Rune Gloves |  |
-| `MelvorBase:IronsteelPlatebody` | Ironsteel Platebody | 60 | 211 | 2.0 | 9 | 5× Ironsteel Bar | Ironsteel Platebody |  |
-| `MelvorBase:RuneHelmet` | Rune Helmet | 60 | 143 | 2.0 | 7 | 2× Runite Bar | Rune Helmet |  |
-| `MelvorBase:RuneBoots` | Rune Boots | 62 | 143 | 2.0 | 7 | 2× Runite Bar | Rune Boots |  |
-| `MelvorBase:RuneShield` | Rune Shield | 62 | 188 | 2.0 | 8 | 3× Runite Bar | Rune Shield |  |
-| `MelvorBase:RunePlatelegs` | Rune Platelegs | 67 | 232 | 2.0 | 9 | 4× Runite Bar | Rune Platelegs |  |
-| `MelvorBase:DawnsteelDefender` | Dawnsteel Defender | 70 | 134 | 2.0 | 7 | Dawnsteel Bar | Dawnsteel Defender |  |
-| `MelvorBase:RunePlatebody` | Rune Platebody | 70 | 276 | 2.0 | 10 | 5× Runite Bar | Rune Platebody |  |
-| `MelvorBase:DawnsteelGloves` | Dawnsteel Gloves | 73 | 195 | 2.0 | 8 | 2× Dawnsteel Bar | Dawnsteel Gloves |  |
-| `MelvorBase:DawnsteelHelmet` | Dawnsteel Helmet | 75 | 195 | 2.0 | 8 | 2× Dawnsteel Bar | Dawnsteel Helmet |  |
-| `MelvorBase:DawnsteelBoots` | Dawnsteel Boots | 77 | 195 | 2.0 | 8 | 2× Dawnsteel Bar | Dawnsteel Boots |  |
-| `MelvorBase:MeteoriteGloves` | Meteorite Gloves | 78 | 184 | 2.0 | 8 | 2× Meteorite Bar | Meteorite Gloves |  |
-| `MelvorBase:DawnsteelShield` | Dawnsteel Shield | 79 | 257 | 2.0 | 9 | 3× Dawnsteel Bar | Dawnsteel Shield |  |
-| `MelvorBase:MeteoriteHelmet` | Meteorite Helmet | 80 | 187 | 2.0 | 8 | 2× Meteorite Bar | Meteorite Helmet |  |
-| `MelvorBase:DawnsteelPlatelegs` | Dawnsteel Platelegs | 82 | 319 | 2.0 | 10 | 4× Dawnsteel Bar | Dawnsteel Platelegs |  |
-| `MelvorBase:MeteoriteBoots` | Meteorite Boots | 82 | 189 | 2.0 | 8 | 2× Meteorite Bar | Meteorite Boots |  |
-| `MelvorBase:DawnsteelPlatebody` | Dawnsteel Platebody | 85 | 381 | 2.0 | 11 | 5× Dawnsteel Bar | Dawnsteel Platebody |  |
-| `MelvorBase:DragonDefender` | Dragon Defender | 85 | 166 | 2.0 | 8 | Dragonite Bar | Dragon Defender |  |
-| `MelvorBase:DragonGloves` | Dragon Gloves | 87 | 248 | 2.0 | 9 | 2× Dragonite Bar | Dragon Gloves |  |
-| `MelvorBase:MeteoritePlatelegs` | Meteorite Platelegs | 87 | 334 | 2.0 | 10 | 4× Meteorite Bar | Meteorite Platelegs |  |
-| `MelvorBase:DragonBoots` | Dragon Boots | 89 | 248 | 2.0 | 9 | 2× Dragonite Bar | Dragon Boots |  |
-| `MelvorBase:DragonHelmet` | Dragon Helmet | 89 | 248 | 2.0 | 9 | 2× Dragonite Bar | Dragon Helmet |  |
-| `MelvorBase:MeteoritePlatebody` | Meteorite Platebody | 90 | 406 | 2.0 | 11 | 5× Meteorite Bar | Meteorite Platebody |  |
-| `MelvorBase:DragonShield` | Dragon Shield | 91 | 330 | 2.0 | 10 | 3× Dragonite Bar | Dragon Shield |  |
-| `MelvorBase:DragonruneGloves` | Dragonrune Gloves | 92 | 297 | 2.0 | 9 | 2× Dragonrune Bar | Dragonrune Gloves |  |
-| `MelvorBase:DragonPlatelegs` | Dragon Platelegs | 93 | 413 | 2.0 | 11 | 4× Dragonite Bar | Dragon Platelegs |  |
-| `MelvorBase:DragonruneBoots` | Dragonrune Boots | 93 | 342 | 2.0 | 9 | 2× Dragonrune Bar | Dragonrune Boots |  |
-| `MelvorBase:DragonruneHelmet` | Dragonrune Helmet | 93 | 331 | 2.0 | 9 | 2× Dragonrune Bar | Dragonrune Helmet |  |
-| `MelvorBase:RefinedMeteoriteGloves` | Refined Meteorite Gloves | 94 | 271 | 2.0 | 11 | 2× Refined Meteorite Bar | Refined Meteorite Gloves |  |
-| `MelvorBase:DragonPlatebody` | Dragon Platebody | 95 | 495 | 2.0 | 12 | 5× Dragonite Bar | Dragon Platebody |  |
-| `MelvorBase:DragonrunePlatelegs` | Dragonrune Platelegs | 95 | 615 | 2.0 | 12 | 4× Dragonrune Bar | Dragonrune Platelegs |  |
-| `MelvorBase:RefinedMeteoriteHelmet` | Refined Meteorite Helmet | 95 | 280 | 2.0 | 11 | 2× Refined Meteorite Bar | Refined Meteorite Helmet |  |
-| `MelvorBase:RefinedMeteoriteBoots` | Refined Meteorite Boots | 96 | 286 | 2.0 | 11 | 2× Refined Meteorite Bar | Refined Meteorite Boots |  |
-| `MelvorBase:DragonrunePlatebody` | Dragonrune Platebody | 97 | 775 | 2.0 | 13 | 5× Dragonrune Bar | Dragonrune Platebody |  |
-| `MelvorBase:RefinedMeteoritePlatelegs` | Refined Meteorite Platelegs | 97 | 471 | 2.0 | 13 | 4× Refined Meteorite Bar | Refined Meteorite Platelegs |  |
-| `MelvorBase:RefinedMeteoritePlatebody` | Refined Meteorite Platebody | 98 | 572 | 2.0 | 14 | 5× Refined Meteorite Bar | Refined Meteorite Platebody |  |
+| `MelvorBase:StoneHelmet` | 石制头盔 | 2 | 9 | 2.0 | 3 | 3× 石头 | 石制头盔 |  |
+| `MelvorBase:StoneGloves` | 石制手套 | 2 | 9 | 2.0 | 3 | 3× 石头 | 石制手套 |  |
+| `MelvorBase:StoneBoots` | 石制靴 | 2 | 9 | 2.0 | 3 | 3× 石头 | 石制靴 |  |
+| `MelvorBase:StonePlatelegs` | 石制胫甲 | 4 | 12 | 2.0 | 4 | 4× 石头 | 石制胫甲 |  |
+| `MelvorBase:StonePlatebody` | 石制胸甲 | 5 | 17 | 2.0 | 5 | 5× 石头 | 石制胸甲 |  |
+| `MelvorBase:CopperDefender` | 铜制护身匕首 | 5 | 8 | 2.0 | 2 | 铜锭 | 铜制护身匕首 |  |
+| `MelvorBase:CopperGloves` | 铜制手套 | 6 | 13 | 2.0 | 3 | 2× 铜锭 | 铜制手套 |  |
+| `MelvorBase:CopperHelmet` | 铜制头盔 | 7 | 13 | 2.0 | 3 | 2× 铜锭 | 铜制头盔 |  |
+| `MelvorBase:CopperBoots` | 铜制靴 | 7 | 13 | 2.0 | 3 | 2× 铜锭 | 铜制靴 |  |
+| `MelvorBase:CopperShield` | 铜制盾牌 | 8 | 19 | 2.0 | 4 | 3× 铜锭 | 铜制盾牌 |  |
+| `MelvorBase:IronDefender` | 铁制护身匕首 | 10 | 10 | 2.0 | 2 | 铁锭 | 铁制护身匕首 |  |
+| `MelvorBase:CopperPlatelegs` | 铜制胫甲 | 10 | 25 | 2.0 | 5 | 4× 铜锭 | 铜制胫甲 |  |
+| `MelvorBase:IronGloves` | 铁制手套 | 11 | 16 | 2.0 | 3 | 2× 铁锭 | 铁制手套 |  |
+| `MelvorBase:IronHelmet` | 铁制头盔 | 12 | 16 | 2.0 | 3 | 2× 铁锭 | 铁制头盔 |  |
+| `MelvorBase:IronBoots` | 铁制靴 | 12 | 16 | 2.0 | 3 | 2× 铁锭 | 铁制靴 |  |
+| `MelvorBase:CopperPlatebody` | 铜制胸甲 | 12 | 30 | 2.0 | 6 | 5× 铜锭 | 铜制胸甲 |  |
+| `MelvorBase:IronShield` | 铁制盾牌 | 13 | 23 | 2.0 | 4 | 3× 铁锭 | 铁制盾牌 |  |
+| `MelvorBase:IronPlatelegs` | 铁制胫甲 | 18 | 34 | 2.0 | 5 | 4× 铁锭 | 铁制胫甲 |  |
+| `MelvorBase:IronPlatebody` | 铁制胸甲 | 20 | 44 | 2.0 | 6 | 5× 铁锭 | 铁制胸甲 |  |
+| `MelvorBase:SteelDefender` | 钢制护身匕首 | 25 | 23 | 2.0 | 3 | 钢锭 | 钢制护身匕首 |  |
+| `MelvorBase:SteelGloves` | 钢制手套 | 26 | 35 | 2.0 | 4 | 2× 钢锭 | 钢制手套 |  |
+| `MelvorBase:SteelHelmet` | 钢制头盔 | 27 | 35 | 2.0 | 4 | 2× 钢锭 | 钢制头盔 |  |
+| `MelvorBase:SteelBoots` | 钢制靴 | 27 | 35 | 2.0 | 4 | 2× 钢锭 | 钢制靴 |  |
+| `MelvorBase:SteelShield` | 钢制盾牌 | 29 | 47 | 2.0 | 5 | 3× 钢锭 | 钢制盾牌 |  |
+| `MelvorBase:SteelPlatelegs` | 钢制胫甲 | 33 | 59 | 2.0 | 6 | 4× 钢锭 | 钢制胫甲 |  |
+| `MelvorBase:MithrilDefender` | 秘银护身匕首 | 35 | 40 | 2.0 | 4 | 秘银锭 | 秘银护身匕首 |  |
+| `MelvorBase:SteelPlatebody` | 钢制胸甲 | 35 | 100 | 2.0 | 7 | 5× 钢锭 | 钢制胸甲 |  |
+| `MelvorBase:MithrilGloves` | 秘银手套 | 36 | 59 | 2.0 | 5 | 2× 秘银锭 | 秘银手套 |  |
+| `MelvorBase:MithrilHelmet` | 秘银头盔 | 37 | 59 | 2.0 | 5 | 2× 秘银锭 | 秘银头盔 |  |
+| `MelvorBase:MithrilBoots` | 秘银靴 | 37 | 59 | 2.0 | 5 | 2× 秘银锭 | 秘银靴 |  |
+| `MelvorBase:MithrilShield` | 秘银盾牌 | 39 | 78 | 2.0 | 6 | 3× 秘银锭 | 秘银盾牌 |  |
+| `MelvorBase:MithrilPlatelegs` | 秘银胫甲 | 43 | 97 | 2.0 | 7 | 4× 秘银锭 | 秘银胫甲 |  |
+| `MelvorBase:MithrilPlatebody` | 秘银胸甲 | 45 | 116 | 2.0 | 8 | 5× 秘银锭 | 秘银胸甲 |  |
+| `MelvorBase:AdamantDefender` | 精金护身匕首 | 45 | 63 | 2.0 | 5 | 精金锭 | 精金护身匕首 |  |
+| `MelvorBase:AdamantGloves` | 精金手套 | 46 | 91 | 2.0 | 6 | 2× 精金锭 | 精金手套 |  |
+| `MelvorBase:AdamantHelmet` | 精金头盔 | 47 | 91 | 2.0 | 6 | 2× 精金锭 | 精金头盔 |  |
+| `MelvorBase:AdamantBoots` | 精金靴 | 47 | 91 | 2.0 | 6 | 2× 精金锭 | 精金靴 |  |
+| `MelvorBase:AdamantShield` | 精金盾牌 | 49 | 120 | 2.0 | 7 | 3× 精金锭 | 精金盾牌 |  |
+| `MelvorBase:IronsteelGloves` | 钢铁手套 | 51 | 84 | 2.0 | 6 | 2× 钢铁锭 | 钢铁手套 |  |
+| `MelvorBase:IronsteelHelmet` | 钢铁头盔 | 52 | 85 | 2.0 | 6 | 2× 钢铁锭 | 钢铁头盔 |  |
+| `MelvorBase:IronsteelBoots` | 钢铁靴 | 52 | 87 | 2.0 | 6 | 2× 钢铁锭 | 钢铁靴 |  |
+| `MelvorBase:AdamantPlatelegs` | 精金胫甲 | 53 | 149 | 2.0 | 8 | 4× 精金锭 | 精金胫甲 |  |
+| `MelvorBase:IronsteelSpikeShield` | 钢铁尖刺盾牌 | 54 | 151 | 2.0 | 7 | 3× 钢铁锭, 3× 钢铁尖刺 | 钢铁尖刺盾牌 |  |
+| `MelvorBase:RuneDefender` | 符文护身匕首 | 55 | 99 | 2.0 | 6 | 符文锭 | 符文护身匕首 |  |
+| `MelvorBase:AdamantPlatebody` | 精金胸甲 | 55 | 177 | 2.0 | 9 | 5× 精金锭 | 精金胸甲 |  |
+| `MelvorBase:RuneGloves` | 符文手套 | 58 | 143 | 2.0 | 7 | 2× 符文锭 | 符文手套 |  |
+| `MelvorBase:IronsteelPlatelegs` | 钢铁胫甲 | 58 | 162 | 2.0 | 8 | 4× 钢铁锭 | 钢铁胫甲 |  |
+| `MelvorBase:RuneHelmet` | 符文头盔 | 60 | 143 | 2.0 | 7 | 2× 符文锭 | 符文头盔 |  |
+| `MelvorBase:IronsteelPlatebody` | 钢铁胸甲 | 60 | 211 | 2.0 | 9 | 5× 钢铁锭 | 钢铁胸甲 |  |
+| `MelvorBase:RuneShield` | 符文盾牌 | 62 | 188 | 2.0 | 8 | 3× 符文锭 | 符文盾牌 |  |
+| `MelvorBase:RuneBoots` | 符文靴 | 62 | 143 | 2.0 | 7 | 2× 符文锭 | 符文靴 |  |
+| `MelvorBase:RunePlatelegs` | 符文胫甲 | 67 | 232 | 2.0 | 9 | 4× 符文锭 | 符文胫甲 |  |
+| `MelvorBase:RunePlatebody` | 符文胸甲 | 70 | 276 | 2.0 | 10 | 5× 符文锭 | 符文胸甲 |  |
+| `MelvorBase:DawnsteelDefender` | 黎明钢护身匕首 | 70 | 134 | 2.0 | 7 | 黎明钢锭 | 黎明钢护身匕首 |  |
+| `MelvorBase:DawnsteelGloves` | 黎明钢手套 | 73 | 195 | 2.0 | 8 | 2× 黎明钢锭 | 黎明钢手套 |  |
+| `MelvorBase:DawnsteelHelmet` | 黎明钢头盔 | 75 | 195 | 2.0 | 8 | 2× 黎明钢锭 | 黎明钢头盔 |  |
+| `MelvorBase:DawnsteelBoots` | 黎明钢靴 | 77 | 195 | 2.0 | 8 | 2× 黎明钢锭 | 黎明钢靴 |  |
+| `MelvorBase:MeteoriteGloves` | 陨石手套 | 78 | 184 | 2.0 | 8 | 2× 陨石锭 | 陨石手套 |  |
+| `MelvorBase:DawnsteelShield` | 黎明钢盾牌 | 79 | 257 | 2.0 | 9 | 3× 黎明钢锭 | 黎明钢盾牌 |  |
+| `MelvorBase:MeteoriteHelmet` | 陨石头盔 | 80 | 187 | 2.0 | 8 | 2× 陨石锭 | 陨石头盔 |  |
+| `MelvorBase:MeteoriteBoots` | 陨石靴 | 82 | 189 | 2.0 | 8 | 2× 陨石锭 | 陨石靴 |  |
+| `MelvorBase:DawnsteelPlatelegs` | 黎明钢胫甲 | 82 | 319 | 2.0 | 10 | 4× 黎明钢锭 | 黎明钢胫甲 |  |
+| `MelvorBase:DawnsteelPlatebody` | 黎明钢胸甲 | 85 | 381 | 2.0 | 11 | 5× 黎明钢锭 | 黎明钢胸甲 |  |
+| `MelvorBase:DragonDefender` | 龙岩护身匕首 | 85 | 166 | 2.0 | 8 | 龙岩锭 | 龙岩护身匕首 |  |
+| `MelvorBase:MeteoritePlatelegs` | 陨石胫甲 | 87 | 334 | 2.0 | 10 | 4× 陨石锭 | 陨石胫甲 |  |
+| `MelvorBase:DragonGloves` | 龙岩手套 | 87 | 248 | 2.0 | 9 | 2× 龙岩锭 | 龙岩手套 |  |
+| `MelvorBase:DragonHelmet` | 龙岩头盔 | 89 | 248 | 2.0 | 9 | 2× 龙岩锭 | 龙岩头盔 |  |
+| `MelvorBase:DragonBoots` | 龙岩靴 | 89 | 248 | 2.0 | 9 | 2× 龙岩锭 | 龙岩靴 |  |
+| `MelvorBase:MeteoritePlatebody` | 陨石胸甲 | 90 | 406 | 2.0 | 11 | 5× 陨石锭 | 陨石胸甲 |  |
+| `MelvorBase:DragonShield` | 龙岩盾牌 | 91 | 330 | 2.0 | 10 | 3× 龙岩锭 | 龙岩盾牌 |  |
+| `MelvorBase:DragonruneGloves` | 龙符文手套 | 92 | 297 | 2.0 | 9 | 2× 龙符文锭 | 龙符文手套 |  |
+| `MelvorBase:DragonPlatelegs` | 龙岩胫甲 | 93 | 413 | 2.0 | 11 | 4× 龙岩锭 | 龙岩胫甲 |  |
+| `MelvorBase:DragonruneHelmet` | 龙符文头盔 | 93 | 331 | 2.0 | 9 | 2× 龙符文锭 | 龙符文头盔 |  |
+| `MelvorBase:DragonruneBoots` | 龙符文靴 | 93 | 342 | 2.0 | 9 | 2× 龙符文锭 | 龙符文靴 |  |
+| `MelvorBase:RefinedMeteoriteGloves` | 精炼陨石手套 | 94 | 271 | 2.0 | 11 | 2× 精炼陨石锭 | 精炼陨石手套 |  |
+| `MelvorBase:RefinedMeteoriteHelmet` | 精炼陨石头盔 | 95 | 280 | 2.0 | 11 | 2× 精炼陨石锭 | 精炼陨石头盔 |  |
+| `MelvorBase:DragonPlatebody` | 龙岩胸甲 | 95 | 495 | 2.0 | 12 | 5× 龙岩锭 | 龙岩胸甲 |  |
+| `MelvorBase:DragonrunePlatelegs` | 龙符文胫甲 | 95 | 615 | 2.0 | 12 | 4× 龙符文锭 | 龙符文胫甲 |  |
+| `MelvorBase:RefinedMeteoriteBoots` | 精炼陨石靴 | 96 | 286 | 2.0 | 11 | 2× 精炼陨石锭 | 精炼陨石靴 |  |
+| `MelvorBase:RefinedMeteoritePlatelegs` | 精炼陨石胫甲 | 97 | 471 | 2.0 | 13 | 4× 精炼陨石锭 | 精炼陨石胫甲 |  |
+| `MelvorBase:DragonrunePlatebody` | 龙符文胸甲 | 97 | 775 | 2.0 | 13 | 5× 龙符文锭 | 龙符文胸甲 |  |
+| `MelvorBase:RefinedMeteoritePlatebody` | 精炼陨石胸甲 | 98 | 572 | 2.0 | 14 | 5× 精炼陨石锭 | 精炼陨石胸甲 |  |
 
 ## SmithingBars
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:CopperBar` | Copper Bar | 5 | 3 | 2.5 | 1 | Copper Ore | Copper Bar |  |
-| `MelvorBase:IronBar` | Iron Bar | 10 | 4 | 2.5 | 1 | Iron Ore | Iron Bar |  |
-| `MelvorBase:SilverBar` | Silver Bar | 18 | 5 | 2.5 | 1 | Silver Ore | Silver Bar |  |
-| `MelvorBase:SteelBar` | Steel Bar | 25 | 7 | 2.5 | 1 | Iron Ore, Coal | Steel Bar |  |
-| `MelvorBase:MithrilBar` | Mithril Bar | 35 | 9 | 2.5 | 1 | Mithril Ore, 2× Coal | Mithril Bar |  |
-| `MelvorBase:GoldBar` | Gold Bar | 38 | 9 | 2.5 | 1 | Gold Ore | Gold Bar |  |
-| `MelvorBase:AdamantiteBar` | Adamantite Bar | 45 | 16 | 2.5 | 1 | Adamantite Ore, 4× Coal | Adamantite Bar |  |
-| `MelvorBase:RuniteBar` | Runite Bar | 55 | 25 | 2.5 | 1 | Runite Ore, 6× Coal | Runite Bar |  |
-| `MelvorBase:DawnsteelBar` | Dawnsteel Bar | 70 | 41 | 2.5 | 1 | Dawnsteel Ore, 8× Coal | Dawnsteel Bar |  |
-| `MelvorBase:DragoniteBar` | Dragonite Bar | 85 | 63 | 2.5 | 1 | Dragonite Ore, 12× Coal | Dragonite Bar |  |
+| `MelvorBase:CopperBar` | 铜锭 | 5 | 3 | 2.5 | 1 | 铜矿石 | 铜锭 |  |
+| `MelvorBase:IronBar` | 铁锭 | 10 | 4 | 2.5 | 1 | 铁矿石 | 铁锭 |  |
+| `MelvorBase:SilverBar` | 银锭 | 18 | 5 | 2.5 | 1 | 银矿石 | 银锭 |  |
+| `MelvorBase:SteelBar` | 钢锭 | 25 | 7 | 2.5 | 1 | 铁矿石, 煤炭 | 钢锭 |  |
+| `MelvorBase:MithrilBar` | 秘银锭 | 35 | 9 | 2.5 | 1 | 秘银矿石, 2× 煤炭 | 秘银锭 |  |
+| `MelvorBase:GoldBar` | 金锭 | 38 | 9 | 2.5 | 1 | 金矿石 | 金锭 |  |
+| `MelvorBase:AdamantiteBar` | 精金锭 | 45 | 16 | 2.5 | 1 | 精金矿石, 4× 煤炭 | 精金锭 |  |
+| `MelvorBase:RuniteBar` | 符文锭 | 55 | 25 | 2.5 | 1 | 符文矿石, 6× 煤炭 | 符文锭 |  |
+| `MelvorBase:DawnsteelBar` | 黎明钢锭 | 70 | 41 | 2.5 | 1 | 黎明钢矿石, 8× 煤炭 | 黎明钢锭 |  |
+| `MelvorBase:DragoniteBar` | 龙岩锭 | 85 | 63 | 2.5 | 1 | 龙岩矿石, 12× 煤炭 | 龙岩锭 |  |
 
 ## SmithingComponents
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:StoneArrowtips` | Stone Arrowtips | 1 | 3 | 2.0 | 2 | 2× Stone | 10× Stone Arrowtips |  |
-| `MelvorBase:CopperArrowtips` | Copper Arrowtips | 5 | 4 | 2.0 | 2 | Copper Bar | 10× Copper Arrowtips |  |
-| `MelvorBase:CopperJavelinHeads` | Copper Javelin Heads | 5 | 4 | 2.0 | 2 | Copper Bar | 8× Copper Javelin Heads |  |
-| `MelvorBase:HeadlessBolts` | Headless Bolts | 10 | 5 | 2.0 | 2 | Iron Bar | 10× Headless Bolts |  |
-| `MelvorBase:IronArrowtips` | Iron Arrowtips | 10 | 5 | 2.0 | 2 | Iron Bar | 10× Iron Arrowtips |  |
-| `MelvorBase:IronJavelinHeads` | Iron Javelin Heads | 10 | 5 | 2.0 | 2 | Iron Bar | 8× Iron Javelin Heads |  |
-| `MelvorBase:IronCrossbowHead` | Iron Crossbow Head | 13 | 18 | 2.0 | 4 | 3× Iron Bar | Iron Crossbow Head |  |
-| `MelvorBase:SteelArrowtips` | Steel Arrowtips | 25 | 9 | 2.0 | 2 | Steel Bar | 10× Steel Arrowtips |  |
-| `MelvorBase:SteelJavelinHeads` | Steel Javelin Heads | 26 | 9 | 2.0 | 2 | Steel Bar | 8× Steel Javelin Heads |  |
-| `MelvorBase:SteelCrossbowHead` | Steel Crossbow Head | 29 | 38 | 2.0 | 5 | 3× Steel Bar | Steel Crossbow Head |  |
-| `MelvorBase:SteelSpearHead` | Steel Spear Head | 31 | 47 | 2.0 | 5 | 3× Steel Bar | Steel Spear Head |  |
-| `MelvorBase:MithrilArrowtips` | Mithril Arrowtips | 35 | 13 | 2.0 | 2 | Mithril Bar | 10× Mithril Arrowtips |  |
-| `MelvorBase:MithrilJavelinHeads` | Mithril Javelin Heads | 36 | 13 | 2.0 | 2 | Mithril Bar | 8× Mithril Javelin Heads |  |
-| `MelvorBase:MithrilCrossbowHead` | Mithril Crossbow Head | 39 | 62 | 2.0 | 6 | 3× Mithril Bar | Mithril Crossbow Head |  |
-| `MelvorBase:MithrilSpearHead` | Mithril Spear Head | 41 | 78 | 2.0 | 6 | 3× Mithril Bar | Mithril Spear Head |  |
-| `MelvorBase:AdamantArrowtips` | Adamant Arrowtips | 45 | 19 | 2.0 | 2 | Adamantite Bar | 10× Adamant Arrowtips |  |
-| `MelvorBase:AdamantJavelinHeads` | Adamant Javelin Heads | 46 | 19 | 2.0 | 2 | Adamantite Bar | 8× Adamant Javelin Heads |  |
-| `MelvorBase:AdamantCrossbowHead` | Adamant Crossbow Head | 49 | 96 | 2.0 | 7 | 3× Adamantite Bar | Adamant Crossbow Head |  |
-| `MelvorBase:HeadlessBoltPack` | Headless Bolt Pack | 50 | 18 | 2.0 | 2 | Ironsteel Bar | 25× Headless Bolts |  |
-| `MelvorBase:AdamantSpearHead` | Adamant Spear Head | 51 | 120 | 2.0 | 7 | 3× Adamantite Bar | Adamant Spear Head |  |
-| `MelvorBase:IronsteelSpike` | Ironsteel Spike | 54 | 29 | 2.0 | 3 | Ironsteel Bar | 2× Ironsteel Spike |  |
-| `MelvorBase:RuneArrowtips` | Rune Arrowtips | 55 | 28 | 2.0 | 2 | Runite Bar | 10× Rune Arrowtips |  |
-| `MelvorBase:RuneJavelinHeads` | Rune Javelin Heads | 58 | 28 | 2.0 | 2 | Runite Bar | 8× Rune Javelin Heads |  |
-| `MelvorBase:RuneCrossbowHead` | Rune Crossbow Head | 62 | 150 | 2.0 | 8 | 3× Runite Bar | Rune Crossbow Head |  |
-| `MelvorBase:RuneSpearHead` | Rune Spear Head | 64 | 188 | 2.0 | 8 | 3× Runite Bar | Rune Spear Head |  |
-| `MelvorBase:DawnsteelArrowtips` | Dawnsteel Arrowtips | 70 | 37 | 2.0 | 2 | Dawnsteel Bar | 10× Dawnsteel Arrowtips |  |
-| `MelvorBase:DawnsteelJavelinHeads` | Dawnsteel Javelin Heads | 73 | 37 | 2.0 | 2 | Dawnsteel Bar | 8× Dawnsteel Javelin Heads |  |
-| `MelvorBase:MeteoriteRod` | Meteorite Rod | 75 | 49 | 2.0 | 1 | Meteorite Bar | 3× Meteorite Rod |  |
-| `MelvorBase:DawnsteelCrossbowHead` | Dawnsteel Crossbow Head | 77 | 206 | 2.0 | 9 | 3× Dawnsteel Bar | Dawnsteel Crossbow Head |  |
-| `MelvorBase:MeteoriteJavelinHead` | Meteorite Javelin Head | 78 | 35 | 2.0 | 2 | Meteorite Bar | 8× Meteorite Javelin Head |  |
-| `MelvorBase:DawnsteelSpearHead` | Dawnsteel Spear Head | 79 | 257 | 2.0 | 9 | 3× Dawnsteel Bar | Dawnsteel Spear Head |  |
-| `MelvorBase:DragonArrowtips` | Dragon Arrowtips | 85 | 48 | 2.0 | 2 | Dragonite Bar | 10× Dragon Arrowtips |  |
-| `MelvorBase:DragonJavelinHeads` | Dragon Javelin Heads | 87 | 48 | 2.0 | 2 | Dragonite Bar | 8× Dragon Javelin Heads |  |
-| `MelvorBase:DragonCrossbowHead` | Dragon Crossbow Head | 91 | 264 | 2.0 | 10 | 3× Dragonite Bar | Dragon Crossbow Head |  |
-| `MelvorBase:DragonArrowtipsPack` | Dragon Arrowtips Pack | 92 | 69 | 2.0 | 2 | Dragonrune Bar | 20× Dragon Arrowtips |  |
-| `MelvorBase:DragonSpearHead` | Dragon Spear Head | 92 | 330 | 2.0 | 10 | 3× Dragonite Bar | Dragon Spear Head |  |
-| `MelvorBase:RefinedMeteoriteJavelinHead` | Refined Meteorite Javelin Head | 93 | 48 | 2.0 | 2 | Refined Meteorite Bar | 8× Refined Meteorite Javelin Head |  |
-| `MelvorBase:RefinedMeteoriteRod` | Refined Meteorite Rod | 94 | 70 | 2.0 | 1 | Refined Meteorite Bar | 3× Refined Meteorite Rod |  |
+| `MelvorBase:StoneArrowtips` | 石制箭头 | 1 | 3 | 2.0 | 2 | 2× 石头 | 10× 石制箭头 |  |
+| `MelvorBase:CopperJavelinHeads` | 铜制标枪头 | 5 | 4 | 2.0 | 2 | 铜锭 | 8× 铜制标枪头 |  |
+| `MelvorBase:CopperArrowtips` | 铜制箭头 | 5 | 4 | 2.0 | 2 | 铜锭 | 10× 铜制箭头 |  |
+| `MelvorBase:HeadlessBolts` | 无头弩箭 | 10 | 5 | 2.0 | 2 | 铁锭 | 10× 无头弩箭 |  |
+| `MelvorBase:IronJavelinHeads` | 铁制标枪头 | 10 | 5 | 2.0 | 2 | 铁锭 | 8× 铁制标枪头 |  |
+| `MelvorBase:IronArrowtips` | 铁制箭头 | 10 | 5 | 2.0 | 2 | 铁锭 | 10× 铁制箭头 |  |
+| `MelvorBase:IronCrossbowHead` | 铁制十字弩臂 | 13 | 18 | 2.0 | 4 | 3× 铁锭 | 铁制十字弩臂 |  |
+| `MelvorBase:SteelArrowtips` | 钢制箭头 | 25 | 9 | 2.0 | 2 | 钢锭 | 10× 钢制箭头 |  |
+| `MelvorBase:SteelJavelinHeads` | 钢制标枪头 | 26 | 9 | 2.0 | 2 | 钢锭 | 8× 钢制标枪头 |  |
+| `MelvorBase:SteelCrossbowHead` | 钢制十字弩臂 | 29 | 38 | 2.0 | 5 | 3× 钢锭 | 钢制十字弩臂 |  |
+| `MelvorBase:SteelSpearHead` | 钢制矛头 | 31 | 47 | 2.0 | 5 | 3× 钢锭 | 钢制矛头 |  |
+| `MelvorBase:MithrilArrowtips` | 秘银箭头 | 35 | 13 | 2.0 | 2 | 秘银锭 | 10× 秘银箭头 |  |
+| `MelvorBase:MithrilJavelinHeads` | 秘银标枪头 | 36 | 13 | 2.0 | 2 | 秘银锭 | 8× 秘银标枪头 |  |
+| `MelvorBase:MithrilCrossbowHead` | 秘银十字弩臂 | 39 | 62 | 2.0 | 6 | 3× 秘银锭 | 秘银十字弩臂 |  |
+| `MelvorBase:MithrilSpearHead` | 秘银矛头 | 41 | 78 | 2.0 | 6 | 3× 秘银锭 | 秘银矛头 |  |
+| `MelvorBase:AdamantArrowtips` | 精金箭头 | 45 | 19 | 2.0 | 2 | 精金锭 | 10× 精金箭头 |  |
+| `MelvorBase:AdamantJavelinHeads` | 精金标枪头 | 46 | 19 | 2.0 | 2 | 精金锭 | 8× 精金标枪头 |  |
+| `MelvorBase:AdamantCrossbowHead` | 精金十字弩臂 | 49 | 96 | 2.0 | 7 | 3× 精金锭 | 精金十字弩臂 |  |
+| `MelvorBase:HeadlessBoltPack` | 无头弩箭包 | 50 | 18 | 2.0 | 2 | 钢铁锭 | 25× 无头弩箭 |  |
+| `MelvorBase:AdamantSpearHead` | 精金矛头 | 51 | 120 | 2.0 | 7 | 3× 精金锭 | 精金矛头 |  |
+| `MelvorBase:IronsteelSpike` | 钢铁尖刺 | 54 | 29 | 2.0 | 3 | 钢铁锭 | 2× 钢铁尖刺 |  |
+| `MelvorBase:RuneArrowtips` | 符文箭头 | 55 | 28 | 2.0 | 2 | 符文锭 | 10× 符文箭头 |  |
+| `MelvorBase:RuneJavelinHeads` | 符文标枪头 | 58 | 28 | 2.0 | 2 | 符文锭 | 8× 符文标枪头 |  |
+| `MelvorBase:RuneCrossbowHead` | 符文十字弩臂 | 62 | 150 | 2.0 | 8 | 3× 符文锭 | 符文十字弩臂 |  |
+| `MelvorBase:RuneSpearHead` | 符文矛头 | 64 | 188 | 2.0 | 8 | 3× 符文锭 | 符文矛头 |  |
+| `MelvorBase:DawnsteelArrowtips` | 黎明钢箭头 | 70 | 37 | 2.0 | 2 | 黎明钢锭 | 10× 黎明钢箭头 |  |
+| `MelvorBase:DawnsteelJavelinHeads` | 黎明钢标枪头 | 73 | 37 | 2.0 | 2 | 黎明钢锭 | 8× 黎明钢标枪头 |  |
+| `MelvorBase:MeteoriteRod` | 陨石杆 | 75 | 49 | 2.0 | 1 | 陨石锭 | 3× 陨石杆 |  |
+| `MelvorBase:DawnsteelCrossbowHead` | 黎明钢十字弩臂 | 77 | 206 | 2.0 | 9 | 3× 黎明钢锭 | 黎明钢十字弩臂 |  |
+| `MelvorBase:MeteoriteJavelinHead` | 陨石标枪头 | 78 | 35 | 2.0 | 2 | 陨石锭 | 8× 陨石标枪头 |  |
+| `MelvorBase:DawnsteelSpearHead` | 黎明钢矛头 | 79 | 257 | 2.0 | 9 | 3× 黎明钢锭 | 黎明钢矛头 |  |
+| `MelvorBase:DragonArrowtips` | 龙岩箭头 | 85 | 48 | 2.0 | 2 | 龙岩锭 | 10× 龙岩箭头 |  |
+| `MelvorBase:DragonJavelinHeads` | 龙岩标枪头 | 87 | 48 | 2.0 | 2 | 龙岩锭 | 8× 龙岩标枪头 |  |
+| `MelvorBase:DragonCrossbowHead` | 龙岩十字弩臂 | 91 | 264 | 2.0 | 10 | 3× 龙岩锭 | 龙岩十字弩臂 |  |
+| `MelvorBase:DragonSpearHead` | 龙岩矛头 | 92 | 330 | 2.0 | 10 | 3× 龙岩锭 | 龙岩矛头 |  |
+| `MelvorBase:DragonArrowtipsPack` | 龙岩箭头包 | 92 | 69 | 2.0 | 2 | 龙符文锭 | 20× 龙岩箭头 |  |
+| `MelvorBase:RefinedMeteoriteJavelinHead` | 精炼陨石标枪头 | 93 | 48 | 2.0 | 2 | 精炼陨石锭 | 8× 精炼陨石标枪头 |  |
+| `MelvorBase:RefinedMeteoriteRod` | 精炼陨石杆 | 94 | 70 | 2.0 | 1 | 精炼陨石锭 | 3× 精炼陨石杆 |  |
 
 ## SmithingConsumables
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:IronsteelRepairKit` | Ironsteel Repair Kit | 57 | 543 | 2.0 | 8 | 30× Ironsteel Spike, 30× Reinforced String | 5× Ironsteel Repair Kit |  |
-| `MelvorBase:DragonruneRepairKit` | Dragonrune Repair Kit | 93 | 942 | 2.0 | 10 | 3× Dragonrune Bar, 30× Ironsteel Spike, 30× Fortified String | 8× Dragonrune Repair Kit |  |
-| `MelvorBase:DragonruneSkillet` | Dragonrune Skillet | 94 | 192 | 2.0 | 6 | 2× Dragonrune Bar | 40× Dragonrune Skillet |  |
+| `MelvorBase:IronsteelRepairKit` | 钢铁修理套组 | 57 | 543 | 2.0 | 8 | 30× 钢铁尖刺, 30× 加固的线 | 5× 钢铁修理套组 |  |
+| `MelvorBase:DragonruneRepairKit` | 龙符文修理套组 | 93 | 942 | 2.0 | 10 | 3× 龙符文锭, 30× 钢铁尖刺, 30× 强化的线 | 8× 龙符文修理套组 |  |
+| `MelvorBase:DragonruneSkillet` | 龙符文煎锅 | 94 | 192 | 2.0 | 6 | 2× 龙符文锭 | 40× 龙符文煎锅 |  |
 
 ## SmithingLanterns
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:SteelLantern` | Steel Lantern | 28 | 58 | 2.0 | 3 | 10× Empty Lantern, Steel Bar | 10× Steel Lantern |  |
-| `MelvorBase:MithrilLantern` | Mithril Lantern | 38 | 84 | 2.0 | 3 | 10× Empty Lantern, Mithril Bar | 10× Mithril Lantern |  |
-| `MelvorBase:AdamantLantern` | Adamant Lantern | 48 | 118 | 2.0 | 3 | 10× Empty Lantern, Adamantite Bar | 10× Adamant Lantern |  |
-| `MelvorBase:RuneLantern` | Rune Lantern | 58 | 168 | 2.0 | 3 | 10× Empty Lantern, Runite Bar | 10× Rune Lantern |  |
-| `MelvorBase:DawnsteelLantern` | Dawnsteel Lantern | 73 | 227 | 2.0 | 3 | 10× Empty Lantern, Dawnsteel Bar | 10× Dawnsteel Lantern |  |
-| `MelvorBase:DragonLantern` | Dragon Lantern | 88 | 267 | 2.0 | 3 | 10× Empty Lantern, Dragonite Bar | 10× Dragon Lantern |  |
-| `MelvorBase:DragonruneLantern` | Dragonrune Lantern | 95 | 228 | 2.0 | 3 | 10× Empty Lantern, Dragonrune Bar | 10× Dragonrune Lantern |  |
+| `MelvorBase:SteelLantern` | 钢制提灯 | 28 | 58 | 2.0 | 3 | 10× 空提灯, 钢锭 | 10× 钢制提灯 |  |
+| `MelvorBase:MithrilLantern` | 秘银提灯 | 38 | 84 | 2.0 | 3 | 10× 空提灯, 秘银锭 | 10× 秘银提灯 |  |
+| `MelvorBase:AdamantLantern` | 精金提灯 | 48 | 118 | 2.0 | 3 | 10× 空提灯, 精金锭 | 10× 精金提灯 |  |
+| `MelvorBase:RuneLantern` | 符文提灯 | 58 | 168 | 2.0 | 3 | 10× 空提灯, 符文锭 | 10× 符文提灯 |  |
+| `MelvorBase:DawnsteelLantern` | 黎明钢提灯 | 73 | 227 | 2.0 | 3 | 10× 空提灯, 黎明钢锭 | 10× 黎明钢提灯 |  |
+| `MelvorBase:DragonLantern` | 龙岩提灯 | 88 | 267 | 2.0 | 3 | 10× 空提灯, 龙岩锭 | 10× 龙岩提灯 |  |
+| `MelvorBase:DragonruneLantern` | 龙符文提灯 | 95 | 228 | 2.0 | 3 | 10× 空提灯, 龙符文锭 | 10× 龙符文提灯 |  |
 
 ## SmithingMaterials
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:MoltenGlass` | Molten Glass | 2 | 2 | 2.5 | 1 | Bucket of Sand | Molten Glass |  |
+| `MelvorBase:MoltenGlass` | 熔融玻璃 | 2 | 2 | 2.5 | 1 | 一桶沙 | 熔融玻璃 |  |
 
 ## SmithingMiningTools
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:StonersPickaxe` | Stoner's Pickaxe | 60 | 2500 | 2.0 | 10 | Stoner's Pickaxe (Damaged), 100× Stone, 50× Adamantite Bar | Stoner's Pickaxe |  |
-| `MelvorBase:EssenceImbuedPickaxe` | Essence Imbued Pickaxe | 85 | 10000 | 2.0 | 20 | Essence Imbued Pickaxe (Damaged), Mystify Wand, 500× Pure Essence, 100× Dawnsteel Bar | Essence Imbued Pickaxe |  |
-| `MelvorBase:GemstonePickaxe` | Gemstone Pickaxe | 92 | 20000 | 2.0 | 25 | Gemstone Pickaxe (Damaged), Emerald Gemscale, 100× Dragonrune Bar | Gemstone Pickaxe |  |
-| `MelvorBase:InfernalPickaxe` | Infernal Pickaxe | 98 | 25000 | 2.0 | 30 | Infernal Pickaxe (Damaged), 500× Dragonite Bar, Cul Torag Core | Infernal Pickaxe |  |
+| `MelvorBase:StonersPickaxe` | 石匠镐头 | 60 | 2500 | 2.0 | 10 | 石匠镐头（已损坏）, 100× 石头, 50× 精金锭 | 石匠镐头 |  |
+| `MelvorBase:EssenceImbuedPickaxe` | 精华灌注镐头 | 85 | 10000 | 2.0 | 20 | 精华灌注镐头（已损坏）, 神秘魔杖, 500× 纯净精华, 100× 黎明钢锭 | 精华灌注镐头 |  |
+| `MelvorBase:GemstonePickaxe` | 宝石镐头 | 92 | 20000 | 2.0 | 25 | 宝石镐头（已损坏）, 绿宝石碎片, 100× 龙符文锭 | 宝石镐头 |  |
+| `MelvorBase:InfernalPickaxe` | 地狱镐头 | 98 | 25000 | 2.0 | 30 | 地狱镐头（已损坏）, 500× 龙岩锭, 库尔·托拉格核心 | 地狱镐头 |  |
 
 ## SmithingRangedWeapons
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:Mithril2HThrowHammer` | Mithril 2H Throw Hammer | 41 | 107 | 2.0 | 7 | 4× Mithril Bar, Steel Bar | 12× Mithril 2H Throw Hammer |  |
-| `MelvorBase:Adamant2HThrowHammer` | Adamant 2H Throw Hammer | 51 | 163 | 2.0 | 8 | 4× Adamantite Bar, Steel Bar | 12× Adamant 2H Throw Hammer |  |
-| `MelvorBase:Rune2HThrowHammer` | Rune 2H Throw Hammer | 64 | 252 | 2.0 | 9 | 4× Runite Bar, Steel Bar | 12× Rune 2H Throw Hammer |  |
-| `MelvorBase:Dawnsteel2HThrowHammer` | Dawnsteel 2H Throw Hammer | 79 | 345 | 2.0 | 10 | 4× Dawnsteel Bar, Steel Bar | 12× Dawnsteel 2H Throw Hammer |  |
-| `MelvorBase:Dragon2HThrowHammer` | Dragon 2H Throw Hammer | 92 | 442 | 2.0 | 11 | 4× Dragonite Bar, Steel Bar | 12× Dragon 2H Throw Hammer |  |
+| `MelvorBase:Mithril2HThrowHammer` | 秘银双手投掷锤 | 41 | 107 | 2.0 | 7 | 4× 秘银锭, 钢锭 | 12× 秘银双手投掷锤 |  |
+| `MelvorBase:Adamant2HThrowHammer` | 精金双手投掷锤 | 51 | 163 | 2.0 | 8 | 4× 精金锭, 钢锭 | 12× 精金双手投掷锤 |  |
+| `MelvorBase:Rune2HThrowHammer` | 符文双手投掷锤 | 64 | 252 | 2.0 | 9 | 4× 符文锭, 钢锭 | 12× 符文双手投掷锤 |  |
+| `MelvorBase:Dawnsteel2HThrowHammer` | 黎明钢双手投掷锤 | 79 | 345 | 2.0 | 10 | 4× 黎明钢锭, 钢锭 | 12× 黎明钢双手投掷锤 |  |
+| `MelvorBase:Dragon2HThrowHammer` | 龙岩双手投掷锤 | 92 | 442 | 2.0 | 11 | 4× 龙岩锭, 钢锭 | 12× 龙岩双手投掷锤 |  |
 
 ## SmithingStarForge
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:IronsteelBar` | Ironsteel Bar | 50 | 23 | 2.5 | 1 | 3× Iron Ore, Coal | Ironsteel Bar | 占星主节点:IridanMajor2 |
-| `MelvorBase:MeteoriteBar` | Meteorite Bar | 75 | 54 | 2.5 | 1 | Meteorite Ore, 10× Coal | Meteorite Bar | 占星主节点:IridanMajor2 |
-| `MelvorBase:DragonruneBar` | Dragonrune Bar | 92 | 136 | 2.5 | 1 | 3× Dragonite Ore, Runite Ore, 12× Coal | Dragonrune Bar | 占星主节点:IridanMajor2 |
-| `MelvorBase:RefinedMeteoriteBar` | Refined Meteorite Bar | 92 | 84 | 2.5 | 1 | 2× Meteorite Ore, 10× Coal, Golden Stardust | Refined Meteorite Bar | 占星主节点:IridanMajor2 |
+| `MelvorBase:IronsteelBar` | 钢铁锭 | 50 | 23 | 2.5 | 1 | 3× 铁矿石, 煤炭 | 钢铁锭 | 星象学主节点:主要加成2 |
+| `MelvorBase:MeteoriteBar` | 陨石锭 | 75 | 54 | 2.5 | 1 | 陨石矿石, 10× 煤炭 | 陨石锭 | 星象学主节点:主要加成2 |
+| `MelvorBase:RefinedMeteoriteBar` | 精炼陨石锭 | 92 | 84 | 2.5 | 1 | 2× 陨石矿石, 10× 煤炭, 金色星尘 | 精炼陨石锭 | 星象学主节点:主要加成2 |
+| `MelvorBase:DragonruneBar` | 龙符文锭 | 92 | 136 | 2.5 | 1 | 3× 龙岩矿石, 符文矿石, 12× 煤炭 | 龙符文锭 | 星象学主节点:主要加成2 |
 
 ## SmithingWeapons
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:StoneSword` | Stone Sword | 1 | 6 | 2.0 | 2 | 2× Stone | Stone Sword |  |
-| `MelvorBase:StoneMallet` | Stone Mallet | 3 | 12 | 2.0 | 4 | 4× Stone | Stone Mallet |  |
-| `MelvorBase:CopperDagger` | Copper Dagger | 5 | 8 | 2.0 | 2 | Copper Bar | Copper Dagger |  |
-| `MelvorBase:CopperScimitar` | Copper Scimitar | 6 | 13 | 2.0 | 3 | 2× Copper Bar | Copper Scimitar |  |
-| `MelvorBase:CopperSword` | Copper Sword | 6 | 13 | 2.0 | 3 | 2× Copper Bar | Copper Sword |  |
-| `MelvorBase:Copper2HSword` | Copper 2H Sword | 9 | 25 | 2.0 | 5 | 4× Copper Bar | Copper 2H Sword |  |
-| `MelvorBase:CopperMallet` | Copper Mallet | 9 | 25 | 2.0 | 5 | 4× Copper Bar | Copper Mallet |  |
-| `MelvorBase:IronDagger` | Iron Dagger | 10 | 10 | 2.0 | 2 | Iron Bar | Iron Dagger |  |
-| `MelvorBase:IronScimitar` | Iron Scimitar | 11 | 16 | 2.0 | 3 | 2× Iron Bar | Iron Scimitar |  |
-| `MelvorBase:IronSword` | Iron Sword | 11 | 16 | 2.0 | 3 | 2× Iron Bar | Iron Sword |  |
-| `MelvorBase:Iron2HSword` | Iron 2H Sword | 15 | 31 | 2.0 | 5 | 4× Iron Bar | Iron 2H Sword |  |
-| `MelvorBase:IronMallet` | Iron Mallet | 15 | 31 | 2.0 | 5 | 4× Iron Bar | Iron Mallet |  |
-| `MelvorBase:SteelDagger` | Steel Dagger | 25 | 23 | 2.0 | 3 | Steel Bar | Steel Dagger |  |
-| `MelvorBase:SteelSword` | Steel Sword | 26 | 35 | 2.0 | 4 | 2× Steel Bar | Steel Sword |  |
-| `MelvorBase:SteelScimitar` | Steel Scimitar | 27 | 35 | 2.0 | 4 | 2× Steel Bar | Steel Scimitar |  |
-| `MelvorBase:Steel2HSword` | Steel 2H Sword | 31 | 59 | 2.0 | 6 | 4× Steel Bar | Steel 2H Sword |  |
-| `MelvorBase:SteelMallet` | Steel Mallet | 31 | 59 | 2.0 | 6 | 4× Steel Bar | Steel Mallet |  |
-| `MelvorBase:MithrilDagger` | Mithril Dagger | 35 | 40 | 2.0 | 4 | Mithril Bar | Mithril Dagger |  |
-| `MelvorBase:MithrilSword` | Mithril Sword | 36 | 59 | 2.0 | 5 | 2× Mithril Bar | Mithril Sword |  |
-| `MelvorBase:MithrilScimitar` | Mithril Scimitar | 37 | 59 | 2.0 | 5 | 2× Mithril Bar | Mithril Scimitar |  |
-| `MelvorBase:Mithril2HSword` | Mithril 2H Sword | 41 | 97 | 2.0 | 7 | 4× Mithril Bar | Mithril 2H Sword |  |
-| `MelvorBase:MithrilMallet` | Mithril Mallet | 41 | 97 | 2.0 | 7 | 4× Mithril Bar | Mithril Mallet |  |
-| `MelvorBase:AdamantDagger` | Adamant Dagger | 45 | 63 | 2.0 | 5 | Adamantite Bar | Adamant Dagger |  |
-| `MelvorBase:AdamantSword` | Adamant Sword | 46 | 91 | 2.0 | 6 | 2× Adamantite Bar | Adamant Sword |  |
-| `MelvorBase:AdamantScimitar` | Adamant Scimitar | 47 | 91 | 2.0 | 6 | 2× Adamantite Bar | Adamant Scimitar |  |
-| `MelvorBase:Adamant2HSword` | Adamant 2H Sword | 51 | 149 | 2.0 | 8 | 4× Adamantite Bar | Adamant 2H Sword |  |
-| `MelvorBase:AdamantMallet` | Adamant Mallet | 51 | 149 | 2.0 | 8 | 4× Adamantite Bar | Adamant Mallet |  |
-| `MelvorBase:RuneDagger` | Rune Dagger | 55 | 99 | 2.0 | 6 | Runite Bar | Rune Dagger |  |
-| `MelvorBase:IronsteelPolearm` | Ironsteel Polearm | 56 | 155 | 2.0 | 8 | 4× Ironsteel Bar | Ironsteel Polearm |  |
-| `MelvorBase:RuneSword` | Rune Sword | 58 | 143 | 2.0 | 7 | 2× Runite Bar | Rune Sword |  |
-| `MelvorBase:RuneScimitar` | Rune Scimitar | 60 | 143 | 2.0 | 7 | 2× Runite Bar | Rune Scimitar |  |
-| `MelvorBase:Rune2HSword` | Rune 2H Sword | 64 | 232 | 2.0 | 9 | 4× Runite Bar | Rune 2H Sword |  |
-| `MelvorBase:RuneMallet` | Rune Mallet | 64 | 232 | 2.0 | 9 | 4× Runite Bar | Rune Mallet |  |
-| `MelvorBase:DawnsteelDagger` | Dawnsteel Dagger | 70 | 134 | 2.0 | 7 | Dawnsteel Bar | Dawnsteel Dagger |  |
-| `MelvorBase:DawnsteelSword` | Dawnsteel Sword | 73 | 195 | 2.0 | 8 | 2× Dawnsteel Bar | Dawnsteel Sword |  |
-| `MelvorBase:DawnsteelScimitar` | Dawnsteel Scimitar | 75 | 195 | 2.0 | 8 | 2× Dawnsteel Bar | Dawnsteel Scimitar |  |
-| `MelvorBase:MeteoriteMorningStar` | Meteorite Morning Star | 75 | 146 | 2.0 | 9 | Meteorite Bar | Meteorite Morning Star |  |
-| `MelvorBase:Dawnsteel2HSword` | Dawnsteel 2H Sword | 79 | 319 | 2.0 | 10 | 4× Dawnsteel Bar | Dawnsteel 2H Sword |  |
-| `MelvorBase:DawnsteelMallet` | Dawnsteel Mallet | 79 | 319 | 2.0 | 10 | 4× Dawnsteel Bar | Dawnsteel Mallet |  |
-| `MelvorBase:MeteoriteTwinBlades` | Meteorite Twin Blades | 84 | 303 | 2.0 | 9 | 4× Meteorite Bar | Meteorite Twin Blades |  |
-| `MelvorBase:DragonDagger` | Dragon Dagger | 85 | 166 | 2.0 | 8 | Dragonite Bar | Dragon Dagger |  |
-| `MelvorBase:DragonSword` | Dragon Sword | 87 | 248 | 2.0 | 9 | 2× Dragonite Bar | Dragon Sword |  |
-| `MelvorBase:DragonScimitar` | Dragon Scimitar | 89 | 248 | 2.0 | 9 | 2× Dragonite Bar | Dragon Scimitar |  |
-| `MelvorBase:Dragon2HSword` | Dragon 2H Sword | 92 | 413 | 2.0 | 11 | 4× Dragonite Bar | Dragon 2H Sword |  |
-| `MelvorBase:DragonMallet` | Dragon Mallet | 92 | 413 | 2.0 | 11 | 4× Dragonite Bar | Dragon Mallet |  |
-| `MelvorBase:RefinedMeteoriteMorningStar` | Refined Meteorite Morning Star | 92 | 186 | 2.0 | 10 | Refined Meteorite Bar | Refined Meteorite Morning Star |  |
-| `MelvorBase:DragonruneGreatsword` | Dragonrune Greatsword | 94 | 584 | 2.0 | 11 | 4× Dragonrune Bar | Dragonrune Greatsword |  |
-| `MelvorBase:RefinedMeteoriteTwinBlades` | Refined Meteorite Twin Blades | 96 | 450 | 2.0 | 12 | 4× Refined Meteorite Bar | Refined Meteorite Twin Blades |  |
+| `MelvorBase:StoneSword` | 石制剑 | 1 | 6 | 2.0 | 2 | 2× 石头 | 石制剑 |  |
+| `MelvorBase:StoneMallet` | 石制大锤 | 3 | 12 | 2.0 | 4 | 4× 石头 | 石制大锤 |  |
+| `MelvorBase:CopperDagger` | 铜制匕首 | 5 | 8 | 2.0 | 2 | 铜锭 | 铜制匕首 |  |
+| `MelvorBase:CopperSword` | 铜制剑 | 6 | 13 | 2.0 | 3 | 2× 铜锭 | 铜制剑 |  |
+| `MelvorBase:CopperScimitar` | 铜制弯刀 | 6 | 13 | 2.0 | 3 | 2× 铜锭 | 铜制弯刀 |  |
+| `MelvorBase:Copper2HSword` | 铜制双手剑 | 9 | 25 | 2.0 | 5 | 4× 铜锭 | 铜制双手剑 |  |
+| `MelvorBase:CopperMallet` | 铜制大锤 | 9 | 25 | 2.0 | 5 | 4× 铜锭 | 铜制大锤 |  |
+| `MelvorBase:IronDagger` | 铁制匕首 | 10 | 10 | 2.0 | 2 | 铁锭 | 铁制匕首 |  |
+| `MelvorBase:IronSword` | 铁制剑 | 11 | 16 | 2.0 | 3 | 2× 铁锭 | 铁制剑 |  |
+| `MelvorBase:IronScimitar` | 铁制弯刀 | 11 | 16 | 2.0 | 3 | 2× 铁锭 | 铁制弯刀 |  |
+| `MelvorBase:Iron2HSword` | 铁制双手剑 | 15 | 31 | 2.0 | 5 | 4× 铁锭 | 铁制双手剑 |  |
+| `MelvorBase:IronMallet` | 铁制大锤 | 15 | 31 | 2.0 | 5 | 4× 铁锭 | 铁制大锤 |  |
+| `MelvorBase:SteelDagger` | 钢制匕首 | 25 | 23 | 2.0 | 3 | 钢锭 | 钢制匕首 |  |
+| `MelvorBase:SteelSword` | 钢制剑 | 26 | 35 | 2.0 | 4 | 2× 钢锭 | 钢制剑 |  |
+| `MelvorBase:SteelScimitar` | 钢制弯刀 | 27 | 35 | 2.0 | 4 | 2× 钢锭 | 钢制弯刀 |  |
+| `MelvorBase:Steel2HSword` | 钢制双手剑 | 31 | 59 | 2.0 | 6 | 4× 钢锭 | 钢制双手剑 |  |
+| `MelvorBase:SteelMallet` | 钢制大锤 | 31 | 59 | 2.0 | 6 | 4× 钢锭 | 钢制大锤 |  |
+| `MelvorBase:MithrilDagger` | 秘银匕首 | 35 | 40 | 2.0 | 4 | 秘银锭 | 秘银匕首 |  |
+| `MelvorBase:MithrilSword` | 秘银剑 | 36 | 59 | 2.0 | 5 | 2× 秘银锭 | 秘银剑 |  |
+| `MelvorBase:MithrilScimitar` | 秘银弯刀 | 37 | 59 | 2.0 | 5 | 2× 秘银锭 | 秘银弯刀 |  |
+| `MelvorBase:Mithril2HSword` | 秘银双手剑 | 41 | 97 | 2.0 | 7 | 4× 秘银锭 | 秘银双手剑 |  |
+| `MelvorBase:MithrilMallet` | 秘银大锤 | 41 | 97 | 2.0 | 7 | 4× 秘银锭 | 秘银大锤 |  |
+| `MelvorBase:AdamantDagger` | 精金匕首 | 45 | 63 | 2.0 | 5 | 精金锭 | 精金匕首 |  |
+| `MelvorBase:AdamantSword` | 精金剑 | 46 | 91 | 2.0 | 6 | 2× 精金锭 | 精金剑 |  |
+| `MelvorBase:AdamantScimitar` | 精金弯刀 | 47 | 91 | 2.0 | 6 | 2× 精金锭 | 精金弯刀 |  |
+| `MelvorBase:Adamant2HSword` | 精金双手剑 | 51 | 149 | 2.0 | 8 | 4× 精金锭 | 精金双手剑 |  |
+| `MelvorBase:AdamantMallet` | 精金大锤 | 51 | 149 | 2.0 | 8 | 4× 精金锭 | 精金大锤 |  |
+| `MelvorBase:RuneDagger` | 符文匕首 | 55 | 99 | 2.0 | 6 | 符文锭 | 符文匕首 |  |
+| `MelvorBase:IronsteelPolearm` | 钢铁长矛 | 56 | 155 | 2.0 | 8 | 4× 钢铁锭 | 钢铁长矛 |  |
+| `MelvorBase:RuneSword` | 符文剑 | 58 | 143 | 2.0 | 7 | 2× 符文锭 | 符文剑 |  |
+| `MelvorBase:RuneScimitar` | 符文弯刀 | 60 | 143 | 2.0 | 7 | 2× 符文锭 | 符文弯刀 |  |
+| `MelvorBase:Rune2HSword` | 符文双手剑 | 64 | 232 | 2.0 | 9 | 4× 符文锭 | 符文双手剑 |  |
+| `MelvorBase:RuneMallet` | 符文大锤 | 64 | 232 | 2.0 | 9 | 4× 符文锭 | 符文大锤 |  |
+| `MelvorBase:DawnsteelDagger` | 黎明钢匕首 | 70 | 134 | 2.0 | 7 | 黎明钢锭 | 黎明钢匕首 |  |
+| `MelvorBase:DawnsteelSword` | 黎明钢剑 | 73 | 195 | 2.0 | 8 | 2× 黎明钢锭 | 黎明钢剑 |  |
+| `MelvorBase:MeteoriteMorningStar` | 陨石钉头锤 | 75 | 146 | 2.0 | 9 | 陨石锭 | 陨石钉头锤 |  |
+| `MelvorBase:DawnsteelScimitar` | 黎明钢弯刀 | 75 | 195 | 2.0 | 8 | 2× 黎明钢锭 | 黎明钢弯刀 |  |
+| `MelvorBase:Dawnsteel2HSword` | 黎明钢双手剑 | 79 | 319 | 2.0 | 10 | 4× 黎明钢锭 | 黎明钢双手剑 |  |
+| `MelvorBase:DawnsteelMallet` | 黎明钢大锤 | 79 | 319 | 2.0 | 10 | 4× 黎明钢锭 | 黎明钢大锤 |  |
+| `MelvorBase:MeteoriteTwinBlades` | 陨石双刀 | 84 | 303 | 2.0 | 9 | 4× 陨石锭 | 陨石双刀 |  |
+| `MelvorBase:DragonDagger` | 龙岩匕首 | 85 | 166 | 2.0 | 8 | 龙岩锭 | 龙岩匕首 |  |
+| `MelvorBase:DragonSword` | 龙岩剑 | 87 | 248 | 2.0 | 9 | 2× 龙岩锭 | 龙岩剑 |  |
+| `MelvorBase:DragonScimitar` | 龙岩弯刀 | 89 | 248 | 2.0 | 9 | 2× 龙岩锭 | 龙岩弯刀 |  |
+| `MelvorBase:RefinedMeteoriteMorningStar` | 精炼陨石钉头锤 | 92 | 186 | 2.0 | 10 | 精炼陨石锭 | 精炼陨石钉头锤 |  |
+| `MelvorBase:Dragon2HSword` | 龙岩双手剑 | 92 | 413 | 2.0 | 11 | 4× 龙岩锭 | 龙岩双手剑 |  |
+| `MelvorBase:DragonMallet` | 龙岩大锤 | 92 | 413 | 2.0 | 11 | 4× 龙岩锭 | 龙岩大锤 |  |
+| `MelvorBase:DragonruneGreatsword` | 龙符文大剑 | 94 | 584 | 2.0 | 11 | 4× 龙符文锭 | 龙符文大剑 |  |
+| `MelvorBase:RefinedMeteoriteTwinBlades` | 精炼陨石双刀 | 96 | 450 | 2.0 | 12 | 4× 精炼陨石锭 | 精炼陨石双刀 |  |
 
 ## 献祭铁砧奖励模式（Sacrificial Anvil）
 
-- **ID**：`MelvorBase:SacrificialAnvil` | **解锁要求**：占星主节点:IridanMajor1
+- **ID**：`MelvorBase:SacrificialAnvil` | **解锁要求**：星象学主节点:主要加成1
 - **适用分类**：
-- **效果**：额外 XP ×1.1 (权重 49999) · 额外售价 ×1.1 (权重 49999) · 收集品 (权重 2): Mithril Helmet (c)(w=5), Mithril Platebody (c)(w=5), Mithril Platelegs (c)(w=5), Mithril Boots (c)(w=5), Adamant Helmet (c)(w=4), Adamant Platebody (c)(w=4), Adamant Platelegs (c)(w=4), Adamant Boots (c)(w=4), Rune Helmet (c)(w=3), Rune Platebody (c)(w=3), Rune Platelegs (c)(w=3), Rune Boots (c)(w=3), Dawnsteel Helmet (c)(w=2), Dawnsteel Platebody (c)(w=2), Dawnsteel Platelegs (c)(w=2), Dawnsteel Boots (c)(w=2), Dragon Helmet (c)(w=1), Dragon Platebody (c)(w=1), Dragon Platelegs (c)(w=1), Dragon Boots (c)(w=1)
+- **效果**：额外 XP ×1.1 (权重 49999) · 额外售价 ×1.1 (权重 49999) · 收集品 (权重 2): 秘银头盔（收藏品）(w=5), 秘银胸甲（收藏品）(w=5), 秘银胫甲（收藏品）(w=5), 秘银靴（收藏品）(w=5), 精金头盔（收藏品）(w=4), 精金胸甲（收藏品）(w=4), 精金胫甲（收藏品）(w=4), 精金靴（收藏品）(w=4), 符文头盔（收藏品）(w=3), 符文胸甲（收藏品）(w=3), 符文胫甲（收藏品）(w=3), 符文靴（收藏品）(w=3), 黎明钢头盔（收藏品）(w=2), 黎明钢胸甲（收藏品）(w=2), 黎明钢胫甲（收藏品）(w=2), 黎明钢靴（收藏品）(w=2), 龙岩头盔（收藏品）(w=1), 龙岩胸甲（收藏品）(w=1), 龙岩胫甲（收藏品）(w=1), 龙岩靴（收藏品）(w=1)

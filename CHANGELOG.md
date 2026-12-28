@@ -1,5 +1,24 @@
 # Changelog — Melvor2-MCP
 
+## V0.0.7-0119a (2026-12-28)
+
+> **MCP 插件版本**：`V0.0.7`（共 31 个 MCP 工具）  
+> **适配游戏版本**：`Melvor Idle 2 v0.11.9-alpha`（`0119a`，Godot 4.8.0 + .NET 10.0.16 / `SaveVersion 34`）  
+> **内置桥接版本**：`Melvor2BridgeHook v2.7.0`  
+> **特别致谢**：感谢 [@FormatToday](https://github.com/FormatToday) 在 PR #3 中提出的官方简中术语全面同步与桥接/面板本地化思路！
+
+### 核心更新内容
+- **全量知识库与文档同步游戏内官方简体中文术语**：
+  - 统一技能与系统术语至游戏官方简中译名（`农务`/`畜牧`/`扒窃`/`星象学`/`灵巧`/`祝祭`/`屠杀者`/`草药学`/`弓匠`/`制造`/`猎物加工` 等），更新 `knowledge/generate.py`、`README.md`、`AGENTS.md`、`mechanics.md`、`planning.md` 及全部 25 项技能文档、任务攻略、专精公会与跨系统流转表。
+  - **按对象类型消歧（`GameDB.name_of_id(oid, preferred_types=...)`）**：修复跨表同名 ID（如 `MelvorBase:Topaz` 同时对应物品「黄宝石」与采矿配方「黄宝石矿脉」等 183 处重名）在任务/专精目标中解析串名的问题。
+  - **离线索引双语兼容与结构化等级门槛**：为 `astrology_index.json`、`agility_index.json`、`mastery_index.json`、`quests_index.json`、`shop_index.json`、`items_index.json` 保留英文 `name` 并补充官方中文 `name_zh`/`skill_zh`；为全部 144 个带技能等级门槛的星象学节点写入结构化 `req_levels: [{"skill", "level"}]`，`plan_validator.py` 优先读取结构化门槛并兼容中英文双语正则回退，支持中英文双语检索敌人/星象学/灵巧/专精。
+- **桥接 `v2.7.0` 与双模式可视化手账面板官方简中化**：
+  - 新增 `bridge/gen_zh_map.py`，按 `MelvorBase.json` 实际引用的游戏对象与核心技能名白名单裁剪生成精简词表 `bridge/zh_map.json`（4,955 条对象名，仅 **176 KB**，剔除全部剧情对话与大段 UI 文本），嵌入 `Melvor2BridgeHook.dll`（最终 413 KB），并在 `StartupHook.cs` 中支持内嵌优先 + 运行时 Godot `TranslationServer` 回退。
+  - `StateQueries.cs` 为 `/state`、`/mastery`、`/actions`、`/bank`、`/astrology` 输出官方中文名称，同时**全面保持中英文双向过滤兼容**（`NameOfRaw` + `ZhOf`），不破坏任何既有英文脚本或 ID 调用。
+  - `dashboard/index.html` 与 `melvor2_mcp/dashboard.py`（含离线存档回退模式）同步展示官方中文技能名、活跃动作、专精段位与状态标签。
+
+---
+
 ## V0.0.6-0119a (2026-12-18)
 
 > **MCP 插件版本**：`V0.0.6`（共 31 个 MCP 工具）  

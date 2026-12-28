@@ -1,4 +1,4 @@
-# Runecrafting
+# 符文锻造（Runecrafting）
 
 > 实体 ID：`MelvorBase:Runecrafting` | 组件：`Action` | 配方数：123
 
@@ -6,246 +6,246 @@
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:NightreedMitts` | Nightreed Mitts | 45 | 62 | 2.0 | 6 | Silk, 3× Nightreed Braid, 25× Water Rune, 15× Death Rune | Nightreed Mitts |  |
-| `MelvorBase:BattlemageMitts` | Battlemage Mitts | 70 | 172 | 2.0 | 8 | Silk, 6× Nightreed Braid, 30× Fire Rune, 20× Decay Rune | Battlemage Mitts |  |
+| `MelvorBase:NightreedMitts` | 夜芦拳套 | 45 | 62 | 2.0 | 6 | 丝线, 3× 夜芦编织物, 25× 流水符文, 15× 死亡符文 | 夜芦拳套 |  |
+| `MelvorBase:BattlemageMitts` | 战斗法师拳套 | 70 | 172 | 2.0 | 8 | 丝线, 6× 夜芦编织物, 30× 火焰符文, 20× 衰败符文 | 战斗法师拳套 |  |
 
 ## Quests
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:IvoryAthenaeumBottoms` | Ivory Athenaeum Bottoms | 50 | 86 | 2.0 | 6 | 5× Silk, 30× Body Rune | Ivory Athenaeum Bottoms |  |
-| `MelvorBase:IvoryAthenaeumHood` | Ivory Athenaeum Hood | 50 | 86 | 2.0 | 6 | 5× Silk, 30× Body Rune | Ivory Athenaeum Hood |  |
-| `MelvorBase:IvoryAthenaeumRobes` | Ivory Athenaeum Robes | 50 | 86 | 2.0 | 6 | 5× Silk, 30× Body Rune | Ivory Athenaeum Robe |  |
+| `MelvorBase:IvoryAthenaeumBottoms` | 象牙藏书院下装 | 50 | 86 | 2.0 | 6 | 5× 丝线, 30× 躯体符文 | 象牙藏书院下装 |  |
+| `MelvorBase:IvoryAthenaeumRobes` | 象牙藏书院长袍 | 50 | 86 | 2.0 | 6 | 5× 丝线, 30× 躯体符文 | 象牙藏书院长袍 |  |
+| `MelvorBase:IvoryAthenaeumHood` | 象牙藏书院风帽 | 50 | 86 | 2.0 | 6 | 5× 丝线, 30× 躯体符文 | 象牙藏书院风帽 |  |
 
 ## QuestsRockyRumble
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:VolatileFireRune` | Volatile Fire Rune | 20 | 33 | 2.0 | 4 | Fire Rune, 5× Sulfur | Volatile Fire Rune |  |
+| `MelvorBase:VolatileFireRune` | 不稳定的火焰符文 | 20 | 33 | 2.0 | 4 | 火焰符文, 5× 硫磺 | 不稳定的火焰符文 |  |
 
 ## RunecraftingAirWeapons
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AirWand` | Air Wand | 1 | 17 | 2.0 | 3 | Unpowered Orb, 12× Air Rune, 6× Mind Rune | Air Wand |  |
-| `MelvorBase:AirStaff` | Air Staff | 25 | 57 | 2.0 | 4 | Unpowered Orb, 16× Air Rune, 8× Mind Rune, Willow Log | Air Staff |  |
-| `MelvorBase:AirBattlewand` | Air Battlewand | 35 | 69 | 2.0 | 5 | Unpowered Orb, 20× Air Rune, 10× Chaos Rune | Air Battlewand |  |
-| `MelvorBase:AirBattlestaff` | Air Battlestaff | 45 | 135 | 2.0 | 7 | Unpowered Orb, 28× Air Rune, 14× Chaos Rune, Teak Log | Air Battlestaff |  |
-| `MelvorBase:MysticAirWand` | Mystic Air Wand | 55 | 183 | 2.0 | 8 | Unpowered Orb, 32× Air Rune, 16× Death Rune | Mystic Air Wand |  |
-| `MelvorBase:MysticAirStaff` | Mystic Air Staff | 70 | 352 | 2.0 | 10 | Unpowered Orb, 40× Air Rune, 20× Death Rune, Yew Log | Mystic Air Staff |  |
-| `MelvorBase:AirFuryWand` | Air Fury Wand | 85 | 457 | 2.0 | 12 | Unpowered Orb, 48× Air Rune, 24× Blood Rune | Air Fury Wand |  |
-| `MelvorBase:AirFuryStaff` | Air Fury Staff | 90 | 622 | 2.0 | 14 | Unpowered Orb, 56× Air Rune, 28× Blood Rune, Hard Oak Log | Air Fury Staff |  |
+| `MelvorBase:AirWand` | 大气魔杖 | 1 | 17 | 2.0 | 3 | 无动力球体, 12× 大气符文, 6× 心灵符文 | 大气魔杖 |  |
+| `MelvorBase:AirStaff` | 大气法杖 | 25 | 57 | 2.0 | 4 | 无动力球体, 16× 大气符文, 8× 心灵符文, 柳木 | 大气法杖 |  |
+| `MelvorBase:AirBattlewand` | 大气战斗魔杖 | 35 | 69 | 2.0 | 5 | 无动力球体, 20× 大气符文, 10× 混沌符文 | 大气战斗魔杖 |  |
+| `MelvorBase:AirBattlestaff` | 大气战斗法杖 | 45 | 135 | 2.0 | 7 | 无动力球体, 28× 大气符文, 14× 混沌符文, 柚木 | 大气战斗法杖 |  |
+| `MelvorBase:MysticAirWand` | 大气奥秘魔杖 | 55 | 183 | 2.0 | 8 | 无动力球体, 32× 大气符文, 16× 死亡符文 | 大气奥秘魔杖 |  |
+| `MelvorBase:MysticAirStaff` | 大气奥秘法杖 | 70 | 352 | 2.0 | 10 | 无动力球体, 40× 大气符文, 20× 死亡符文, 紫衫木 | 大气奥秘法杖 |  |
+| `MelvorBase:AirFuryWand` | 大气狂怒魔杖 | 85 | 457 | 2.0 | 12 | 无动力球体, 48× 大气符文, 24× 鲜血符文 | 大气狂怒魔杖 |  |
+| `MelvorBase:AirFuryStaff` | 大气狂怒法杖 | 90 | 622 | 2.0 | 14 | 无动力球体, 56× 大气符文, 28× 鲜血符文, 硬橡木 | 大气狂怒法杖 |  |
 
 ## RunecraftingAirWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AirWizardHat` | Air Wizard Hat | 25 | 30 | 2.0 | 4 | 3× Wool, 16× Air Rune | Air Wizard Hat |  |
-| `MelvorBase:AirWizardBoots` | Air Wizard Boots | 27 | 30 | 2.0 | 4 | 3× Wool, 16× Air Rune | Air Wizard Boots |  |
-| `MelvorBase:AirWizardBottoms` | Air Wizard Bottoms | 30 | 39 | 2.0 | 5 | 4× Wool, 20× Air Rune | Air Wizard Bottoms |  |
-| `MelvorBase:AirWizardRobes` | Air Wizard Robes | 33 | 48 | 2.0 | 6 | 5× Wool, 24× Air Rune | Air Wizard Robe |  |
+| `MelvorBase:AirWizardHat` | 大气巫师帽 | 25 | 30 | 2.0 | 4 | 3× 羊毛, 16× 大气符文 | 大气巫师帽 |  |
+| `MelvorBase:AirWizardBoots` | 大气巫师靴 | 27 | 30 | 2.0 | 4 | 3× 羊毛, 16× 大气符文 | 大气巫师靴 |  |
+| `MelvorBase:AirWizardBottoms` | 大气巫师下装 | 30 | 39 | 2.0 | 5 | 4× 羊毛, 20× 大气符文 | 大气巫师下装 |  |
+| `MelvorBase:AirWizardRobes` | 大气巫师长袍 | 33 | 48 | 2.0 | 6 | 5× 羊毛, 24× 大气符文 | 大气巫师长袍 |  |
 
 ## RunecraftingDustWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:DustWizardHat` | Dust Wizard Hat | 45 | 100 | 2.0 | 6 | 2× Silk, 24× Air Rune, 24× Earth Rune | Dust Wizard Hat |  |
-| `MelvorBase:DustWizardBoots` | Dust Wizard Boots | 47 | 100 | 2.0 | 6 | 2× Silk, 24× Air Rune, 24× Earth Rune | Dust Wizard Boots |  |
-| `MelvorBase:DustWizardBottoms` | Dust Wizard Bottoms | 49 | 119 | 2.0 | 7 | 3× Silk, 28× Air Rune, 28× Earth Rune | Dust Wizard Bottoms |  |
-| `MelvorBase:DustWizardRobes` | Dust Wizard Robes | 52 | 138 | 2.0 | 8 | 4× Silk, 32× Air Rune, 32× Earth Rune | Dust Wizard Robe |  |
+| `MelvorBase:DustWizardHat` | 沙尘巫师帽 | 45 | 100 | 2.0 | 6 | 2× 丝线, 24× 大气符文, 24× 大地符文 | 沙尘巫师帽 |  |
+| `MelvorBase:DustWizardBoots` | 沙尘巫师靴 | 47 | 100 | 2.0 | 6 | 2× 丝线, 24× 大气符文, 24× 大地符文 | 沙尘巫师靴 |  |
+| `MelvorBase:DustWizardBottoms` | 沙尘巫师下装 | 49 | 119 | 2.0 | 7 | 3× 丝线, 28× 大气符文, 28× 大地符文 | 沙尘巫师下装 |  |
+| `MelvorBase:DustWizardRobes` | 沙尘巫师长袍 | 52 | 138 | 2.0 | 8 | 4× 丝线, 32× 大气符文, 32× 大地符文 | 沙尘巫师长袍 |  |
 
 ## RunecraftingEarthWeapons
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:EarthWand` | Earth Wand | 10 | 27 | 2.0 | 3 | Unpowered Orb, 12× Earth Rune, 6× Mind Rune | Earth Wand |  |
-| `MelvorBase:EarthStaff` | Earth Staff | 29 | 62 | 2.0 | 4 | Unpowered Orb, 16× Earth Rune, 8× Mind Rune, Willow Log | Earth Staff |  |
-| `MelvorBase:EarthBattlewand` | Earth Battlewand | 39 | 78 | 2.0 | 5 | Unpowered Orb, 20× Earth Rune, 10× Chaos Rune | Earth Battlewand |  |
-| `MelvorBase:EarthBattlestaff` | Earth Battlestaff | 49 | 151 | 2.0 | 7 | Unpowered Orb, 28× Earth Rune, 14× Chaos Rune, Teak Log | Earth Battlestaff |  |
-| `MelvorBase:MysticEarthWand` | Mystic Earth Wand | 59 | 201 | 2.0 | 8 | Unpowered Orb, 32× Earth Rune, 16× Death Rune | Mystic Earth Wand |  |
-| `MelvorBase:MysticEarthStaff` | Mystic Earth Staff | 74 | 361 | 2.0 | 10 | Unpowered Orb, 40× Earth Rune, 20× Death Rune, Yew Log | Mystic Earth Staff |  |
-| `MelvorBase:EarthFuryWand` | Earth Fury Wand | 87 | 465 | 2.0 | 12 | Unpowered Orb, 48× Earth Rune, 24× Blood Rune | Earth Fury Wand |  |
-| `MelvorBase:EarthFuryStaff` | Earth Fury Staff | 92 | 627 | 2.0 | 14 | Unpowered Orb, 56× Earth Rune, 28× Blood Rune, Hard Oak Log | Earth Fury Staff |  |
+| `MelvorBase:EarthWand` | 大地魔杖 | 10 | 27 | 2.0 | 3 | 无动力球体, 12× 大地符文, 6× 心灵符文 | 大地魔杖 |  |
+| `MelvorBase:EarthStaff` | 大地法杖 | 29 | 62 | 2.0 | 4 | 无动力球体, 16× 大地符文, 8× 心灵符文, 柳木 | 大地法杖 |  |
+| `MelvorBase:EarthBattlewand` | 大地战斗魔杖 | 39 | 78 | 2.0 | 5 | 无动力球体, 20× 大地符文, 10× 混沌符文 | 大地战斗魔杖 |  |
+| `MelvorBase:EarthBattlestaff` | 大地战斗法杖 | 49 | 151 | 2.0 | 7 | 无动力球体, 28× 大地符文, 14× 混沌符文, 柚木 | 大地战斗法杖 |  |
+| `MelvorBase:MysticEarthWand` | 大地奥秘魔杖 | 59 | 201 | 2.0 | 8 | 无动力球体, 32× 大地符文, 16× 死亡符文 | 大地奥秘魔杖 |  |
+| `MelvorBase:MysticEarthStaff` | 大地奥秘法杖 | 74 | 361 | 2.0 | 10 | 无动力球体, 40× 大地符文, 20× 死亡符文, 紫衫木 | 大地奥秘法杖 |  |
+| `MelvorBase:EarthFuryWand` | 大地狂怒魔杖 | 87 | 465 | 2.0 | 12 | 无动力球体, 48× 大地符文, 24× 鲜血符文 | 大地狂怒魔杖 |  |
+| `MelvorBase:EarthFuryStaff` | 大地狂怒法杖 | 92 | 627 | 2.0 | 14 | 无动力球体, 56× 大地符文, 28× 鲜血符文, 硬橡木 | 大地狂怒法杖 |  |
 
 ## RunecraftingEarthWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:EarthWizardHat` | Earth Wizard Hat | 25 | 30 | 2.0 | 4 | 3× Wool, 16× Earth Rune | Earth Wizard Hat |  |
-| `MelvorBase:EarthWizardBoots` | Earth Wizard Boots | 27 | 30 | 2.0 | 4 | 3× Wool, 16× Earth Rune | Earth Wizard Boots |  |
-| `MelvorBase:EarthWizardBottoms` | Earth Wizard Bottoms | 30 | 39 | 2.0 | 5 | 4× Wool, 20× Earth Rune | Earth Wizard Bottoms |  |
-| `MelvorBase:EarthWizardRobes` | Earth Wizard Robes | 33 | 48 | 2.0 | 6 | 5× Wool, 24× Earth Rune | Earth Wizard Robe |  |
+| `MelvorBase:EarthWizardHat` | 大地巫师帽 | 25 | 30 | 2.0 | 4 | 3× 羊毛, 16× 大地符文 | 大地巫师帽 |  |
+| `MelvorBase:EarthWizardBoots` | 大地巫师靴 | 27 | 30 | 2.0 | 4 | 3× 羊毛, 16× 大地符文 | 大地巫师靴 |  |
+| `MelvorBase:EarthWizardBottoms` | 大地巫师下装 | 30 | 39 | 2.0 | 5 | 4× 羊毛, 20× 大地符文 | 大地巫师下装 |  |
+| `MelvorBase:EarthWizardRobes` | 大地巫师长袍 | 33 | 48 | 2.0 | 6 | 5× 羊毛, 24× 大地符文 | 大地巫师长袍 |  |
 
 ## RunecraftingElementalRunes
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:AirRune` | Air Rune | 1 | 2 | 2.0 | 1 | Rune Essence | Air Rune |  |
-| `MelvorBase:WaterRune` | Water Rune | 5 | 3 | 2.0 | 1 | Rune Essence | Water Rune |  |
-| `MelvorBase:EarthRune` | Earth Rune | 10 | 3 | 2.0 | 1 | Rune Essence | Earth Rune |  |
-| `MelvorBase:FireRune` | Fire Rune | 20 | 4 | 2.0 | 1 | Rune Essence | Fire Rune |  |
-| `MelvorBase:DustRunePack` | Dust Rune Pack |  | 15 | 2.0 | 1 | Pure Essence | Air Rune (75%), Earth Rune (75%) | MasteryRank:SkilledRunecrafter |
-| `MelvorBase:ElementalRunePack` | Elemental Rune Pack |  | 21 | 2.0 | 1 | Pure Essence | 2× Air Rune (50%), 2× Water Rune (50%), 2× Earth Rune (50%), 2× Fire Rune (50%) | MasteryRank:VeteranRunecrafter |
-| `MelvorBase:LavaRunePack` | Lava Rune Pack |  | 15 | 2.0 | 1 | Pure Essence | Earth Rune (75%), Fire Rune (75%) | MasteryRank:SkilledRunecrafter |
-| `MelvorBase:MistRunePack` | Mist Rune Pack |  | 15 | 2.0 | 1 | Pure Essence | Air Rune (75%), Water Rune (75%) | MasteryRank:SkilledRunecrafter |
-| `MelvorBase:MudRunePack` | Mud Rune Pack |  | 15 | 2.0 | 1 | Pure Essence | Water Rune (75%), Earth Rune (75%) | MasteryRank:SkilledRunecrafter |
-| `MelvorBase:SmokeRunePack` | Smoke Rune Pack |  | 15 | 2.0 | 1 | Pure Essence | Air Rune (75%), Fire Rune (75%) | MasteryRank:SkilledRunecrafter |
-| `MelvorBase:SteamRunePack` | Steam Rune Pack |  | 15 | 2.0 | 1 | Pure Essence | Water Rune (75%), Fire Rune (75%) | MasteryRank:SkilledRunecrafter |
+| `MelvorBase:AirRune` | 大气符文 | 1 | 2 | 2.0 | 1 | 符文精华 | 大气符文 |  |
+| `MelvorBase:WaterRune` | 流水符文 | 5 | 3 | 2.0 | 1 | 符文精华 | 流水符文 |  |
+| `MelvorBase:EarthRune` | 大地符文 | 10 | 3 | 2.0 | 1 | 符文精华 | 大地符文 |  |
+| `MelvorBase:FireRune` | 火焰符文 | 20 | 4 | 2.0 | 1 | 符文精华 | 火焰符文 |  |
+| `MelvorBase:ElementalRunePack` | 元素符文包 |  | 21 | 2.0 | 1 | 纯净精华 | 2× 大气符文 (50%), 2× 流水符文 (50%), 2× 大地符文 (50%), 2× 火焰符文 (50%) | MasteryRank:VeteranRunecrafter |
+| `MelvorBase:LavaRunePack` | 岩浆符文包 |  | 15 | 2.0 | 1 | 纯净精华 | 大地符文 (75%), 火焰符文 (75%) | MasteryRank:SkilledRunecrafter |
+| `MelvorBase:DustRunePack` | 沙尘符文包 |  | 15 | 2.0 | 1 | 纯净精华 | 大气符文 (75%), 大地符文 (75%) | MasteryRank:SkilledRunecrafter |
+| `MelvorBase:MudRunePack` | 泥土符文包 |  | 15 | 2.0 | 1 | 纯净精华 | 流水符文 (75%), 大地符文 (75%) | MasteryRank:SkilledRunecrafter |
+| `MelvorBase:SmokeRunePack` | 烟霭符文包 |  | 15 | 2.0 | 1 | 纯净精华 | 大气符文 (75%), 火焰符文 (75%) | MasteryRank:SkilledRunecrafter |
+| `MelvorBase:SteamRunePack` | 蒸汽符文包 |  | 15 | 2.0 | 1 | 纯净精华 | 流水符文 (75%), 火焰符文 (75%) | MasteryRank:SkilledRunecrafter |
+| `MelvorBase:MistRunePack` | 迷雾符文包 |  | 15 | 2.0 | 1 | 纯净精华 | 大气符文 (75%), 流水符文 (75%) | MasteryRank:SkilledRunecrafter |
 
 ## RunecraftingElementalWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:ElementalWizardHat` | Elemental Wizard Hat | 85 | 599 | 2.0 | 12 | 5× Silk, 56× Air Rune, 56× Water Rune, 56× Earth Rune, 56× Fire Rune | Elemental Wizard Hat |  |
-| `MelvorBase:ElementalWizardBoots` | Elemental Wizard Boots | 88 | 599 | 2.0 | 12 | 5× Silk, 56× Air Rune, 56× Water Rune, 56× Earth Rune, 56× Fire Rune | Elemental Wizard Boots |  |
-| `MelvorBase:ElementalWizardBottoms` | Elemental Wizard Bottoms | 92 | 629 | 2.0 | 13 | 6× Silk, 56× Air Rune, 56× Water Rune, 56× Earth Rune, 56× Fire Rune | Elemental Wizard Bottoms |  |
-| `MelvorBase:ElementalWizardRobes` | Elemental Wizard Robes | 95 | 658 | 2.0 | 14 | 7× Silk, 56× Air Rune, 56× Water Rune, 56× Earth Rune, 56× Fire Rune | Elemental Wizard Robe |  |
+| `MelvorBase:ElementalWizardHat` | 元素巫师帽 | 85 | 599 | 2.0 | 12 | 5× 丝线, 56× 大气符文, 56× 流水符文, 56× 大地符文, 56× 火焰符文 | 元素巫师帽 |  |
+| `MelvorBase:ElementalWizardBoots` | 元素巫师靴 | 88 | 599 | 2.0 | 12 | 5× 丝线, 56× 大气符文, 56× 流水符文, 56× 大地符文, 56× 火焰符文 | 元素巫师靴 |  |
+| `MelvorBase:ElementalWizardBottoms` | 元素巫师下装 | 92 | 629 | 2.0 | 13 | 6× 丝线, 56× 大气符文, 56× 流水符文, 56× 大地符文, 56× 火焰符文 | 元素巫师下装 |  |
+| `MelvorBase:ElementalWizardRobes` | 元素巫师长袍 | 95 | 658 | 2.0 | 14 | 7× 丝线, 56× 大气符文, 56× 流水符文, 56× 大地符文, 56× 火焰符文 | 元素巫师长袍 |  |
 
 ## RunecraftingFireWeapons
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:FireWand` | Fire Wand | 20 | 39 | 2.0 | 3 | Unpowered Orb, 12× Fire Rune, 6× Mind Rune | Fire Wand |  |
-| `MelvorBase:FireStaff` | Fire Staff | 31 | 64 | 2.0 | 4 | Unpowered Orb, 16× Fire Rune, 8× Mind Rune, Willow Log | Fire Staff |  |
-| `MelvorBase:FireBattlewand` | Fire Battlewand | 41 | 89 | 2.0 | 5 | Unpowered Orb, 20× Fire Rune, 10× Chaos Rune | Fire Battlewand |  |
-| `MelvorBase:FireBattlestaff` | Fire Battlestaff | 51 | 169 | 2.0 | 7 | Unpowered Orb, 28× Fire Rune, 14× Chaos Rune, Teak Log | Fire Battlestaff |  |
-| `MelvorBase:MysticFireWand` | Mystic Fire Wand | 61 | 221 | 2.0 | 8 | Unpowered Orb, 32× Fire Rune, 16× Death Rune | Mystic Fire Wand |  |
-| `MelvorBase:MysticFireStaff` | Mystic Fire Staff | 76 | 383 | 2.0 | 10 | Unpowered Orb, 40× Fire Rune, 20× Death Rune, Yew Log | Mystic Fire Staff |  |
-| `MelvorBase:FireFuryWand` | Fire Fury Wand | 88 | 468 | 2.0 | 12 | Unpowered Orb, 48× Fire Rune, 24× Blood Rune | Fire Fury Wand |  |
-| `MelvorBase:FireFuryStaff` | Fire Fury Staff | 93 | 629 | 2.0 | 14 | Unpowered Orb, 56× Fire Rune, 28× Blood Rune, Hard Oak Log | Fire Fury Staff |  |
+| `MelvorBase:FireWand` | 火焰魔杖 | 20 | 39 | 2.0 | 3 | 无动力球体, 12× 火焰符文, 6× 心灵符文 | 火焰魔杖 |  |
+| `MelvorBase:FireStaff` | 火焰法杖 | 31 | 64 | 2.0 | 4 | 无动力球体, 16× 火焰符文, 8× 心灵符文, 柳木 | 火焰法杖 |  |
+| `MelvorBase:FireBattlewand` | 火焰战斗魔杖 | 41 | 89 | 2.0 | 5 | 无动力球体, 20× 火焰符文, 10× 混沌符文 | 火焰战斗魔杖 |  |
+| `MelvorBase:FireBattlestaff` | 火焰战斗法杖 | 51 | 169 | 2.0 | 7 | 无动力球体, 28× 火焰符文, 14× 混沌符文, 柚木 | 火焰战斗法杖 |  |
+| `MelvorBase:MysticFireWand` | 火焰奥秘魔杖 | 61 | 221 | 2.0 | 8 | 无动力球体, 32× 火焰符文, 16× 死亡符文 | 火焰奥秘魔杖 |  |
+| `MelvorBase:MysticFireStaff` | 火焰奥秘法杖 | 76 | 383 | 2.0 | 10 | 无动力球体, 40× 火焰符文, 20× 死亡符文, 紫衫木 | 火焰奥秘法杖 |  |
+| `MelvorBase:FireFuryWand` | 火焰狂怒魔杖 | 88 | 468 | 2.0 | 12 | 无动力球体, 48× 火焰符文, 24× 鲜血符文 | 火焰狂怒魔杖 |  |
+| `MelvorBase:FireFuryStaff` | 火焰狂怒法杖 | 93 | 629 | 2.0 | 14 | 无动力球体, 56× 火焰符文, 28× 鲜血符文, 硬橡木 | 火焰狂怒法杖 |  |
 
 ## RunecraftingFireWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:FireWizardHat` | Fire Wizard Hat | 25 | 30 | 2.0 | 4 | 3× Wool, 16× Fire Rune | Fire Wizard Hat |  |
-| `MelvorBase:FireWizardBoots` | Fire Wizard Boots | 27 | 30 | 2.0 | 4 | 3× Wool, 16× Fire Rune | Fire Wizard Boots |  |
-| `MelvorBase:FireWizardBottoms` | Fire Wizard Bottoms | 30 | 39 | 2.0 | 5 | 4× Wool, 20× Fire Rune | Fire Wizard Bottoms |  |
-| `MelvorBase:FireWizardRobes` | Fire Wizard Robes | 33 | 48 | 2.0 | 6 | 5× Wool, 24× Fire Rune | Fire Wizard Robe |  |
+| `MelvorBase:FireWizardHat` | 火焰巫师帽 | 25 | 30 | 2.0 | 4 | 3× 羊毛, 16× 火焰符文 | 火焰巫师帽 |  |
+| `MelvorBase:FireWizardBoots` | 火焰巫师靴 | 27 | 30 | 2.0 | 4 | 3× 羊毛, 16× 火焰符文 | 火焰巫师靴 |  |
+| `MelvorBase:FireWizardBottoms` | 火焰巫师下装 | 30 | 39 | 2.0 | 5 | 4× 羊毛, 20× 火焰符文 | 火焰巫师下装 |  |
+| `MelvorBase:FireWizardRobes` | 火焰巫师长袍 | 33 | 48 | 2.0 | 6 | 5× 羊毛, 24× 火焰符文 | 火焰巫师长袍 |  |
 
 ## RunecraftingLavaWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:LavaWizardHat` | Lava Wizard Hat | 70 | 235 | 2.0 | 8 | 4× Silk, 32× Earth Rune, 32× Fire Rune | Lava Wizard Hat |  |
-| `MelvorBase:LavaWizardBoots` | Lava Wizard Boots | 72 | 235 | 2.0 | 8 | 4× Silk, 32× Earth Rune, 32× Fire Rune | Lava Wizard Boots |  |
-| `MelvorBase:LavaWizardBottoms` | Lava Wizard Bottoms | 74 | 267 | 2.0 | 9 | 5× Silk, 36× Earth Rune, 36× Fire Rune | Lava Wizard Bottoms |  |
-| `MelvorBase:LavaWizardRobes` | Lava Wizard Robes | 77 | 300 | 2.0 | 10 | 6× Silk, 40× Earth Rune, 40× Fire Rune | Lava Wizard Robe |  |
+| `MelvorBase:LavaWizardHat` | 岩浆巫师帽 | 70 | 235 | 2.0 | 8 | 4× 丝线, 32× 大地符文, 32× 火焰符文 | 岩浆巫师帽 |  |
+| `MelvorBase:LavaWizardBoots` | 岩浆巫师靴 | 72 | 235 | 2.0 | 8 | 4× 丝线, 32× 大地符文, 32× 火焰符文 | 岩浆巫师靴 |  |
+| `MelvorBase:LavaWizardBottoms` | 岩浆巫师下装 | 74 | 267 | 2.0 | 9 | 5× 丝线, 36× 大地符文, 36× 火焰符文 | 岩浆巫师下装 |  |
+| `MelvorBase:LavaWizardRobes` | 岩浆巫师长袍 | 77 | 300 | 2.0 | 10 | 6× 丝线, 40× 大地符文, 40× 火焰符文 | 岩浆巫师长袍 |  |
 
 ## RunecraftingMageshields
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicMageshield` | Basic Mageshield | 45 | 92 | 2.0 | 8 | 2× Silk, 5× Nightreed Braid, 24× Body Rune | Basic Mageshield |  |
-| `MelvorBase:IntermediateMageshield` | Intermediate Mageshield | 55 | 146 | 2.0 | 9 | 3× Silk, 6× Nightreed Braid, 32× Death Rune | Intermediate Mageshield |  |
-| `MelvorBase:AdvancedMageshield` | Advanced Mageshield | 75 | 257 | 2.0 | 10 | 4× Silk, 7× Nightreed Braid, 36× Astral Rune | Advanced Mageshield |  |
+| `MelvorBase:BasicMageshield` | 基础法师盾牌 | 45 | 92 | 2.0 | 8 | 2× 丝线, 5× 夜芦编织物, 24× 躯体符文 | 基础法师盾牌 |  |
+| `MelvorBase:IntermediateMageshield` | 中级法师盾牌 | 55 | 146 | 2.0 | 9 | 3× 丝线, 6× 夜芦编织物, 32× 死亡符文 | 中级法师盾牌 |  |
+| `MelvorBase:AdvancedMageshield` | 高级法师盾牌 | 75 | 257 | 2.0 | 10 | 4× 丝线, 7× 夜芦编织物, 36× 星象符文 | 高级法师盾牌 |  |
 
 ## RunecraftingMeteoriteWeapons
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:MeteoriteAirSceptre` | Meteorite Air Sceptre | 75 | 346 | 2.0 | 12 | 3× Meteorite Rod, Unpowered Orb, 40× Air Rune, 20× Astral Rune | Meteorite Air Sceptre |  |
-| `MelvorBase:MeteoriteWaterSceptre` | Meteorite Water Sceptre | 79 | 360 | 2.0 | 12 | 3× Meteorite Rod, Unpowered Orb, 40× Water Rune, 20× Astral Rune | Meteorite Water Sceptre |  |
-| `MelvorBase:MeteoriteEarthSceptre` | Meteorite Earth Sceptre | 83 | 379 | 2.0 | 12 | 3× Meteorite Rod, Unpowered Orb, 40× Earth Rune, 20× Astral Rune | Meteorite Earth Sceptre |  |
-| `MelvorBase:MeteoriteFireSceptre` | Meteorite Fire Sceptre | 87 | 405 | 2.0 | 12 | 3× Meteorite Rod, Unpowered Orb, 40× Fire Rune, 20× Astral Rune | Meteorite Fire Sceptre |  |
-| `MelvorBase:RefinedMeteoriteAirSceptre` | Refined Meteorite Air Sceptre | 92 | 429 | 2.0 | 16 | 3× Refined Meteorite Rod, Unpowered Orb, 60× Air Rune, 30× Astral Rune | Refined Meteorite Air Sceptre |  |
-| `MelvorBase:RefinedMeteoriteWaterSceptre` | Refined Meteorite Water Sceptre | 93 | 431 | 2.0 | 16 | 3× Refined Meteorite Rod, Unpowered Orb, 60× Water Rune, 40× Astral Rune | Refined Meteorite Water Sceptre |  |
-| `MelvorBase:RefinedMeteoriteEarthSceptre` | Refined Meteorite Earth Sceptre | 94 | 432 | 2.0 | 16 | 3× Refined Meteorite Rod, Unpowered Orb, 60× Earth Rune, 40× Astral Rune | Refined Meteorite Earth Sceptre |  |
-| `MelvorBase:RefinedMeteoriteFireSceptre` | Refined Meteorite Fire Sceptre | 95 | 447 | 2.0 | 16 | 3× Refined Meteorite Rod, Unpowered Orb, 60× Fire Rune, 40× Astral Rune | Refined Meteorite Fire Sceptre |  |
+| `MelvorBase:MeteoriteAirSceptre` | 陨石大气权杖 | 75 | 346 | 2.0 | 12 | 3× 陨石杆, 无动力球体, 40× 大气符文, 20× 星象符文 | 陨石大气权杖 |  |
+| `MelvorBase:MeteoriteWaterSceptre` | 陨石流水权杖 | 79 | 360 | 2.0 | 12 | 3× 陨石杆, 无动力球体, 40× 流水符文, 20× 星象符文 | 陨石流水权杖 |  |
+| `MelvorBase:MeteoriteEarthSceptre` | 陨石大地权杖 | 83 | 379 | 2.0 | 12 | 3× 陨石杆, 无动力球体, 40× 大地符文, 20× 星象符文 | 陨石大地权杖 |  |
+| `MelvorBase:MeteoriteFireSceptre` | 陨石火焰权杖 | 87 | 405 | 2.0 | 12 | 3× 陨石杆, 无动力球体, 40× 火焰符文, 20× 星象符文 | 陨石火焰权杖 |  |
+| `MelvorBase:RefinedMeteoriteAirSceptre` | 精炼陨石大气权杖 | 92 | 429 | 2.0 | 16 | 3× 精炼陨石杆, 无动力球体, 60× 大气符文, 30× 星象符文 | 精炼陨石大气权杖 |  |
+| `MelvorBase:RefinedMeteoriteWaterSceptre` | 精炼陨石流水权杖 | 93 | 431 | 2.0 | 16 | 3× 精炼陨石杆, 无动力球体, 60× 流水符文, 40× 星象符文 | 精炼陨石流水权杖 |  |
+| `MelvorBase:RefinedMeteoriteEarthSceptre` | 精炼陨石大地权杖 | 94 | 432 | 2.0 | 16 | 3× 精炼陨石杆, 无动力球体, 60× 大地符文, 40× 星象符文 | 精炼陨石大地权杖 |  |
+| `MelvorBase:RefinedMeteoriteFireSceptre` | 精炼陨石火焰权杖 | 95 | 447 | 2.0 | 16 | 3× 精炼陨石杆, 无动力球体, 60× 火焰符文, 40× 星象符文 | 精炼陨石火焰权杖 |  |
 
 ## RunecraftingMistWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:MistWizardHat` | Mist Wizard Hat | 70 | 235 | 2.0 | 8 | 4× Silk, 32× Air Rune, 32× Water Rune | Mist Wizard Hat |  |
-| `MelvorBase:MistWizardBoots` | Mist Wizard Boots | 72 | 235 | 2.0 | 8 | 4× Silk, 32× Air Rune, 32× Water Rune | Mist Wizard Boots |  |
-| `MelvorBase:MistWizardBottoms` | Mist Wizard Bottoms | 74 | 267 | 2.0 | 9 | 5× Silk, 36× Air Rune, 36× Water Rune | Mist Wizard Bottoms |  |
-| `MelvorBase:MistWizardRobes` | Mist Wizard Robes | 77 | 300 | 2.0 | 10 | 6× Silk, 40× Air Rune, 40× Water Rune | Mist Wizard Robe |  |
+| `MelvorBase:MistWizardHat` | 迷雾巫师帽 | 70 | 235 | 2.0 | 8 | 4× 丝线, 32× 大气符文, 32× 流水符文 | 迷雾巫师帽 |  |
+| `MelvorBase:MistWizardBoots` | 迷雾巫师靴 | 72 | 235 | 2.0 | 8 | 4× 丝线, 32× 大气符文, 32× 流水符文 | 迷雾巫师靴 |  |
+| `MelvorBase:MistWizardBottoms` | 迷雾巫师下装 | 74 | 267 | 2.0 | 9 | 5× 丝线, 36× 大气符文, 36× 流水符文 | 迷雾巫师下装 |  |
+| `MelvorBase:MistWizardRobes` | 迷雾巫师长袍 | 77 | 300 | 2.0 | 10 | 6× 丝线, 40× 大气符文, 40× 流水符文 | 迷雾巫师长袍 |  |
 
 ## RunecraftingMudWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:MudWizardHat` | Mud Wizard Hat | 55 | 156 | 2.0 | 7 | 3× Silk, 28× Water Rune, 28× Earth Rune | Mud Wizard Hat |  |
-| `MelvorBase:MudWizardBoots` | Mud Wizard Boots | 57 | 156 | 2.0 | 7 | 3× Silk, 28× Water Rune, 28× Earth Rune | Mud Wizard Boots |  |
-| `MelvorBase:MudWizardBottoms` | Mud Wizard Bottoms | 59 | 182 | 2.0 | 8 | 4× Silk, 32× Water Rune, 32× Earth Rune | Mud Wizard Bottoms |  |
-| `MelvorBase:MudWizardRobes` | Mud Wizard Robes | 62 | 207 | 2.0 | 9 | 5× Silk, 36× Water Rune, 36× Earth Rune | Mud Wizard Robe |  |
+| `MelvorBase:MudWizardHat` | 泥土巫师帽 | 55 | 156 | 2.0 | 7 | 3× 丝线, 28× 流水符文, 28× 大地符文 | 泥土巫师帽 |  |
+| `MelvorBase:MudWizardBoots` | 泥土巫师靴 | 57 | 156 | 2.0 | 7 | 3× 丝线, 28× 流水符文, 28× 大地符文 | 泥土巫师靴 |  |
+| `MelvorBase:MudWizardBottoms` | 泥土巫师下装 | 59 | 182 | 2.0 | 8 | 4× 丝线, 32× 流水符文, 32× 大地符文 | 泥土巫师下装 |  |
+| `MelvorBase:MudWizardRobes` | 泥土巫师长袍 | 62 | 207 | 2.0 | 9 | 5× 丝线, 36× 流水符文, 36× 大地符文 | 泥土巫师长袍 |  |
 
 ## RunecraftingNeutralWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:BasicWizardHat` | Basic Wizard Hat | 1 | 7 | 2.0 | 2 | Wool, 4× Rune Essence | Basic Wizard Hat |  |
-| `MelvorBase:BasicWizardBoots` | Basic Wizard Boots | 3 | 7 | 2.0 | 2 | Wool, 4× Rune Essence | Basic Wizard Boots |  |
-| `MelvorBase:BasicWizardBottoms` | Basic Wizard Bottoms | 5 | 12 | 2.0 | 3 | Wool, 6× Rune Essence | Basic Wizard Bottoms |  |
-| `MelvorBase:BasicWizardRobes` | Basic Wizard Robes | 7 | 17 | 2.0 | 4 | Wool, 8× Rune Essence | Basic Wizard Robe |  |
-| `MelvorBase:AdeptWizardHat` | Adept Wizard Hat | 10 | 17 | 2.0 | 3 | 2× Wool, 6× Rune Essence | Adept Wizard Hat |  |
-| `MelvorBase:AdeptWizardBoots` | Adept Wizard Boots | 13 | 17 | 2.0 | 3 | 2× Wool, 6× Rune Essence | Adept Wizard Boots |  |
-| `MelvorBase:AdeptWizardBottoms` | Adept Wizard Bottoms | 16 | 25 | 2.0 | 4 | 2× Wool, 8× Rune Essence | Adept Wizard Bottoms |  |
-| `MelvorBase:AdeptWizardRobes` | Adept Wizard Robes | 19 | 33 | 2.0 | 5 | 2× Wool, 10× Rune Essence | Adept Wizard Robe |  |
+| `MelvorBase:BasicWizardHat` | 基础巫师帽 | 1 | 7 | 2.0 | 2 | 羊毛, 4× 符文精华 | 基础巫师帽 |  |
+| `MelvorBase:BasicWizardBoots` | 基础巫师靴 | 3 | 7 | 2.0 | 2 | 羊毛, 4× 符文精华 | 基础巫师靴 |  |
+| `MelvorBase:BasicWizardBottoms` | 基础巫师下装 | 5 | 12 | 2.0 | 3 | 羊毛, 6× 符文精华 | 基础巫师下装 |  |
+| `MelvorBase:BasicWizardRobes` | 基础巫师长袍 | 7 | 17 | 2.0 | 4 | 羊毛, 8× 符文精华 | 基础巫师长袍 |  |
+| `MelvorBase:AdeptWizardHat` | 熟练巫师帽 | 10 | 17 | 2.0 | 3 | 2× 羊毛, 6× 符文精华 | 熟练巫师帽 |  |
+| `MelvorBase:AdeptWizardBoots` | 熟练巫师靴 | 13 | 17 | 2.0 | 3 | 2× 羊毛, 6× 符文精华 | 熟练巫师靴 |  |
+| `MelvorBase:AdeptWizardBottoms` | 熟练巫师下装 | 16 | 25 | 2.0 | 4 | 2× 羊毛, 8× 符文精华 | 熟练巫师下装 |  |
+| `MelvorBase:AdeptWizardRobes` | 熟练巫师长袍 | 19 | 33 | 2.0 | 5 | 2× 羊毛, 10× 符文精华 | 熟练巫师长袍 |  |
 
 ## RunecraftingNightreedCloaks
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:NightreedCloak` | Nightreed Cloak | 48 | 173 | 2.0 | 8 | 4× Silk, 12× Nightreed Braid, 30× Death Rune | Nightreed Cloak |  |
-| `MelvorBase:AstralCloak` | Astral Cloak | 78 | 534 | 2.0 | 12 | 6× Silk, 24× Nightreed Braid, 36× Astral Rune | Astral Cloak |  |
+| `MelvorBase:NightreedCloak` | 夜芦斗篷 | 48 | 173 | 2.0 | 8 | 4× 丝线, 12× 夜芦编织物, 30× 死亡符文 | 夜芦斗篷 |  |
+| `MelvorBase:AstralCloak` | 星象斗篷 | 78 | 534 | 2.0 | 12 | 6× 丝线, 24× 夜芦编织物, 36× 星象符文 | 星象斗篷 |  |
 
 ## RunecraftingSecondaryRunes
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:MindRune` | Mind Rune | 1 | 2 | 2.0 | 1 | Rune Essence | Mind Rune |  |
-| `MelvorBase:ChaosRune` | Chaos Rune | 25 | 5 | 2.0 | 1 | Rune Essence | Chaos Rune |  |
-| `MelvorBase:BodyRune` | Body Rune | 35 | 6 | 2.0 | 1 | Rune Essence | Body Rune |  |
-| `MelvorBase:DeathRune` | Death Rune | 45 | 8 | 2.0 | 1 | Rune Essence | Death Rune |  |
-| `MelvorBase:DecayRune` | Decay Rune | 70 | 19 | 2.0 | 1 | 2× Pure Essence | Decay Rune |  |
-| `MelvorBase:AstralRune` | Astral Rune | 75 | 18 | 2.0 | 1 | Pure Essence, Stardust | Astral Rune |  |
-| `MelvorBase:BloodRune` | Blood Rune | 85 | 23 | 2.0 | 1 | 2× Pure Essence | Blood Rune |  |
-| `MelvorBase:SoulRune` | Soul Rune | 95 | 29 | 2.0 | 1 | 2× Pure Essence | Soul Rune |  |
+| `MelvorBase:MindRune` | 心灵符文 | 1 | 2 | 2.0 | 1 | 符文精华 | 心灵符文 |  |
+| `MelvorBase:ChaosRune` | 混沌符文 | 25 | 5 | 2.0 | 1 | 符文精华 | 混沌符文 |  |
+| `MelvorBase:BodyRune` | 躯体符文 | 35 | 6 | 2.0 | 1 | 符文精华 | 躯体符文 |  |
+| `MelvorBase:DeathRune` | 死亡符文 | 45 | 8 | 2.0 | 1 | 符文精华 | 死亡符文 |  |
+| `MelvorBase:DecayRune` | 衰败符文 | 70 | 19 | 2.0 | 1 | 2× 纯净精华 | 衰败符文 |  |
+| `MelvorBase:AstralRune` | 星象符文 | 75 | 18 | 2.0 | 1 | 纯净精华, 星尘 | 星象符文 |  |
+| `MelvorBase:BloodRune` | 鲜血符文 | 85 | 23 | 2.0 | 1 | 2× 纯净精华 | 鲜血符文 |  |
+| `MelvorBase:SoulRune` | 灵魂符文 | 95 | 29 | 2.0 | 1 | 2× 纯净精华 | 灵魂符文 |  |
 
 ## RunecraftingSmokeWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:SmokeWizardHat` | Smoke Wizard Hat | 55 | 156 | 2.0 | 7 | 3× Silk, 28× Air Rune, 28× Fire Rune | Smoke Wizard Hat |  |
-| `MelvorBase:SmokeWizardBoots` | Smoke Wizard Boots | 57 | 156 | 2.0 | 7 | 3× Silk, 28× Air Rune, 28× Fire Rune | Smoke Wizard Boots |  |
-| `MelvorBase:SmokeWizardBottoms` | Smoke Wizard Bottoms | 59 | 182 | 2.0 | 8 | 4× Silk, 32× Air Rune, 32× Fire Rune | Smoke Wizard Bottoms |  |
-| `MelvorBase:SmokeWizardRobes` | Smoke Wizard Robes | 62 | 207 | 2.0 | 9 | 5× Silk, 36× Air Rune, 36× Fire Rune | Smoke Wizard Robe |  |
+| `MelvorBase:SmokeWizardHat` | 烟霭巫师帽 | 55 | 156 | 2.0 | 7 | 3× 丝线, 28× 大气符文, 28× 火焰符文 | 烟霭巫师帽 |  |
+| `MelvorBase:SmokeWizardBoots` | 烟霭巫师靴 | 57 | 156 | 2.0 | 7 | 3× 丝线, 28× 大气符文, 28× 火焰符文 | 烟霭巫师靴 |  |
+| `MelvorBase:SmokeWizardBottoms` | 烟霭巫师下装 | 59 | 182 | 2.0 | 8 | 4× 丝线, 32× 大气符文, 32× 火焰符文 | 烟霭巫师下装 |  |
+| `MelvorBase:SmokeWizardRobes` | 烟霭巫师长袍 | 62 | 207 | 2.0 | 9 | 5× 丝线, 36× 大气符文, 36× 火焰符文 | 烟霭巫师长袍 |  |
 
 ## RunecraftingSteamWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:SteamWizardHat` | Steam Wizard Hat | 45 | 100 | 2.0 | 6 | 2× Silk, 24× Water Rune, 24× Fire Rune | Steam Wizard Hat |  |
-| `MelvorBase:SteamWizardBoots` | Steam Wizard Boots | 47 | 100 | 2.0 | 6 | 2× Silk, 24× Water Rune, 24× Fire Rune | Steam Wizard Boots |  |
-| `MelvorBase:SteamWizardBottoms` | Steam Wizard Bottoms | 49 | 119 | 2.0 | 7 | 3× Silk, 28× Water Rune, 28× Fire Rune | Steam Wizard Bottoms |  |
-| `MelvorBase:SteamWizardRobes` | Steam Wizard Robes | 52 | 138 | 2.0 | 8 | 4× Silk, 32× Water Rune, 32× Fire Rune | Steam Wizard Robe |  |
+| `MelvorBase:SteamWizardHat` | 蒸汽巫师帽 | 45 | 100 | 2.0 | 6 | 2× 丝线, 24× 流水符文, 24× 火焰符文 | 蒸汽巫师帽 |  |
+| `MelvorBase:SteamWizardBoots` | 蒸汽巫师靴 | 47 | 100 | 2.0 | 6 | 2× 丝线, 24× 流水符文, 24× 火焰符文 | 蒸汽巫师靴 |  |
+| `MelvorBase:SteamWizardBottoms` | 蒸汽巫师下装 | 49 | 119 | 2.0 | 7 | 3× 丝线, 28× 流水符文, 28× 火焰符文 | 蒸汽巫师下装 |  |
+| `MelvorBase:SteamWizardRobes` | 蒸汽巫师长袍 | 52 | 138 | 2.0 | 8 | 4× 丝线, 32× 流水符文, 32× 火焰符文 | 蒸汽巫师长袍 |  |
 
 ## RunecraftingWaterWeapons
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:WaterWand` | Water Wand | 5 | 21 | 2.0 | 3 | Unpowered Orb, 12× Water Rune, 6× Mind Rune | Water Wand |  |
-| `MelvorBase:WaterStaff` | Water Staff | 27 | 60 | 2.0 | 4 | Unpowered Orb, 16× Water Rune, 8× Mind Rune, Willow Log | Water Staff |  |
-| `MelvorBase:WaterBattlewand` | Water Battlewand | 37 | 73 | 2.0 | 5 | Unpowered Orb, 20× Water Rune, 10× Chaos Rune | Water Battlewand |  |
-| `MelvorBase:WaterBattlestaff` | Water Battlestaff | 47 | 143 | 2.0 | 7 | Unpowered Orb, 28× Water Rune, 14× Chaos Rune, Teak Log | Water Battlestaff |  |
-| `MelvorBase:MysticWaterWand` | Mystic Water Wand | 57 | 192 | 2.0 | 8 | Unpowered Orb, 32× Water Rune, 16× Death Rune | Mystic Water Wand |  |
-| `MelvorBase:MysticWaterStaff` | Mystic Water Staff | 72 | 357 | 2.0 | 10 | Unpowered Orb, 40× Water Rune, 20× Death Rune, Yew Log | Mystic Water Staff |  |
-| `MelvorBase:WaterFuryWand` | Water Fury Wand | 86 | 461 | 2.0 | 12 | Unpowered Orb, 48× Water Rune, 24× Blood Rune | Water Fury Wand |  |
-| `MelvorBase:WaterFuryStaff` | Water Fury Staff | 91 | 624 | 2.0 | 14 | Unpowered Orb, 56× Water Rune, 28× Blood Rune, Hard Oak Log | Water Fury Staff |  |
+| `MelvorBase:WaterWand` | 流水魔杖 | 5 | 21 | 2.0 | 3 | 无动力球体, 12× 流水符文, 6× 心灵符文 | 流水魔杖 |  |
+| `MelvorBase:WaterStaff` | 流水法杖 | 27 | 60 | 2.0 | 4 | 无动力球体, 16× 流水符文, 8× 心灵符文, 柳木 | 流水法杖 |  |
+| `MelvorBase:WaterBattlewand` | 流水战斗魔杖 | 37 | 73 | 2.0 | 5 | 无动力球体, 20× 流水符文, 10× 混沌符文 | 流水战斗魔杖 |  |
+| `MelvorBase:WaterBattlestaff` | 流水战斗法杖 | 47 | 143 | 2.0 | 7 | 无动力球体, 28× 流水符文, 14× 混沌符文, 柚木 | 流水战斗法杖 |  |
+| `MelvorBase:MysticWaterWand` | 流水奥秘魔杖 | 57 | 192 | 2.0 | 8 | 无动力球体, 32× 流水符文, 16× 死亡符文 | 流水奥秘魔杖 |  |
+| `MelvorBase:MysticWaterStaff` | 流水奥秘法杖 | 72 | 357 | 2.0 | 10 | 无动力球体, 40× 流水符文, 20× 死亡符文, 紫衫木 | 流水奥秘法杖 |  |
+| `MelvorBase:WaterFuryWand` | 流水狂怒魔杖 | 86 | 461 | 2.0 | 12 | 无动力球体, 48× 流水符文, 24× 鲜血符文 | 流水狂怒魔杖 |  |
+| `MelvorBase:WaterFuryStaff` | 流水狂怒法杖 | 91 | 624 | 2.0 | 14 | 无动力球体, 56× 流水符文, 28× 鲜血符文, 硬橡木 | 流水狂怒法杖 |  |
 
 ## RunecraftingWaterWizardGear
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:WaterWizardHat` | Water Wizard Hat | 25 | 30 | 2.0 | 4 | 3× Wool, 16× Water Rune | Water Wizard Hat |  |
-| `MelvorBase:WaterWizardBoots` | Water Wizard Boots | 27 | 30 | 2.0 | 4 | 3× Wool, 16× Water Rune | Water Wizard Boots |  |
-| `MelvorBase:WaterWizardBottoms` | Water Wizard Bottoms | 30 | 39 | 2.0 | 5 | 4× Wool, 20× Water Rune | Water Wizard Bottoms |  |
-| `MelvorBase:WaterWizardRobes` | Water Wizard Robes | 33 | 48 | 2.0 | 6 | 5× Wool, 24× Water Rune | Water Wizard Robe |  |
+| `MelvorBase:WaterWizardHat` | 流水巫师帽 | 25 | 30 | 2.0 | 4 | 3× 羊毛, 16× 流水符文 | 流水巫师帽 |  |
+| `MelvorBase:WaterWizardBoots` | 流水巫师靴 | 27 | 30 | 2.0 | 4 | 3× 羊毛, 16× 流水符文 | 流水巫师靴 |  |
+| `MelvorBase:WaterWizardBottoms` | 流水巫师下装 | 30 | 39 | 2.0 | 5 | 4× 羊毛, 20× 流水符文 | 流水巫师下装 |  |
+| `MelvorBase:WaterWizardRobes` | 流水巫师长袍 | 33 | 48 | 2.0 | 6 | 5× 羊毛, 24× 流水符文 | 流水巫师长袍 |  |
 
 ## SpecialUnique
 
 | ID | 名称 | 等级 | 经验 | 间隔(s) | 步骤 | 材料 | 产物 | 需求 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:MeteoriteRunegrafter` | Meteorite Runegrafter | 75 | 38 | 2.0 | 2 | Meteorite Rod, 3× Nightreed Braid, Astral Rune | 24× Meteorite Runegrafter |  |
+| `MelvorBase:MeteoriteRunegrafter` | 陨石符文收集器 | 75 | 38 | 2.0 | 2 | 陨石杆, 3× 夜芦编织物, 星象符文 | 24× 陨石符文收集器 |  |

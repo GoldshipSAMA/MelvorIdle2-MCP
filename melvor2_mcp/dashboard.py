@@ -23,7 +23,7 @@ import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from .plan_validator import compute_offline_mastery
+from .plan_validator import compute_offline_mastery, load_zh_map
 from .save_io import active_save, load_save
 
 HERE = Path(__file__).resolve().parent
@@ -79,27 +79,36 @@ def _offline_state() -> dict:
     q_summary = dict(q.get("summary", {}))
     q_summary["active_ids"] = active_ids
     q_summary["claimable_ids"] = claim_ids
+    zh_map = load_zh_map()
     skills_dict = {}
     for sk in s.skills():
         sname = sk["id"].split(":")[-1]
         m = mg.get(sname) or {}
+        rname = m.get("rank_name")
         skills_dict[sname] = {
+            "name": zh_map.get(sname, sname),
             "level": sk["level"],
             "xp": int(sk["xp"]),
             "mastery_rank": m.get("rank_number", 1),
-            "mastery_rank_name": m.get("rank_name"),
+            "mastery_rank_name": zh_map.get(rname, rname) if isinstance(rname, str) else rname,
             "mastery_points": m.get("points", 0),
             "mastery_total": m.get("total_points", 0),
             "mastery_pct": m.get("percent", 0.0),
             "to_next_rank": m.get("points_to_next_rank", 0),
             "next_rank_bonus": m.get("next_rank_bonus"),
         }
+    act_ent = h.active_entity_name
+    act_act = h.active_action_name
     return {
         "character": h.character_name,
         "total_level": h.total_level,
         "gold_pieces": h.gp,
         "currencies": s.currencies(),
-        "active": {"entity": h.active_entity_name, "action": h.active_action_name},
+        "active": {
+            "entity": act_ent,
+            "entity_name": zh_map.get(act_ent, act_ent) if isinstance(act_ent, str) else act_ent,
+            "action": zh_map.get(act_act, act_act) if isinstance(act_act, str) else act_act,
+        },
         "skills": skills_dict,
         "quests_summary": q_summary,
         "offline_fallback": True,

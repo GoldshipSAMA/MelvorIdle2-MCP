@@ -48,7 +48,20 @@ def full_id(oid: str | None, ns: str = "MelvorBase") -> str:
     return oid if ":" in oid else f"{ns}:{oid}"
 
 
-def display_name(obj: dict | None) -> str:
+# Official Simplified Chinese map (English msgid -> zh_CN msgstr), populated in main().
+_ZH_MAP: dict[str, str] = {}
+
+
+def zh_term(term: str) -> str:
+    """Translate an arbitrary English game term via zh_CN.po, else return as-is."""
+    return _ZH_MAP.get(term, term)
+
+
+def _is_placeholder(s: str) -> bool:
+    return s.startswith("{{") and s.endswith("}}")
+
+
+def _raw_display_name(obj: dict | None) -> str:
     if not obj:
         return ""
     dn = obj.get("DisplayName")
@@ -57,6 +70,20 @@ def display_name(obj: dict | None) -> str:
     if isinstance(dn, str) and dn:
         return dn
     return obj.get("Id", "")
+
+
+def display_name_en(obj: dict | None) -> str:
+    """English display name; resolves {{...}} placeholder DisplayNames via Id."""
+    en = _raw_display_name(obj)
+    if _is_placeholder(en) and obj:
+        return short_id(obj.get("Id", "")) or en
+    return en
+
+
+def display_name(obj: dict | None) -> str:
+    """Official Simplified Chinese display name from zh_CN.po, falling back to English."""
+    en = display_name_en(obj)
+    return _ZH_MAP.get(en) or en
 
 
 def parse_po(path: pathlib.Path) -> dict[str, str]:
@@ -98,6 +125,8 @@ def parse_po(path: pathlib.Path) -> dict[str, str]:
         elif line.startswith("msgstr[0] "):
             mode = "str"
             msgstr_parts = [json.loads(line[10:])]
+        elif line.startswith("msgstr["):
+            mode = "ignore"
         elif line.startswith('"') and mode in ("id", "str"):
             s = json.loads(line)
             if mode == "id" and msgid_parts is not None:
@@ -139,6 +168,13 @@ class GameDB:
                     tbl[o["Id"]] = o
             self.by_type[rtype] = tbl
 
+        # Global full-id -> object fallback lookup (prefer type-aware lookup via name_of_id)
+        self.id_to_obj: dict[str, dict] = {}
+        for tbl in self.by_type.values():
+            for k, o in tbl.items():
+                if isinstance(k, str) and ":" in k:
+                    self.id_to_obj.setdefault(k, o)
+
         self.items = self.by_type.get("Item", {})
         self.currencies = self.by_type.get("Currency", {})
         self.enemies = self.by_type.get("Enemy", {})
@@ -158,6 +194,23 @@ class GameDB:
         if include_zh and en in self.zh and self.zh[en] != en:
             return f"{en} ({self.zh[en]})"
         return en
+
+    def name_of_id(self, oid: str | None, preferred_types: tuple[str, ...] | None = None) -> str:
+        """Resolve an object id to its official Chinese display name.
+
+        Checks ``preferred_types`` registries first to avoid cross-type ID collisions
+        (e.g. MelvorBase:Topaz is both an Item and a MiningRecipe).
+        """
+        if not oid:
+            return ""
+        fid = full_id(oid, self.ns)
+        if preferred_types:
+            for rtype in preferred_types:
+                obj = self.by_type.get(rtype, {}).get(fid)
+                if obj is not None:
+                    return display_name(obj)
+        obj = self.id_to_obj.get(fid)
+        return display_name(obj) if obj else short_id(oid)
 
     def item_name(self, iid: str | None) -> str:
         if not iid:
@@ -195,7 +248,7 @@ class GameDB:
         d = req.get("Data") or {}
         if rtype == "Level":
             ent = short_id((d.get("Component") or {}).get("Entity"))
-            return f"{ent} Lv.{d.get('Level')}"
+            return f"{zh_term(ent)} Lv.{d.get('Level')}"
         if rtype == "QuestComplete":
             qid = d.get("Quest")
             return f"Quest:{self.quest_name(qid)}({short_id(qid)})"
@@ -212,7 +265,7 @@ class GameDB:
             en = self.enemy_name(d.get("Enemy"))
             return f"击杀 {d.get('Value')}× {en}"
         if rtype == "DungeonStatistic":
-            return f"通关 {d.get('Value')}× {short_id(d.get('Dungeon'))}"
+            return f"通关 {d.get('Value')}× {self.name_of_id(d.get('Dungeon'), ('Dungeon',))}"
         if rtype == "ItemFound":
             return f"发现物品:{self.item_name(d.get('Item'))}"
         if rtype == "ItemOwned":
@@ -224,34 +277,34 @@ class GameDB:
         if rtype == "ValueStatistic":
             return f"{short_id(d.get('Statistic'))} ≥ {int(d.get('Value') or 0):,}"
         if rtype == "AgilityTechniqueLevel":
-            return f"敏捷技巧 {short_id(d.get('Technique'))} Lv.{d.get('Level')}"
+            return f"灵巧技巧 {self.name_of_id(d.get('Technique'), ('AgilityTechnique',))} Lv.{d.get('Level')}"
         if rtype == "AgilityNumTechniquesLevel":
-            return f"任意 {d.get('NumTechniques')} 项敏捷技巧达到 Lv.{d.get('Level')}"
+            return f"任意 {d.get('NumTechniques')} 项灵巧技巧达到 Lv.{d.get('Level')}"
         if rtype == "AgilityCourseStatistic":
-            return f"完成敏捷赛道 {short_id(d.get('Course'))} {int(d.get('Value') or 0):,} 次"
+            return f"完成灵巧赛道 {self.name_of_id(d.get('Course'), ('AgilityCourse',))} {int(d.get('Value') or 0):,} 次"
         if rtype == "AgilityShortcutsCreated":
-            return f"建造敏捷捷径 ≥ {d.get('Count')} 个"
+            return f"建造灵巧捷径 ≥ {d.get('Count')} 个"
         if rtype == "AstrologyMajorNodeUnlockCount":
-            con = short_id(d.get("Constellation"))
+            con = self.name_of_id(d.get("Constellation"), ("AstrologyConstellation",))
             cnt = d.get("Count") or d.get("Value")
-            return f"占星 {con} 解锁主节点 ≥ {cnt}" if con else f"占星解锁主节点 ≥ {cnt}"
+            return f"星象学 {con} 解锁主节点 ≥ {cnt}" if d.get("Constellation") else f"星象学解锁主节点 ≥ {cnt}"
         if rtype == "AstrologyMinorNodeUnlockCount":
-            con = short_id(d.get("Constellation"))
+            con = self.name_of_id(d.get("Constellation"), ("AstrologyConstellation",))
             cnt = d.get("Count") or d.get("Value")
-            return f"占星 {con} 解锁次节点 ≥ {cnt}" if con else f"占星解锁次节点 ≥ {cnt}"
+            return f"星象学 {con} 解锁次节点 ≥ {cnt}" if d.get("Constellation") else f"星象学解锁次节点 ≥ {cnt}"
         if rtype == "AstrologyMajorNodeUnlocked":
-            return f"占星主节点:{short_id(d.get('MajorNode'))}"
+            return f"星象学主节点:{self.name_of_id(d.get('MajorNode'), ('AstrologyNode',))}"
         if rtype == "AstrologyEventStatistic":
-            return f"占星观测 {short_id(d.get('Event'))} {int(d.get('Value') or 0):,} 次"
+            return f"星象学观测 {self.name_of_id(d.get('Event'), ('AstrologyItemEvent', 'AstrologyBonusEvent', 'AstrologyEvent'))} {int(d.get('Value') or 0):,} 次"
         if rtype == "SlayerMasterStatistic":
-            return f"屠魔大师 {short_id(d.get('Master'))} 完成任务 ≥ {d.get('Value')}"
+            return f"屠杀者大师 {self.name_of_id(d.get('Master'), ('SlayerMaster',))} 完成任务 ≥ {d.get('Value')}"
         if rtype == "PetUnlocked":
             pet_id = d.get("Pet")
             pet_obj = self.by_type.get("Pet", {}).get(pet_id or "")
             pnm = display_name(pet_obj) if pet_obj else short_id(pet_id)
             return f"解锁宠物 {pnm} ({short_id(pet_id)})"
         if rtype == "RanchingAnimalStatistic":
-            return f"牧场 {short_id(d.get('Animal'))} {short_id(d.get('Statistic'))} ≥ {int(d.get('Value') or 0):,}"
+            return f"畜牧 {self.name_of_id(d.get('Animal'), ('RanchingAnimal',))} {short_id(d.get('Statistic'))} ≥ {int(d.get('Value') or 0):,}"
         if rtype == "HuntingMaxLevelAnimals":
             return f"狩猎图鉴 {d.get('Count')} 种动物达到 Lv.{d.get('Level')}"
         if rtype == "HuntingUniqueRareSpeciesFound":
@@ -259,7 +312,7 @@ class GameDB:
         if rtype == "HuntingUniqueCollectablesFound":
             return f"狩猎发现 {d.get('Count')} 种收集品"
         if rtype == "HuntingAnimalSpecies":
-            return f"狩猎捕获物种 {short_id(d.get('Species'))} ≥ {int(d.get('Value') or 0):,}"
+            return f"狩猎捕获物种 {self.name_of_id(d.get('Species'), ('HuntingSpecies', 'HuntingAnimalSpecies'))} ≥ {int(d.get('Value') or 0):,}"
         if rtype == "MasteryGuildRank":
             return f"MasteryRank:{short_id(d.get('Rank'))}"
         if rtype == "Completion":
@@ -373,10 +426,10 @@ class GameDB:
                 })
                 if target == "Enemy":
                     flat["enemy_combat_style"] = style
-                    texts.append(f"敌人使用 {style}")
+                    texts.append(f"敌人使用 {zh_term(style)}")
                 else:
                     flat["combat_style"] = style
-                    texts.append(f"使用 {style}")
+                    texts.append(f"使用 {zh_term(style)}")
             elif ctype == "CharacterUsingStance":
                 stance = short_id(cd.get("Stance"))
                 target = comp_side or "Player"
@@ -387,14 +440,14 @@ class GameDB:
                 })
                 if target == "Enemy":
                     flat["enemy_stance"] = stance
-                    texts.append(f"敌人架势 {stance}")
+                    texts.append(f"敌人架势 {zh_term(stance)}")
                 else:
                     flat["stance"] = stance
-                    texts.append(f"架势 {stance}")
+                    texts.append(f"架势 {zh_term(stance)}")
             elif ctype == "FightingSlayerTask":
                 structured.append({"type": ctype})
                 flat["slayer_task_only"] = True
-                texts.append("屠魔任务目标")
+                texts.append("屠杀者任务目标")
             elif ctype == "TotalPrayerCostActive":
                 min_cost = cd.get("MinBaseTotalCost")
                 cur = short_id(cd.get("PrayerCurrency"))
@@ -404,7 +457,7 @@ class GameDB:
                     "currency": cd.get("PrayerCurrency"),
                 })
                 flat["min_prayer_cost_active"] = min_cost
-                texts.append(f"激活祷告基础消耗 ≥ {min_cost} {cur}".strip())
+                texts.append(f"激活祝祭基础消耗 ≥ {min_cost} {cur}".strip())
             elif ctype == "CharacterHasArmour":
                 mn = cd.get("MinArmour")
                 mx = cd.get("MaxArmour")
@@ -464,16 +517,16 @@ class GameDB:
             aid = d.get("Animal") or ""
             cnt = d.get("MinimumCount", 1)
             same = "（同围栏）" if d.get("SameEnclosure") else ""
-            anm = short_id(aid)
-            return f"牧场同时饲养 ≥ {cnt} 只 {anm}{same}", aid, anm
+            anm = self.name_of_id(aid, ("RanchingAnimal",))
+            return f"畜牧同时饲养 ≥ {cnt} 只 {anm}{same}", aid, anm
         compact = {k: short_id(v) if isinstance(v, str) else v for k, v in d.items() if k not in ("Component", "Chance", "Conditions")}
         return f"触发:{ttype}({compact})" if compact else f"触发:{ttype}", "", ttype
 
-    def _recipe_or_cat_label(self, d: dict) -> tuple[str, str]:
+    def _recipe_or_cat_label(self, d: dict, preferred_types: tuple[str, ...] | None = None) -> tuple[str, str]:
         """Return (display_label, target_id) for recipe/subcategory/category goals."""
         if d.get("Recipe"):
             rid = d["Recipe"]
-            return short_id(rid), rid
+            return self.name_of_id(rid, preferred_types), rid
         if d.get("Subcategory"):
             sid = d["Subcategory"]
             obj = self.by_type.get("RecipeSubcategory", {}).get(sid)
@@ -514,13 +567,13 @@ class GameDB:
                 if lvl_parts:
                     en = lvl_parts[0]
                     rem_conds.remove(lvl_parts[0])
-                elif "屠魔任务目标" in rem_conds:
-                    en = "屠魔任务目标"
-                    rem_conds.remove("屠魔任务目标")
+                elif "屠杀者任务目标" in rem_conds:
+                    en = "屠杀者任务目标"
+                    rem_conds.remove("屠杀者任务目标")
                 else:
                     en = "任意敌人"
-            rem_conds = [c for c in rem_conds if c != f"使用 {style}" and c != f"架势 {stance}"]
-            tags = [x for x in (style, stance) if x]
+            rem_conds = [c for c in rem_conds if c != f"使用 {zh_term(style)}" and c != f"架势 {zh_term(stance)}"]
+            tags = [zh_term(x) for x in (style, stance) if x]
             tag_s = f" [{'/'.join(tags)}]" if tags else ""
             cond_s = f"（{'，'.join(rem_conds)}）" if rem_conds else ""
             return f"击杀 {mx_s}× {en}{cond_s}{tag_s}"
@@ -529,49 +582,49 @@ class GameDB:
             en = self.enemy_name(d.get("Enemy")) if d.get("Enemy") else "敌人"
             return _append_conds(f"{sec:g}s 内击杀 {mx_s}× {en}")
         if gtype == "CompleteDungeon":
-            return _append_conds(f"通关 {mx_s}× {short_id(d.get('Dungeon'))}")
+            return _append_conds(f"通关 {mx_s}× {self.name_of_id(d.get('Dungeon'), ('Dungeon',))}")
         if gtype == "ActionGainItem":
-            ent = short_id((d.get("Component") or {}).get("Entity"))
+            ent = zh_term(short_id((d.get("Component") or {}).get("Entity")))
             it = self.item_name(d.get("Item")) if d.get("Item") else "任意物品"
             return _append_conds(f"通过 {ent} 获取 {mx_s}× {it}")
         if gtype == "ArtisanCreateRecipe":
-            ent = short_id((d.get("Component") or {}).get("Entity"))
-            lbl, _ = self._recipe_or_cat_label(d)
+            ent = zh_term(short_id((d.get("Component") or {}).get("Entity")))
+            lbl, _ = self._recipe_or_cat_label(d, ("ArtisanRecipe",))
             return _append_conds(f"{ent} 制作 {mx_s}× {lbl}")
         if gtype == "ArtisanCreateRecipeGoalCategory":
-            ent = short_id((d.get("Component") or {}).get("Entity"))
+            ent = zh_term(short_id((d.get("Component") or {}).get("Entity")))
             return _append_conds(f"{ent} 制作 {mx_s}× [{short_id(d.get('GoalCategory'))}]")
         if gtype == "MiningMineRock":
-            lbl, _ = self._recipe_or_cat_label(d)
+            lbl, _ = self._recipe_or_cat_label(d, ("MiningRecipe",))
             if lbl == "任意配方" and d.get("Rock"):
-                lbl = short_id(d.get("Rock"))
+                lbl = self.name_of_id(d.get("Rock"), ("MiningRecipe",))
             return _append_conds(f"采矿 {mx_s}× {lbl}")
         if gtype == "MiningEarlyBreak":
-            lbl = short_id(d.get("Recipe")) if d.get("Recipe") else "矿石"
+            lbl = self.name_of_id(d.get("Recipe"), ("MiningRecipe",)) if d.get("Recipe") else "矿石"
             return _append_conds(f"采矿触发提前破岩 {mx_s} 次 ({lbl})")
         if gtype == "WoodcuttingCutTree":
-            lbl = short_id(d.get("Recipe") or d.get("Tree")) or "任意树木"
+            lbl = self.name_of_id(d.get("Recipe") or d.get("Tree"), ("WoodcuttingRecipe",)) or "任意树木"
             return _append_conds(f"伐木 {mx_s}× {lbl}")
         if gtype == "WoodcuttingDamageTree":
-            lbl = short_id(d.get("Recipe")) if d.get("Recipe") else "树木"
+            lbl = self.name_of_id(d.get("Recipe"), ("WoodcuttingRecipe",)) if d.get("Recipe") else "树木"
             return _append_conds(f"伐木对 {lbl} 造成总伤害 {mx_s}")
         if gtype == "WoodcuttingInstantCut":
-            lbl = short_id(d.get("Recipe")) if d.get("Recipe") else "树木"
+            lbl = self.name_of_id(d.get("Recipe"), ("WoodcuttingRecipe",)) if d.get("Recipe") else "树木"
             return _append_conds(f"伐木触发瞬间砍倒 {mx_s} 次 ({lbl})")
         if gtype == "FishingFishRecipe":
-            lbl = short_id(d.get("Recipe")) if d.get("Recipe") else "任意钓点"
+            lbl = self.name_of_id(d.get("Recipe"), ("FishingRecipe",)) if d.get("Recipe") else "任意钓点"
             return _append_conds(f"钓鱼 {mx_s}× {lbl}")
         if gtype == "FiremakingBurnRecipe":
-            lbl = short_id(d.get("Recipe")) if d.get("Recipe") else "任意木材"
+            lbl = self.name_of_id(d.get("Recipe"), ("FiremakingRecipe",)) if d.get("Recipe") else "任意木材"
             return _append_conds(f"生火燃烧 {mx_s}× {lbl}")
         if gtype == "FarmingPlantRecipe":
-            lbl, _ = self._recipe_or_cat_label(d)
-            return _append_conds(f"农耕种植 {mx_s}× {lbl}")
+            lbl, _ = self._recipe_or_cat_label(d, ("FarmingRecipe",))
+            return _append_conds(f"农务种植 {mx_s}× {lbl}")
         if gtype == "FarmingHarvestRecipe":
-            lbl, _ = self._recipe_or_cat_label(d)
-            return _append_conds(f"农耕收获 {mx_s}× {lbl}")
+            lbl, _ = self._recipe_or_cat_label(d, ("FarmingRecipe",))
+            return _append_conds(f"农务收获 {mx_s}× {lbl}")
         if gtype == "HuntingTrapAnimal":
-            tgt = short_id(d.get("Species") or d.get("Animal") or d.get("Recipe")) or "任意猎物"
+            tgt = self.name_of_id(d.get("Species") or d.get("Animal") or d.get("Recipe"), ("HuntingSpecies", "HuntingAnimalSpecies", "HuntingRecipe")) or "任意猎物"
             flags = []
             if d.get("UsingBait"):
                 flags.append("使用诱饵")
@@ -580,23 +633,23 @@ class GameDB:
             fl = f" [{','.join(flags)}]" if flags else ""
             return _append_conds(f"狩猎捕获 {mx_s}× {tgt}{fl}")
         if gtype == "HuntingTrapAnimalLocation":
-            return _append_conds(f"在 {short_id(d.get('Location'))} 狩猎捕获 {mx_s} 次")
+            return _append_conds(f"在 {self.name_of_id(d.get('Location'), ('HuntingLocation',))} 狩猎捕获 {mx_s} 次")
         if gtype == "ThievingPickpocketTarget":
-            target = short_id(d.get("Recipe") or d.get("Target") or d.get("Location") or "目标")
-            return _append_conds(f"窃取 {mx_s}× {target}")
+            target = self.name_of_id(d.get("Recipe") or d.get("Target") or d.get("Location"), ("ThievingRecipe", "ThievingLocation")) or "目标"
+            return _append_conds(f"扒窃 {mx_s}× {target}")
         if gtype == "ThievingPickpocketTargetType":
-            loc = short_id(d.get("Location")) or "任意地点"
+            loc = self.name_of_id(d.get("Location"), ("ThievingLocation",)) or "任意地点"
             tt = short_id(d.get("TargetType")) or "目标"
-            return _append_conds(f"在 {loc} 偷窃 {mx_s}× [{tt}]")
+            return _append_conds(f"在 {loc} 扒窃 {mx_s}× [{tt}]")
         if gtype == "AgilityCompleteCourse":
-            return _append_conds(f"敏捷完成 {mx_s}× {short_id(d.get('Course'))}")
+            return _append_conds(f"灵巧完成 {mx_s}× {self.name_of_id(d.get('Course'), ('AgilityCourse',))}")
         if gtype == "AstrologyObserveEvent":
-            return _append_conds(f"占星观测 {mx_s}× {short_id(d.get('Constellation') or d.get('Event') or '事件')}")
+            return _append_conds(f"星象学观测 {mx_s}× {self.name_of_id(d.get('Constellation') or d.get('Event'), ('AstrologyConstellation', 'AstrologyItemEvent', 'AstrologyBonusEvent')) or '事件'}")
         if gtype == "CookRecipe":
-            lbl, _ = self._recipe_or_cat_label(d)
+            lbl, _ = self._recipe_or_cat_label(d, ("CookingRecipe",))
             return _append_conds(f"烹饪 {mx_s}× {lbl}")
         if gtype == "ActionGainItemValue":
-            ent = short_id((d.get("Component") or {}).get("Entity"))
+            ent = zh_term(short_id((d.get("Component") or {}).get("Entity")))
             it = self.item_name(d.get("Item")) if d.get("Item") else ""
             it_s = f"({it})" if it else ""
             return _append_conds(f"{ent} 产出总价值{it_s} ≥ {mx_s} GP")
@@ -616,37 +669,37 @@ class GameDB:
         if gtype == "CombatStealHitpoints":
             return _append_conds(f"生命偷取回复 {mx_s}")
         if gtype == "CombatDamageDealtByEffect":
-            return _append_conds(f"通过状态 {short_id(d.get('CombatEffect'))} 造成伤害 {mx_s}")
+            return _append_conds(f"通过状态 {zh_term(short_id(d.get('CombatEffect')))} 造成伤害 {mx_s}")
         if gtype == "CombatApplyEffect":
-            return _append_conds(f"施加状态 {short_id(d.get('Effect'))} {mx_s} 次")
+            return _append_conds(f"施加状态 {zh_term(short_id(d.get('Effect')))} {mx_s} 次")
         if gtype == "CombatDamageNegatedByWard":
             return _append_conds(f"护盾(Ward)抵挡伤害 {mx_s}")
         if gtype == "SpendPrayerCurrency":
             cur = short_id(d.get("Currency")) or "PrayerPoints"
             return _append_conds(f"消耗 {mx_s} {cur}")
         if gtype in ("ArtisanPreserveItem", "PreserveHerbloreItem", "PreserveCookingItem"):
-            ent = short_id((d.get("Component") or {}).get("Entity")) or gtype.replace("Preserve", "").replace("Item", "")
+            ent = zh_term(short_id((d.get("Component") or {}).get("Entity"))) or gtype.replace("Preserve", "").replace("Item", "")
             it = self.item_name(d.get("Item")) if d.get("Item") else "材料"
             return _append_conds(f"{ent} 触发保留 {mx_s}× {it}")
         if gtype == "ArtisanSkipStep":
-            ent = short_id((d.get("Component") or {}).get("Entity"))
+            ent = zh_term(short_id((d.get("Component") or {}).get("Entity")))
             return _append_conds(f"{ent} 跳过步骤 {mx_s} 次")
         if gtype == "ArtisanCompleteStep":
-            ent = short_id((d.get("Component") or {}).get("Entity"))
-            lbl = f" ({short_id(d.get('Recipe'))})" if d.get("Recipe") else ""
+            ent = zh_term(short_id((d.get("Component") or {}).get("Entity")))
+            lbl = f" ({self.name_of_id(d.get('Recipe'), ('ArtisanRecipe',))})" if d.get("Recipe") else ""
             return _append_conds(f"{ent} 完成步骤 {mx_s} 次{lbl}")
         if gtype == "HerbloreBrewPotionGroup":
             pot = short_id(d.get("Potency"))
             pg = short_id(d.get("PotionGroup"))
             pot_s = f" [{pot}]" if pot else ""
-            return _append_conds(f"炼金酿造 {mx_s}× {pg}{pot_s}")
+            return _append_conds(f"草药学酿造 {mx_s}× {pg}{pot_s}")
         if gtype == "HerbloreBrewPotionCategory":
             pot = short_id(d.get("Potency"))
             cat = short_id(d.get("Category") or d.get("PotionClass") or "药水")
             pot_s = f" [{pot}]" if pot else ""
-            return _append_conds(f"炼金酿造 {mx_s}× {cat}{pot_s}")
+            return _append_conds(f"草药学酿造 {mx_s}× {cat}{pot_s}")
         if gtype == "RanchingPetAnimal":
-            tgt = short_id(d.get("Variant") or d.get("Animal")) or "任意牧场动物"
+            tgt = self.name_of_id(d.get("Variant") or d.get("Animal"), ("RanchingAnimalVariant", "RanchingAnimal")) or "任意畜牧动物"
             return _append_conds(f"抚摸 {mx_s} 次 {tgt}")
         return _append_conds(f"{gtype} (×{mx_s}) { {k: short_id(v) if isinstance(v, str) else v for k, v in d.items() if k not in ('Id', 'MaxProgress', 'Component', 'Conditions')} }")
 
@@ -720,9 +773,9 @@ def generate_quests(db: GameDB) -> tuple[str, list[dict]]:
 
         for q in qs:
             qid = full_id(q["Id"])
-            name = display_name(q)
-            zh = db.zh_of(name)
-            title = f"{name} / {zh}" if zh and zh != name else name
+            name_en = display_name_en(q)
+            zh = db.zh_of(name_en)
+            title = zh or name_en
             reqs = db.fmt_reqs(q.get("Requirements"))
             vis_reqs = []
             for vr_key in ("VisualOnlyRequiredRequirements", "VisualOnlyRecommendedRequirements"):
@@ -781,7 +834,7 @@ def generate_quests(db: GameDB) -> tuple[str, list[dict]]:
 
             index_list.append({
                 "id": qid,
-                "name": name,
+                "name": name_en,
                 "name_zh": zh,
                 "category": cid,
                 "requirements": [db.fmt_req(r) for r in (q.get("Requirements") or [])],
@@ -804,7 +857,7 @@ def generate_artisan_skill(db: GameDB, entity_id: str, skill_name: str, registry
     recipes = [reg[rid] for rid in recipe_refs if rid in reg]
 
     lines = [
-        f"# {skill_name}",
+        f"# {zh_term(skill_name)}（{skill_name}）",
         "",
         f"> 实体 ID：`{entity_id}` | 组件：`Action` | 配方数：{len(recipes)}",
         "",
@@ -889,7 +942,7 @@ def generate_mining(db: GameDB) -> str:
     recs = list(db.objs.get("MiningRecipe", []))
     recs.sort(key=lambda r: (db.req_level(r.get("Requirements"), "Mining") or 999, display_name(r)))
     lines = [
-        "# Mining（采矿）",
+        "# 采矿（Mining）",
         "",
         f"> 实体 ID：`MelvorBase:Mining` | 组件：`Action` | 矿点：{len(recs)}",
         "> **重要机制**：采矿每次挥镐耗时 `BaseInterval`，但**只有 `BaseProductChance` 的概率敲出矿石**（期望单矿耗时 ≈ `interval / chance`，实际受工具与全局加成提升）。",
@@ -914,7 +967,7 @@ def generate_woodcutting(db: GameDB) -> str:
     recs = list(db.objs.get("WoodcuttingRecipe", []))
     recs.sort(key=lambda r: (db.req_level(r.get("Requirements"), "Woodcutting") or r.get("Level") or 999, display_name(r)))
     lines = [
-        "# Woodcutting（伐木）",
+        "# 伐木（Woodcutting）",
         "",
         f"> 实体 ID：`MelvorBase:Woodcutting` | 组件：`Action` | 树木：{len(recs)}",
         "> 树木拥有 `BaseMaxHealth`（需挥斧次数）；每次挥斧耗时 `BaseInterval`。",
@@ -938,7 +991,7 @@ def generate_fishing(db: GameDB) -> str:
     recs = list(db.objs.get("FishingRecipe", []))
     recs.sort(key=lambda r: (db.req_level(r.get("Requirements"), "Fishing") or 999, display_name(r)))
     lines = [
-        "# Fishing（钓鱼）",
+        "# 钓鱼（Fishing）",
         "",
         f"> 实体 ID：`MelvorBase:Fishing` | 组件：`Action` | 钓点：{len(recs)}",
         "",
@@ -970,7 +1023,7 @@ def generate_hunting(db: GameDB) -> str:
             traps.append((it, cap))
 
     lines = [
-        "# Hunting（狩猎）",
+        "# 狩猎（Hunting）",
         "",
         f"> 实体 ID：`MelvorBase:Hunting` | 组件：`Action` | 猎物：{len(recs)} | 狩猎地：{len(locs)} | 陷阱：{len(traps)} | 物种变体：{len(species)}",
         "> 操控提示：选择/切换陷阱请用 `hunting_select_trap`（或在 `start_action` 中传 `trap` / `trapless` / `use_bait` / `auto_swap`）；查询可用陷阱与当前选择请用 `list_available_actions('Hunting')`。",
@@ -1029,12 +1082,12 @@ def generate_thieving(db: GameDB) -> str:
     recs.sort(key=lambda r: (db.req_level(r.get("Requirements"), "Thieving") or 999, display_name(r)))
     dists = db.objs.get("ThievingDistraction", [])
     lines = [
-        "# Thieving（偷窃）",
+        "# 扒窃（Thieving）",
         "",
         f"> 实体 ID：`MelvorBase:Thieving` | 组件：`Action` | 目标：{len(recs)} | 干扰装置：{len(dists)}",
-        "> **死亡风险提醒**：偷窃失败会承受 `Damage` 伤害（Max Hit）并进入眩晕！规划时务必对比当前 Max HP 与 Auto-Eat 阈值，必要时开启 `safety.proactive_eat: true`。",
+        "> **死亡风险提醒**：扒窃失败会承受 `Damage` 伤害（Max Hit）并进入眩晕！规划时务必对比当前 Max HP 与 Auto-Eat 阈值，必要时开启 `safety.proactive_eat: true`。",
         "",
-        "## 偷窃目标（Targets）",
+        "## 扒窃目标（Targets）",
         "",
         "| ID | 名称 | 类型 | 地点 | 等级 | 经验 | 间隔(s) | 阶段 | 警觉/最大伤害 | 金币 | 战利品 |",
         "|---|---|---|---|---|---|---|---|---|---|---|",
@@ -1072,7 +1125,7 @@ def generate_farming(db: GameDB) -> str:
     recs.sort(key=lambda r: (db.req_level(r.get("Requirements"), "Farming") or 999, display_name(r)))
     plots = db.objs.get("FarmingPlot", [])
     lines = [
-        "# Farming（农耕，被动技能）",
+        "# 农务（Farming，被动技能）",
         "",
         f"> 实体 ID：`MelvorBase:Farming` | 作物：{len(recs)} | 地块：{len(plots)} | 磨坊配方：{len(db.objs.get('GrainMillRecipe', []))}",
         "",
@@ -1119,12 +1172,12 @@ def generate_ranching(db: GameDB) -> str:
     encs = db.objs.get("RanchingEnclosure", [])
     upgs = db.objs.get("RanchingEnclosureUpgrade", [])
     lines = [
-        "# Ranching（牧场，被动技能）",
+        "# 畜牧（Ranching，被动技能）",
         "",
         f"> 实体 ID：`MelvorBase:Ranching` | 动物：{len(recs)} | 牧地：{len(lands)} | 围栏：{len(encs)} | 围栏升级：{len(upgs)} | 变体：{len(db.objs.get('RanchingAnimalVariant', []))}",
         "> 操控提示：购买牧地 `ranching_buy_land` → 建造/升级围栏 `ranching_buy_enclosure` / `ranching_upgrade_enclosure` → 购买围栏升级 `ranching_buy_enclosure_upgrade` → 购入动物 `ranching_buy_animal` → 日常照料 `ranching_maintain`。",
         "",
-        "## 牧场动物（Animals）",
+        "## 畜牧动物（Animals）",
         "",
         "| ID | 名称 | 等级 | 经验 | 购入费用 | 饲料 | 产出周期(min) | 产物 |",
         "|---|---|---|---|---|---|---|---|",
@@ -1180,10 +1233,10 @@ def generate_agility(db: GameDB) -> tuple[str, dict]:
     agility_index: dict[str, dict] = {"techniques": [], "courses": {}}
 
     lines = [
-        "# Agility（敏捷 / 灵巧，含障碍 Max Hit 与捷径）",
+        "# 灵巧（Agility，含障碍 Max Hit 与捷径）",
         "",
         f"> 实体 ID：`MelvorBase:Agility` | 赛道：{len(courses)} | 路线：{len(paths_map)} | 障碍：{len(obs_map)} | 技巧：{len(techs)}",
-        "> **死亡风险警示**：敏捷障碍失败会受到 `1 ~ Damage` 点随机伤害（`Damage` 即该障碍的 **Max Hit**）。若敏捷中 HP 归零死亡，会**随机销毁一件已装备的敏捷工具带物品**（或 10% 堆叠道具）！",
+        "> **死亡风险警示**：灵巧障碍失败会受到 `1 ~ Damage` 点随机伤害（`Damage` 即该障碍的 **Max Hit**）。若灵巧中 HP 归零死亡，会**随机销毁一件已装备的灵巧工具带物品**（或 10% 堆叠道具）！",
         "> 游戏自带 Auto-Eat 默认仅在 **25% Max HP**（Auto Eat 2 = 30%，Auto Eat 3 = 35%）触发。当赛道 **Max Hit ≥ Auto-Eat 阈值血量** 时，自带 Auto-Eat **无法保证存活**，规划时必须选择更安全赛道或启用调度器 `safety.proactive_eat: true`！",
         "",
         "## 技巧（Techniques）",
@@ -1197,7 +1250,8 @@ def generate_agility(db: GameDB) -> tuple[str, dict]:
         lines.append(f"| `{tid}` | {md_escape(display_name(t))} | Lv.{t.get('LevelCap', 40)} | {md_escape(bon)} |")
         agility_index["techniques"].append({
             "id": tid,
-            "name": display_name(t),
+            "name": display_name_en(t),
+            "name_zh": display_name(t),
             "level_cap": int(t.get("LevelCap") or 40),
             "bonuses": bon,
         })
@@ -1214,7 +1268,7 @@ def generate_agility(db: GameDB) -> tuple[str, dict]:
         cid = full_id(c["Id"])
         cname = display_name(c)
         lvl = db.req_level(c.get("Requirements"), "Agility") or 1
-        loc = short_id(c.get("Location"))
+        loc = db.name_of_id(c.get("Location"), ("AgilityLocation",))
         reqs = db.fmt_reqs(c.get("Requirements"), "Agility")
         entry_cost = db.fmt_costs(c.get("EntryCost"))
         cost_req = "; ".join(filter(None, [entry_cost, reqs]))
@@ -1238,7 +1292,8 @@ def generate_agility(db: GameDB) -> tuple[str, dict]:
                 sc_req = db.fmt_reqs(o.get("ShortcutRequirements"))
                 obs_list.append({
                     "id": full_id(o["Id"]),
-                    "name": display_name(o),
+                    "name": display_name_en(o),
+                    "name_zh": display_name(o),
                     "interval_ms": int(o.get("BaseInterval") or 0),
                     "technique": o.get("Technique"),
                     "difficulty": diff,
@@ -1266,7 +1321,8 @@ def generate_agility(db: GameDB) -> tuple[str, dict]:
             )
             course_paths.append({
                 "id": full_id(p["Id"]),
-                "name": display_name(p),
+                "name": display_name_en(p),
+                "name_zh": display_name(p),
                 "base_xp": p.get("BaseExperience") or 0,
                 "base_tech_xp": p.get("BaseTechniqueExperience") or 0,
                 "max_damage": max_hit,
@@ -1280,7 +1336,8 @@ def generate_agility(db: GameDB) -> tuple[str, dict]:
 
         agility_index["courses"][cid] = {
             "id": cid,
-            "name": cname,
+            "name": display_name_en(c),
+            "name_zh": cname,
             "location": c.get("Location"),
             "level": lvl,
             "max_damage": course_max_hit,
@@ -1313,7 +1370,7 @@ def generate_astrology(db: GameDB) -> tuple[str, dict]:
     }
 
     lines = [
-        "# Astrology（占星，含完整节点 ID、知识花费与加成）",
+        "# 星象学（Astrology，含完整节点 ID、知识花费与加成）",
         "",
         f"> 实体 ID：`MelvorBase:Astrology` | 星座：{len(cons)} | 节点：{len(nodes_map)} | 物品观测事件：{len(item_events)} | 稀有天象：{len(bonus_events)}",
         "> **节点解锁机制（经反编译源码验证）**：",
@@ -1325,7 +1382,7 @@ def generate_astrology(db: GameDB) -> tuple[str, dict]:
         "",
         "## 星座总览（Constellations）",
         "",
-        "| ID | 名称 | 占星等级 | 关联技能要求 | 经验 | 间隔(s) | 基础知识 | 次节点知识阈值（第1/2/3/4/8/12/16个） | 每解次节点加成 |",
+        "| ID | 名称 | 星象学等级 | 关联技能要求 | 经验 | 间隔(s) | 基础知识 | 次节点知识阈值（第1/2/3/4/8/12/16个） | 每解次节点加成 |",
         "|---|---|---|---|---|---|---|---|---|",
     ]
 
@@ -1368,7 +1425,16 @@ def generate_astrology(db: GameDB) -> tuple[str, dict]:
                 if not n:
                     continue
                 n_name = display_name(n)
-                n_reqs = db.fmt_reqs(n.get("UnlockRequirements"))
+                n_reqs_raw = n.get("UnlockRequirements") or []
+                n_reqs = db.fmt_reqs(n_reqs_raw)
+                n_req_levels = []
+                for rr in n_reqs_raw:
+                    if short_id(rr.get("Type")) == "Level":
+                        rd = rr.get("Data") or {}
+                        ent = (rd.get("Component") or {}).get("Entity")
+                        lv = rd.get("Level")
+                        if ent and lv is not None:
+                            n_req_levels.append({"skill": full_id(ent, db.ns), "level": int(lv)})
                 n_bon = db.fmt_bonus_dict(n.get("Bonuses"))
                 n_desc = strip_bbcode(n.get("Description"))
                 sec_lines.append(
@@ -1377,10 +1443,13 @@ def generate_astrology(db: GameDB) -> tuple[str, dict]:
                 node_rec = {
                     "id": nid,
                     "constellation": cid,
-                    "constellation_name": cname,
-                    "name": n_name,
+                    "constellation_name": display_name_en(c),
+                    "constellation_name_zh": cname,
+                    "name": display_name_en(n),
+                    "name_zh": n_name,
                     "node_type": ntype_label,
                     "major": ntype_label == "Major",
+                    "req_levels": n_req_levels,
                     "unlock_requirements": n_reqs,
                     "bonuses": n_bon,
                     "description": n_desc,
@@ -1393,7 +1462,8 @@ def generate_astrology(db: GameDB) -> tuple[str, dict]:
 
         astro_index["constellations"][cid] = {
             "id": cid,
-            "name": cname,
+            "name": display_name_en(c),
+            "name_zh": cname,
             "level": lvl,
             "secondary_requirements": sec,
             "entities": c.get("Entities") or [],
@@ -1409,7 +1479,7 @@ def generate_astrology(db: GameDB) -> tuple[str, dict]:
 
     lines.append("")
     if item_events or bonus_events:
-        lines.append("## 占星特殊事件与稀有天象（Astrology Events）")
+        lines.append("## 星象学特殊事件与稀有天象（Astrology Events）")
         lines.append("")
         lines.append("| ID | 名称 | 类型 | 基础概率 | 奖励 / 加成 | 需求 |")
         lines.append("|---|---|---|---|---|---|")
@@ -1440,9 +1510,9 @@ def generate_combat(db: GameDB) -> str:
     elem_bonuses = db.objs.get("ElementalBonus", [])
 
     lines = [
-        "# Combat / Magic / Prayer / Slayer（战斗体系）",
+        "# 战斗 / 魔法 / 祝祭 / 屠杀者（战斗体系）",
         "",
-        f"> 实体 ID：`MelvorBase:Combat` | 区域：{len(areas)} | 地下城：{len(dungeons)} | 敌人：{len(enemies)} | 法术：{len(spells)} | 附魔：{len(imbuements)} | 祷告：{len(prayers)} | 被动：{len(passives)} | 屠魔大师：{len(slayers)}",
+        f"> 实体 ID：`MelvorBase:Combat` | 区域：{len(areas)} | 地下城：{len(dungeons)} | 敌人：{len(enemies)} | 法术：{len(spells)} | 附魔：{len(imbuements)} | 祝祭：{len(prayers)} | 被动：{len(passives)} | 屠杀者大师：{len(slayers)}",
         "",
         "## 战斗三角与元素克制（Combat Triangle & Elemental Bonuses）",
         "",
@@ -1489,8 +1559,8 @@ def generate_combat(db: GameDB) -> str:
     for e in sorted(enemies, key=lambda x: (enemy_lvls(x).get("Hitpoints", 1), display_name(x))):
         lv = enemy_lvls(e)
         lv_s = f"{lv.get('Hitpoints',1)}/{lv.get('Attack',1)}/{lv.get('Strength',1)}/{lv.get('Defence',1)}/{lv.get('Ranged',1)}/{lv.get('Magic',1)}"
-        elem = short_id(e.get("Element"))
-        stances = "/".join(short_id(s.get("Stance")) for s in (e.get("Stances") or [])[:2])
+        elem = zh_term(short_id(e.get("Element")))
+        stances = "/".join(zh_term(short_id(s.get("Stance"))) for s in (e.get("Stances") or [])[:2])
         el_st = f"{elem} / {stances}" if stances else elem
         pass_s = ", ".join(short_id(p) for p in (e.get("Passives") or []))
         atk_iv = ""
@@ -1533,7 +1603,7 @@ def generate_combat(db: GameDB) -> str:
             lines.append(f"| `{full_id(imb['Id'])}` | {md_escape(display_name(imb))} | {short_id(imb.get('Element'))} | {lvl} | {md_escape(runes)} | {md_escape(eff)} |")
         lines.append("")
 
-    lines.append("## 祷告（Prayers）")
+    lines.append("## 祝祭（Prayers）")
     lines.append("")
     lines.append("| ID | 名称 | 槽位 | 消耗 | 需求 | 加成 |")
     lines.append("|---|---|---|---|---|---|")
@@ -1552,7 +1622,7 @@ def generate_combat(db: GameDB) -> str:
             lines.append(f"| `{full_id(pv['Id'])}` | {md_escape(display_name(pv))} | {md_escape(db.fmt_bonus_dict(pv.get('Modifiers')))} |")
         lines.append("")
 
-    lines.append("## 屠魔大师（Slayer Masters）")
+    lines.append("## 屠杀者大师（Slayer Masters）")
     lines.append("")
     lines.append("| ID | 名称 | 基础任务数 | 刷新费用 | 区域 | 解锁需求 |")
     lines.append("|---|---|---|---|---|---|")
@@ -1567,7 +1637,7 @@ def generate_combat(db: GameDB) -> str:
 
 def _extract_shop_purchase_entry(db: GameDB, sp: dict) -> dict:
     sid = full_id(sp["Id"], db.ns)
-    nm = display_name(sp)
+    nm = display_name_en(sp)
     costs_raw = sp.get("Costs") or {}
     cost_items = [
         {"item": full_id(it["Item"], db.ns), "quantity": int(it.get("Quantity") or 0)}
@@ -1692,7 +1762,7 @@ def generate_upgrades_and_misc(db: GameDB) -> str:
     lines = [
         "# 物品升级 / 装备套装 / 宠物 / 图鉴与劫案加成总览",
         "",
-        f"> 物品升级：{len(ups)} | 装备套装：{len(sets)} | 宠物：{len(pets)} | 狩猎图鉴加成：{len(hjb)} | 偷窃劫案加成：{len(thb)} | 工具带槽位：{len(db.objs.get('ToolbeltSlot', []))} | Mastery Guild 加成：{len(db.objs.get('MasteryGuildBonus', []))}",
+        f"> 物品升级：{len(ups)} | 装备套装：{len(sets)} | 宠物：{len(pets)} | 狩猎图鉴加成：{len(hjb)} | 扒窃劫案加成：{len(thb)} | 工具带槽位：{len(db.objs.get('ToolbeltSlot', []))} | Mastery Guild 加成：{len(db.objs.get('MasteryGuildBonus', []))}",
         "",
         "## 装备套装加成（Equipment Set Bonuses）",
         "",
@@ -1741,7 +1811,7 @@ def generate_upgrades_and_misc(db: GameDB) -> str:
         lines.append("")
 
     if thb:
-        lines.append("## 偷窃劫案加成（Thieving Heist Bonuses）")
+        lines.append("## 扒窃劫案加成（Thieving Heist Bonuses）")
         lines.append("")
         lines.append("| ID | 名称 | 需求 | 加成 |")
         lines.append("|---|---|---|")
@@ -1792,7 +1862,8 @@ def generate_mastery_guild(db: GameDB) -> tuple[str, dict]:
     index_out: dict[str, dict] = {
         "categories": {
             cid: {
-                "name": display_name(c),
+                "name": display_name_en(c),
+                "name_zh": display_name(c),
                 "points": int(c.get("BasePoints") or 0),
                 "order": cat_rank.get(cid, 99),
             }
@@ -1823,6 +1894,7 @@ def generate_mastery_guild(db: GameDB) -> tuple[str, dict]:
         if "MasteryGuildTasks" not in cfg:
             continue
         sname = short_id(eid)
+        sname_zh = _ZH_MAP.get(sname, sname)
         rank_objs = []
         for ref in cfg.get("MasteryGuildRanks") or []:
             rid = ref["Id"] if isinstance(ref, dict) else ref
@@ -1830,7 +1902,8 @@ def generate_mastery_guild(db: GameDB) -> tuple[str, dict]:
             if r:
                 rank_objs.append({
                     "id": full_id(r["Id"]),
-                    "name": display_name(r),
+                    "name": display_name_en(r),
+                    "name_zh": display_name(r),
                     "pct": float(r.get("PointPercentRequired") or 0.0),
                 })
         rank_objs.sort(key=lambda x: x["pct"])
@@ -1851,7 +1924,8 @@ def generate_mastery_guild(db: GameDB) -> tuple[str, dict]:
                     req_rank = full_id((req.get("Data") or {}).get("Rank"))
             bonus_objs.append({
                 "id": full_id(b["Id"]),
-                "name": display_name(b),
+                "name": display_name_en(b),
+                "name_zh": display_name(b),
                 "rank_id": req_rank,
                 "effect": desc,
             })
@@ -1921,8 +1995,14 @@ def generate_mastery_guild(db: GameDB) -> tuple[str, dict]:
                         target_desc = db.enemy_name(target_id)
                     elif gd.get("Item"):
                         target_desc = db.item_name(target_id)
+                    elif gd.get("Dungeon"):
+                        target_desc = db.name_of_id(target_id, ("Dungeon",))
+                    elif gd.get("Course"):
+                        target_desc = db.name_of_id(target_id, ("AgilityCourse",))
+                    elif gd.get("Constellation"):
+                        target_desc = db.name_of_id(target_id, ("AstrologyConstellation",))
                     else:
-                        target_desc = short_id(target_id)
+                        target_desc = db.name_of_id(target_id)
                 elif cond_texts:
                     target_desc = "；".join(cond_texts)
 
@@ -2007,11 +2087,11 @@ def generate_mastery_guild(db: GameDB) -> tuple[str, dict]:
                 r_eff.append(f"({req_pts}pt) {eff}")
             else:
                 r_eff.append("—")
-        lines.append(f"| **{sname}** | {len(task_objs)} | {total_pts} | {md_escape(r_eff[0])} | {md_escape(r_eff[1])} | {md_escape(r_eff[2])} | {md_escape(r_eff[3])} |")
+        lines.append(f"| **{sname_zh}** | {len(task_objs)} | {total_pts} | {md_escape(r_eff[0])} | {md_escape(r_eff[1])} | {md_escape(r_eff[2])} | {md_escape(r_eff[3])} |")
 
         # Add Novice/Easy quick-win sample for each skill
         quick_tasks = [t for t in task_objs if t["category"] in ("Novice", "Easy")][:10]
-        sec = [f"### {sname}（共 {len(task_objs)} 任务 / {total_pts} 点，Rank 2 需 {int(round(0.05*total_pts))} 点，Rank 3 需 {int(round(0.10*total_pts))} 点）", ""]
+        sec = [f"### {sname_zh}（{sname}，共 {len(task_objs)} 任务 / {total_pts} 点，Rank 2 需 {int(round(0.05*total_pts))} 点，Rank 3 需 {int(round(0.10*total_pts))} 点）", ""]
         for qt in quick_tasks:
             sec.append(f"- `[{qt['category']} +{qt['points']}pt]` {qt['description']} (`{short_id(qt['id'])}`)")
         sec.append("")
@@ -2019,6 +2099,7 @@ def generate_mastery_guild(db: GameDB) -> tuple[str, dict]:
 
         index_out["skills"][eid] = {
             "skill": sname,
+            "skill_zh": sname_zh,
             "total_tasks": len(task_objs),
             "total_points": total_pts,
             "ranks": [
@@ -2152,7 +2233,9 @@ def generate_interlinks(db: GameDB) -> tuple[str, int]:
         "|---|---|---|---|---|",
     ]
     for iid, p, c in edges:
-        lines.append(f"| `{iid}` | {md_escape(db.item_name(iid))} | {db.item_sell(iid)} | {md_escape(', '.join(p))} | {md_escape(', '.join(c))} |")
+        p_zh = ", ".join(zh_term(x) for x in p)
+        c_zh = ", ".join(zh_term(x) for x in c)
+        lines.append(f"| `{iid}` | {md_escape(db.item_name(iid))} | {db.item_sell(iid)} | {md_escape(p_zh)} | {md_escape(c_zh)} |")
     lines.append("")
     return "\n".join(lines), len(edges)
 
@@ -2161,7 +2244,7 @@ def build_items_index(db: GameDB) -> list[dict]:
     out = []
     for it in db.objs.get("Item", []):
         fid = full_id(it["Id"])
-        nm = display_name(it)
+        nm = display_name_en(it)
         caps = it.get("Capabilities") or {}
         cap_names = [short_id(k) for k in caps.keys()]
         rec = {
@@ -2205,7 +2288,7 @@ def write_readme(db: GameDB, skill_files: list[str], n_edges: int) -> str:
         f"- **任务（Quests）**：{len(db.objs.get('Quest', []))} 个（Act 1/2 主线 + 支线 + 步骤/材料/奖励，见 `quests.md`）",
         f"- **技能专精公会（Mastery Guild）**：25 技能 / {len(db.objs.get('MasteryGuildTask', [])):,} 个专精任务 / {len(db.objs.get('MasteryGuildRank', []))} 段位 / {len(db.objs.get('MasteryGuildBonus', []))} 永久加成（见 `mastery.md` 与 `data/mastery_index.json`）",
         f"- **商店（Shop）**：{len(db.active_shop_purchase_ids) or len(db.objs.get('ShopPurchase', []))} 件在售商品（含**真实价格**、限购、解锁条件与加成，见 `skills/shop.md` 与 `data/shop_index.json`）",
-        f"- **战斗（Combat）**：{len(db.objs.get('CombatArea', []))} 区域 / {len(db.objs.get('Dungeon', []))} 地下城 / {len(db.objs.get('Enemy', []))} 敌人与掉落表 / {len(db.objs.get('MagicSpell', []))} 法术 / {len(db.objs.get('Prayer', []))} 祷告 / {len(db.objs.get('SlayerMaster', []))} 屠魔大师（见 `skills/combat.md`）",
+        f"- **战斗（Combat）**：{len(db.objs.get('CombatArea', []))} 区域 / {len(db.objs.get('Dungeon', []))} 地下城 / {len(db.objs.get('Enemy', []))} 敌人与掉落表 / {len(db.objs.get('MagicSpell', []))} 法术 / {len(db.objs.get('Prayer', []))} 祝祭 / {len(db.objs.get('SlayerMaster', []))} 屠杀者大师（见 `skills/combat.md`）",
         f"- **装备套装 / 升级 / 宠物**：{len(db.objs.get('EquipmentSetBonus', []))} 套装 / {len(db.objs.get('ItemUpgrade', []))} 升级 / {len(db.objs.get('Pet', []))} 宠物（见 `skills/upgrades.md`）",
         f"- **跨系统物品联动**：{n_edges} 条（见 `interlinks.md`）",
         "",
@@ -2235,6 +2318,7 @@ def main() -> int:
     data = json.loads(BASE_JSON.read_text(encoding="utf-8"))
     zh_map = parse_po(ZH_PO)
     print(f"Loaded {len(zh_map):,} zh_CN translations.")
+    _ZH_MAP.update(zh_map)
     db = GameDB(data, zh_map)
 
     skills_dir = HERE / "skills"

@@ -97,6 +97,79 @@ def load_shop_index() -> dict:
     return json.loads(p.read_text(encoding="utf-8"))
 
 
+@lru_cache(maxsize=1)
+def load_zh_map() -> dict[str, str]:
+    """English msgid -> official Simplified Chinese msgstr, parsed from zh_CN.po."""
+    p = DATA_DIR / "zh_CN.po"
+    if not p.is_file():
+        return {}
+    mapping: dict[str, str] = {}
+    msgid_parts: list[str] | None = None
+    msgstr_parts: list[str] | None = None
+    mode: str | None = None
+
+    def _flush() -> None:
+        nonlocal msgid_parts, msgstr_parts
+        if msgid_parts is not None and msgstr_parts is not None:
+            k = "".join(msgid_parts)
+            v = "".join(msgstr_parts)
+            if k and v:
+                mapping[k] = v
+        msgid_parts = None
+        msgstr_parts = None
+
+    for raw in p.read_text(encoding="utf-8", errors="replace").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            if not line:
+                _flush()
+                mode = None
+            continue
+        if line.startswith("msgid "):
+            _flush()
+            mode = "id"
+            msgid_parts = [json.loads(line[6:])]
+            msgstr_parts = None
+        elif line.startswith("msgid_plural "):
+            mode = "ignore"
+        elif line.startswith("msgstr "):
+            mode = "str"
+            msgstr_parts = [json.loads(line[7:])]
+        elif line.startswith("msgstr[0] "):
+            mode = "str"
+            msgstr_parts = [json.loads(line[10:])]
+        elif line.startswith("msgstr["):
+            mode = "ignore"
+        elif line.startswith('"') and mode in ("id", "str"):
+            s = json.loads(line)
+            if mode == "id" and msgid_parts is not None:
+                msgid_parts.append(s)
+            elif mode == "str" and msgstr_parts is not None:
+                msgstr_parts.append(s)
+    _flush()
+    return mapping
+
+
+_SKILL_NAMES_EN = (
+    "Woodcutting", "Mining", "Fishing", "Firemaking", "Smithing", "Cooking",
+    "Crafting", "Runecrafting", "Fletching", "Farming", "Ranching", "Hunting",
+    "Beastcrafting", "Agility", "Herblore", "Thieving", "Astrology",
+    "Attack", "Strength", "Defence", "Hitpoints", "Ranged", "Magic",
+    "Prayer", "Slayer",
+)
+
+
+@lru_cache(maxsize=1)
+def _zh_skill_to_en() -> dict[str, str]:
+    zm = load_zh_map()
+    out: dict[str, str] = {}
+    for sk in _SKILL_NAMES_EN:
+        zh = zm.get(sk)
+        if zh:
+            out[zh] = sk
+    return out
+
+
 def compute_auto_eat_info(save_obj: Any) -> dict:
     """Estimate player Max HP and built-in Auto-Eat threshold from save data."""
     hp_lvl = 10
@@ -126,9 +199,33 @@ def compute_auto_eat_info(save_obj: Any) -> dict:
 
 
 def _parse_req_levels(req_str: str | None) -> list[tuple[str, int]]:
+    """Parse skill level requirements from either English or Chinese text (e.g. 'Smithing Lv.50' or '锻造 Lv.50')."""
     if not req_str:
         return []
-    return [(_norm_id(sk), int(lv)) for sk, lv in re.findall(r"([A-Za-z]+)\s*Lv\.(\d+)", str(req_str))]
+    zh_to_en = _zh_skill_to_en()
+    out: list[tuple[str, int]] = []
+    for sk_raw, lv in re.findall(r"([^\s,;，；:：()（）]+)\s*Lv\.(\d+)", str(req_str)):
+        sk_en = zh_to_en.get(sk_raw, sk_raw)
+        if re.fullmatch(r"[A-Za-z]+", sk_en):
+            out.append((_norm_id(sk_en), int(lv)))
+    return out
+
+
+def _node_req_levels(node_meta: dict | None) -> list[tuple[str, int]]:
+    """Read structured req_levels from an astrology node, falling back to text parsing."""
+    if not node_meta:
+        return []
+    structured = node_meta.get("req_levels")
+    if isinstance(structured, list) and structured:
+        out: list[tuple[str, int]] = []
+        for rl in structured:
+            sk = _norm_id(rl.get("skill"))
+            lv = rl.get("level")
+            if sk and lv is not None:
+                out.append((sk, int(lv)))
+        if out:
+            return out
+    return _parse_req_levels(node_meta.get("unlock_requirements"))
 
 
 @lru_cache(maxsize=1)
@@ -174,7 +271,12 @@ def compute_offline_astrology(save_obj: Any, constellation_filter: str | None = 
     total_free_major = 0
 
     for cid, meta in idx.get("constellations", {}).items():
-        if needle and needle not in cid.lower() and needle not in meta["name"].lower():
+        if (
+            needle
+            and needle not in cid.lower()
+            and needle not in meta["name"].lower()
+            and needle not in (meta.get("name_zh") or "").lower()
+        ):
             continue
         st = saved_astro.get(cid) or {}
         knowledge = float(st.get("knowledge") or 0.0)
@@ -205,7 +307,7 @@ def compute_offline_astrology(save_obj: Any, constellation_filter: str | None = 
                 continue
             unmet = [
                 f"{sk.split(':')[-1]} Lv.{lv} (have {skill_levels.get(sk, 1)})"
-                for sk, lv in _parse_req_levels(n.get("unlock_requirements"))
+                for sk, lv in _node_req_levels(n)
                 if skill_levels.get(sk, 1) < lv
             ]
             if free_minor > 0:
@@ -221,7 +323,7 @@ def compute_offline_astrology(save_obj: Any, constellation_filter: str | None = 
                 continue
             unmet = [
                 f"{sk.split(':')[-1]} Lv.{lv} (have {skill_levels.get(sk, 1)})"
-                for sk, lv in _parse_req_levels(n.get("unlock_requirements"))
+                for sk, lv in _node_req_levels(n)
                 if skill_levels.get(sk, 1) < lv
             ]
             if free_major > 0:
@@ -233,6 +335,7 @@ def compute_offline_astrology(save_obj: Any, constellation_filter: str | None = 
         rec: dict[str, Any] = {
             "id": cid,
             "name": meta["name"],
+            "name_zh": meta.get("name_zh") or meta["name"],
             "level": meta["level"],
             "secondary_requirements": meta.get("secondary_requirements", ""),
             "knowledge": round(knowledge, 1),
@@ -263,7 +366,7 @@ def compute_offline_astrology(save_obj: Any, constellation_filter: str | None = 
                     **n,
                     "unlocked": n["id"] in unlocked_minor_set,
                     "requirements_met": not any(
-                        skill_levels.get(sk, 1) < lv for sk, lv in _parse_req_levels(n.get("unlock_requirements"))
+                        skill_levels.get(sk, 1) < lv for sk, lv in _node_req_levels(n)
                     ),
                 }
                 for n in meta.get("minor_nodes") or []
@@ -273,7 +376,7 @@ def compute_offline_astrology(save_obj: Any, constellation_filter: str | None = 
                     **n,
                     "unlocked": n["id"] in unlocked_major_set,
                     "requirements_met": not any(
-                        skill_levels.get(sk, 1) < lv for sk, lv in _parse_req_levels(n.get("unlock_requirements"))
+                        skill_levels.get(sk, 1) < lv for sk, lv in _node_req_levels(n)
                     ),
                 }
                 for n in meta.get("major_nodes") or []
@@ -315,7 +418,8 @@ def compute_offline_mastery(save_obj: Any, skill_filter: str | None = None) -> d
 
     for eid, meta in idx.get("skills", {}).items():
         sname = meta["skill"]
-        if needle and needle not in sname.lower() and needle not in eid.lower():
+        sname_zh = meta.get("skill_zh") or ""
+        if needle and needle not in sname.lower() and needle not in eid.lower() and needle not in sname_zh.lower():
             continue
         saved_tasks = (saved_mg.get(eid) or {}).get("tasks", {})
         cur_level = skill_levels.get(eid, 1)
@@ -574,12 +678,14 @@ def search_knowledge_data(query: str, kind: str | None = None, limit: int = 25) 
 
         if kind in (None, "enemy", "combat"):
             hits = []
+            zh_map = load_zh_map()
             for en in objs.get("Enemy", []):
                 eid = _norm_id(en["Id"])
                 nm = en.get("DisplayName") or ""
-                if q in eid.lower() or q in str(nm).lower():
+                name_zh = zh_map.get(str(nm), "")
+                if q in eid.lower() or q in str(nm).lower() or (name_zh and q in name_zh.lower()):
                     lvls = {x["Key"].split(":")[-1]: x["Value"] for x in (en.get("Levels") or [])}
-                    hits.append({"id": eid, "name": nm, "levels": lvls})
+                    hits.append({"id": eid, "name": nm, "name_zh": name_zh, "levels": lvls})
                     if len(hits) >= limit:
                         break
             if hits:
@@ -590,7 +696,8 @@ def search_knowledge_data(query: str, kind: str | None = None, limit: int = 25) 
         hits = []
         for nid, node in astro.get("nodes", {}).items():
             hay = " ".join([
-                nid, node.get("name") or "", node.get("constellation_name") or "",
+                nid, node.get("name") or "", node.get("name_zh") or "",
+                node.get("constellation_name") or "", node.get("constellation_name_zh") or "",
                 node.get("bonuses") or "", node.get("description") or "", node.get("node_type") or "",
             ]).lower()
             if q in hay:
@@ -604,15 +711,16 @@ def search_knowledge_data(query: str, kind: str | None = None, limit: int = 25) 
         agil = load_agility_index()
         hits = []
         for cid, c in agil.get("courses", {}).items():
-            hay = " ".join([cid, c.get("name") or "", c.get("location") or ""]).lower()
+            hay = " ".join([cid, c.get("name") or "", c.get("name_zh") or "", c.get("location") or ""]).lower()
             if q in hay:
                 hits.append({
                     "id": cid,
                     "name": c.get("name"),
+                    "name_zh": c.get("name_zh"),
                     "level": c.get("level"),
                     "max_damage": c.get("max_damage"),
                     "paths": [
-                        {"id": pp["id"], "name": pp["name"], "max_damage": pp["max_damage"], "traps": pp["trap_count"]}
+                        {"id": pp["id"], "name": pp["name"], "name_zh": pp.get("name_zh"), "max_damage": pp["max_damage"], "traps": pp["trap_count"]}
                         for pp in (c.get("paths") or [])
                     ],
                 })
@@ -846,7 +954,7 @@ def validate_plan_dict(
                         )
                     is_maj = bool(nmeta.get("major"))
                     if has_ctx:
-                        for sk, req_lvl in _parse_req_levels(nmeta.get("unlock_requirements")):
+                        for sk, req_lvl in _node_req_levels(nmeta):
                             if sim_skills.get(sk, 1) < req_lvl and sk not in trained_skills:
                                 warnings.append(
                                     f"{prefix}: {node!r} requires {sk.split(':')[-1]} Lv.{req_lvl} "

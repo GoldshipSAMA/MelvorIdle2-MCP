@@ -6,7 +6,7 @@
     "category": "MelvorBase:Act1",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "2,000 Gold Pieces, 150× Stone Arrows, 50× Shrimp",
+    "rewards": "2,000 金币, 150× 石制箭矢, 50× 虾",
     "steps": [
       {
         "id": "0",
@@ -19,7 +19,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:StoneArrows",
-                "name": "Stone Arrows",
+                "name": "石制箭矢",
                 "qty": 24
               }
             ],
@@ -34,7 +34,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 3× Archery Target [Ranged]"
+              "击杀 3× 射箭靶 [远程]"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -50,12 +50,12 @@
     "name_zh": "钓鱼钓出大麻烦",
     "category": "MelvorBase:Act1",
     "requirements": [
-      "Quest:Pointy Preparation(MQ1)"
+      "Quest:准备尖锐的武器(MQ1)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ1"
     ],
-    "rewards": "5,000 Gold Pieces, 100× Copper Bar",
+    "rewards": "5,000 金币, 100× 铜锭",
     "steps": [
       {
         "id": "0",
@@ -68,7 +68,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:CopperSword",
-                "name": "Copper Sword",
+                "name": "铜制剑",
                 "qty": 3
               }
             ],
@@ -83,7 +83,7 @@
           {
             "id": "0",
             "goals": [
-              "通过 Fishing 获取 15× Raw Sardine"
+              "通过 钓鱼 获取 15× 生沙丁鱼"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -98,7 +98,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 5× Golbin Ambusher"
+              "击杀 5× 哥布林伏击手"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -114,12 +114,12 @@
     "name_zh": "生篝火烤野猪",
     "category": "MelvorBase:Act1",
     "requirements": [
-      "Quest:Fishin' for Trouble(MQ2)"
+      "Quest:钓鱼钓出大麻烦(MQ2)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ2"
     ],
-    "rewards": "10,000 Gold Pieces, 150× Trout, 15× Bird Nest, 15× Geode, 5× Oak Tree Seed",
+    "rewards": "10,000 金币, 150× 鳟鱼, 15× 鸟巢, 15× 晶洞石, 5× 橡树种子",
     "steps": [
       {
         "id": "0",
@@ -128,8 +128,8 @@
           {
             "id": "0",
             "goals": [
-              "伐木 1× WoodDebris",
-              "采矿 1× StoneDebris"
+              "伐木 1× 木料残骸",
+              "采矿 1× 碎石堆"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -148,7 +148,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:MackerelBait",
-                "name": "Mackerel Bait",
+                "name": "鲭鱼饵",
                 "qty": 50
               }
             ],
@@ -157,7 +157,7 @@
           {
             "id": "1",
             "goals": [
-              "通过 Fishing 获取 15× Raw Trout"
+              "通过 钓鱼 获取 15× 生鳟鱼"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -172,7 +172,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 1× Enraged Boar"
+              "击杀 1× 暴怒野猪"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -188,12 +188,12 @@
     "name_zh": "迷雾里探路",
     "category": "MelvorBase:Act1",
     "requirements": [
-      "Quest:Boarish Bonfire(MQ3)"
+      "Quest:生篝火烤野猪(MQ3)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ3"
     ],
-    "rewards": "20,000 Gold Pieces, 250× Leather, 250× Iron Bar, 250× Steel Bar",
+    "rewards": "20,000 金币, 250× 皮革, 250× 铁锭, 250× 钢锭",
     "steps": [
       {
         "id": "0",
@@ -202,37 +202,37 @@
           {
             "id": "0",
             "goals": [
-              "Smithing 制作 6× ClimbingHook",
-              "Crafting 制作 3× ClimbingGloves",
-              "Crafting 制作 3× ClimbingBoots",
-              "Crafting 制作 3× ClimbingRope",
-              "Crafting 制作 3× ClimbingHarness"
+              "锻造 制作 6× 攀爬钩",
+              "制造 制作 3× 攀爬手套",
+              "制造 制作 3× 攀爬靴",
+              "制造 制作 3× 攀爬绳索",
+              "制造 制作 3× 攀爬系带"
             ],
             "condition_goals": [],
             "costs_items": [
               {
                 "item": "MelvorBase:ClimbingHook",
-                "name": "Climbing Hook",
+                "name": "攀爬钩",
                 "qty": 6
               },
               {
                 "item": "MelvorBase:ClimbingGloves",
-                "name": "Climbing Gloves",
+                "name": "攀爬手套",
                 "qty": 3
               },
               {
                 "item": "MelvorBase:ClimbingBoots",
-                "name": "Climbing Boots",
+                "name": "攀爬靴",
                 "qty": 3
               },
               {
                 "item": "MelvorBase:ClimbingRope",
-                "name": "Climbing Rope",
+                "name": "攀爬绳索",
                 "qty": 3
               },
               {
                 "item": "MelvorBase:ClimbingHarness",
-                "name": "Climbing Harness",
+                "name": "攀爬系带",
                 "qty": 3
               }
             ],
@@ -248,12 +248,12 @@
     "name_zh": "乱石大混战",
     "category": "MelvorBase:Act1",
     "requirements": [
-      "Quest:Misty Reconnaissance(MQ4)"
+      "Quest:迷雾里探路(MQ4)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ4"
     ],
-    "rewards": "25,000 Gold Pieces, 2× Hobforge Gloves, 500× Coal, 500× Rune Essence, 150× Uncut Topaz, 150× Uncut Sapphire",
+    "rewards": "25,000 金币, 2× 地精锻造手套, 500× 煤炭, 500× 符文精华, 150× 未加工的黄宝石, 150× 未加工的蓝宝石",
     "steps": [
       {
         "id": "0",
@@ -262,7 +262,7 @@
           {
             "id": "0",
             "goals": [
-              "Crafting 制作 1× SulfurProtectionGloves"
+              "制造 制作 1× 硫磺防护手套"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -275,7 +275,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:VolatileFireRune",
-                "name": "Volatile Fire Rune",
+                "name": "不稳定的火焰符文",
                 "qty": 25
               }
             ],
@@ -290,7 +290,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 5× Grumpy Golem"
+              "击杀 5× 暴躁魔像"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -309,7 +309,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:SteelRockAnchor",
-                "name": "Steel Rock Anchor",
+                "name": "钢制岩锚",
                 "qty": 10
               }
             ],
@@ -318,7 +318,7 @@
           {
             "id": "1",
             "goals": [
-              "Crafting 制作 10× CanyonSupport"
+              "制造 制作 10× 峡谷攀登辅助工具"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -334,12 +334,12 @@
     "name_zh": "逃出地牢",
     "category": "MelvorBase:Act1",
     "requirements": [
-      "Quest:Rocky Rumble(MQ5)"
+      "Quest:乱石大混战(MQ5)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ5"
     ],
-    "rewards": "30,000 Gold Pieces, 250× Oak Log, 200× Willow Log",
+    "rewards": "30,000 金币, 250× 橡木, 200× 柳木",
     "steps": [
       {
         "id": "0",
@@ -352,7 +352,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:SilverBar",
-                "name": "Silver Bar",
+                "name": "银锭",
                 "qty": 10
               }
             ],
@@ -367,7 +367,7 @@
           {
             "id": "0",
             "goals": [
-              "伐木 1× FortressWall1"
+              "伐木 1× 要塞城墙"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -376,7 +376,7 @@
           {
             "id": "1",
             "goals": [
-              "Smithing 制作 1× ReinforcedWoodcuttersAxe"
+              "锻造 制作 1× 加固木匠斧"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -385,7 +385,7 @@
           {
             "id": "2",
             "goals": [
-              "伐木 1× FortressWall2"
+              "伐木 1× 受损的要塞城墙"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -401,12 +401,12 @@
     "name_zh": "疯狂砍树",
     "category": "MelvorBase:Act1",
     "requirements": [
-      "Quest:Dungeon Breakout(MQ6)"
+      "Quest:逃出地牢(MQ6)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ6"
     ],
-    "rewards": "35,000 Gold Pieces, 100× Strawberry Cake, 20× Bird Nest",
+    "rewards": "35,000 金币, 100× 草莓蛋糕, 20× 鸟巢",
     "steps": [
       {
         "id": "0",
@@ -419,7 +419,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:StrawberryCake",
-                "name": "Strawberry Cake",
+                "name": "草莓蛋糕",
                 "qty": 5
               }
             ],
@@ -434,7 +434,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 1× Tainted Treant"
+              "击杀 1× 腐化树人"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -449,7 +449,7 @@
           {
             "id": "0",
             "goals": [
-              "通过 Woodcutting 获取 25× Treant Remains"
+              "通过 伐木 获取 25× 树人残骸"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -458,7 +458,7 @@
           {
             "id": "1",
             "goals": [
-              "生火燃烧 25× TreantRemains"
+              "生火燃烧 25× 树人残骸"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -474,12 +474,12 @@
     "name_zh": "陷入激战",
     "category": "MelvorBase:Act1",
     "requirements": [
-      "Quest:Tree Trimming(MQ7)"
+      "Quest:疯狂砍树(MQ7)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ7"
     ],
-    "rewards": "80,000 Gold Pieces, 200× Banana Pancake, 2000× Mithril Javelin, 3000× Air Rune, 3000× Water Rune, 3000× Earth Rune, 3000× Fire Rune, 1500× Chaos Rune",
+    "rewards": "80,000 金币, 200× 香蕉煎饼, 2000× 秘银标枪, 3000× 大气符文, 3000× 流水符文, 3000× 大地符文, 3000× 火焰符文, 1500× 混沌符文",
     "steps": [
       {
         "id": "0",
@@ -488,9 +488,9 @@
           {
             "id": "0",
             "goals": [
-              "生火燃烧 1× Brazier1",
-              "生火燃烧 1× Brazier2",
-              "生火燃烧 1× Brazier3"
+              "生火燃烧 1× 火盆1",
+              "生火燃烧 1× 火盆2",
+              "生火燃烧 1× 火盆3"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -505,7 +505,7 @@
           {
             "id": "0",
             "goals": [
-              "伐木 1× FortGate"
+              "伐木 1× 要塞大门"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -520,7 +520,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 1× Ringleader"
+              "击杀 1× 幕后头目"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -536,12 +536,12 @@
     "name_zh": "风中的沙",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:In the Thick of It(MQ8)"
+      "Quest:陷入激战(MQ8)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ8"
     ],
-    "rewards": "60,000 Gold Pieces, 250× Mithril Bar, 250× Chicken Sandwich, 3× Teak Tree Seed",
+    "rewards": "60,000 金币, 250× 秘银锭, 250× 鸡肉三明治, 3× 柚树种子",
     "steps": [
       {
         "id": "0",
@@ -550,7 +550,7 @@
           {
             "id": "0",
             "goals": [
-              "狩猎捕获 1× PrisonerWagon"
+              "狩猎捕获 1× 囚犯马车"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -569,22 +569,22 @@
             "costs_items": [
               {
                 "item": "MelvorBase:TeakLog",
-                "name": "Teak Log",
+                "name": "柚木",
                 "qty": 75
               },
               {
                 "item": "MelvorBase:SteelSword",
-                "name": "Steel Sword",
+                "name": "钢制剑",
                 "qty": 25
               },
               {
                 "item": "MelvorBase:SteelShield",
-                "name": "Steel Shield",
+                "name": "钢制盾牌",
                 "qty": 25
               },
               {
                 "item": "MelvorBase:SteelPlatebody",
-                "name": "Steel Platebody",
+                "name": "钢制胸甲",
                 "qty": 25
               }
             ],
@@ -603,17 +603,17 @@
             "costs_items": [
               {
                 "item": "MelvorBase:ReliefRationsMeat",
-                "name": "Relief Rations (Meat)",
+                "name": "救济口粮（肉类）",
                 "qty": 5
               },
               {
                 "item": "MelvorBase:ReliefRationsSeafood",
-                "name": "Relief Rations (Seafood)",
+                "name": "救济口粮（海鲜）",
                 "qty": 5
               },
               {
                 "item": "MelvorBase:ReliefRationsVeggie",
-                "name": "Relief Rations (Veggie)",
+                "name": "救济口粮（素食）",
                 "qty": 5
               }
             ],
@@ -629,12 +629,12 @@
     "name_zh": "通往梅尔沃之路",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:Sand in the Wind(MQ9)"
+      "Quest:风中的沙(MQ9)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ9"
     ],
-    "rewards": "80,000 Gold Pieces, 2× Careful Extractor Gloves, 250× Mithril Lantern (Lit), 1000× Lockpick, 250× Gold Bar, 150× Salmon; Unlocks the Silted Oasis Combat Area.",
+    "rewards": "80,000 金币, 2× 精细萃取手套, 250× 秘银提灯（已点燃）, 1000× 小贼, 250× 金锭, 150× 鲑鱼; Unlocks the Silted Oasis Combat Area.",
     "steps": [
       {
         "id": "0",
@@ -643,12 +643,12 @@
           {
             "id": "0",
             "goals": [
-              "击杀 1× Silkback Scarab",
-              "通过 Combat 获取 1× Silkback Fibre",
-              "击杀 1× Siltspinner",
-              "通过 Combat 获取 1× Silt Webbing",
-              "通过 Crafting 获取 1× Cacti Filter",
-              "通过 Crafting 获取 1× Filtered Vial"
+              "击杀 1× 丝背圣甲虫",
+              "通过 战斗 获取 1× 丝背圣甲虫纤维",
+              "击杀 1× 淤泥纺丝者",
+              "通过 战斗 获取 1× 淤泥蛛丝",
+              "通过 制造 获取 1× 仙人掌过滤器",
+              "通过 制造 获取 1× 带过滤器的药瓶"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -657,8 +657,8 @@
           {
             "id": "1",
             "goals": [
-              "伐木 1× WarpedCacti",
-              "通过 Woodcutting 获取 1× Warped Cacti Water"
+              "伐木 1× 扭曲仙人掌",
+              "通过 伐木 获取 1× 异变仙人掌汁液"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -673,7 +673,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 1× Dancing Cactus"
+              "击杀 1× 跳舞仙人掌"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -688,7 +688,7 @@
           {
             "id": "0",
             "goals": [
-              "通过 Beastcrafting 获取 1× Stonehopper Gloves"
+              "通过 猎物加工 获取 1× 石跳兽手套"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -697,7 +697,7 @@
           {
             "id": "1",
             "goals": [
-              "狩猎捕获 5× StonehopperWhelp"
+              "狩猎捕获 5× 幼年石跳兽"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -712,7 +712,7 @@
           {
             "id": "0",
             "goals": [
-              "生火燃烧 3× StonehopperSmokeOut"
+              "生火燃烧 3× 烟熏石跳兽"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -727,7 +727,7 @@
           {
             "id": "0",
             "goals": [
-              "通过 Crafting 获取 1× Gas Mask"
+              "通过 制造 获取 1× 防毒面具"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -736,7 +736,7 @@
           {
             "id": "1",
             "goals": [
-              "击杀 1× Mature Stonehopper"
+              "击杀 1× 成年石跳兽"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -751,8 +751,8 @@
           {
             "id": "1",
             "goals": [
-              "窃取 1× CapitalGuard",
-              "通过 Thieving 获取 2× Confiscated Visitor Pass"
+              "扒窃 1× 都城守卫",
+              "通过 扒窃 获取 2× 被没收的访客通行证"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -768,12 +768,12 @@
     "name_zh": "大城市",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:The Path to Melvor(MQ10)"
+      "Quest:通往梅尔沃之路(MQ10)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ10"
     ],
-    "rewards": "90,000 Gold Pieces, 250× Adamantite Bar, 250× Maple Log; Unlocks the Sea Cliffside Combat Area",
+    "rewards": "90,000 金币, 250× 精金锭, 250× 枫木; Unlocks the Sea Cliffside Combat Area",
     "steps": [
       {
         "id": "0",
@@ -782,7 +782,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 10× Sea Griffin"
+              "击杀 10× 海狮鹫"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -797,7 +797,7 @@
           {
             "id": "0",
             "goals": [
-              "通过 Fletching 获取 100× Sea Griffin Arrow"
+              "通过 弓匠 获取 100× 海狮鹫箭矢"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -810,7 +810,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:SeaGriffinArrow",
-                "name": "Sea Griffin Arrow",
+                "name": "海狮鹫箭矢",
                 "qty": 100
               }
             ],
@@ -825,7 +825,7 @@
           {
             "id": "0",
             "goals": [
-              "通过 Hunting 获取 4× Toxic Butterfly in a Jar"
+              "通过 狩猎 获取 4× 瓶中毒蝶"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -834,13 +834,13 @@
           {
             "id": "1",
             "goals": [
-              "通过 Herblore 获取 1× True-Shot Potion"
+              "通过 草药学 获取 1× 精准射击药水"
             ],
             "condition_goals": [],
             "costs_items": [
               {
                 "item": "MelvorBase:TrueShotPotion",
-                "name": "True-Shot Potion",
+                "name": "精准射击药水",
                 "qty": 1
               }
             ],
@@ -856,12 +856,12 @@
     "name_zh": "象牙藏书院",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:The Big City(MQ11)"
+      "Quest:大城市(MQ11)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ11"
     ],
-    "rewards": "110,000 Gold Pieces; (Coming Soon) Unlocks the Summoning Skill (Coming Soon) Unlocks the Ivory Athenaeum Thieving Location (Summoning themed)",
+    "rewards": "110,000 金币; (Coming Soon) Unlocks the Summoning Skill (Coming Soon) Unlocks the Ivory Athenaeum Thieving Location (Summoning themed)",
     "steps": [
       {
         "id": "0",
@@ -870,9 +870,9 @@
           {
             "id": "0",
             "goals": [
-              "通过 Runecrafting 获取 1× Ivory Athenaeum Hood",
-              "通过 Runecrafting 获取 1× Ivory Athenaeum Robe",
-              "通过 Runecrafting 获取 1× Ivory Athenaeum Bottoms"
+              "通过 符文锻造 获取 1× 象牙藏书院风帽",
+              "通过 符文锻造 获取 1× 象牙藏书院长袍",
+              "通过 符文锻造 获取 1× 象牙藏书院下装"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -881,8 +881,8 @@
           {
             "id": "1",
             "goals": [
-              "窃取 1× Archivist",
-              "通过 Thieving 获取 1× Ivory Athenaeum Key"
+              "扒窃 1× 典藏官",
+              "通过 扒窃 获取 1× 象牙藏书院钥匙"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -891,9 +891,9 @@
           {
             "id": "2",
             "goals": [
-              "窃取 1× LowerFloors",
-              "通过 Thieving 获取 1× Map of Lower Floors",
-              "通过 Thieving 获取 1× Abyssal Vault Key Mould"
+              "扒窃 1× 下层",
+              "通过 扒窃 获取 1× 底层地图",
+              "通过 扒窃 获取 1× 深渊宝库钥匙模具"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -908,9 +908,9 @@
           {
             "id": "0",
             "goals": [
-              "通过 Smithing 获取 1× Abyssal Bar",
-              "通过 Smithing 获取 1× Abyssal Vault Key",
-              "窃取 1× AbyssalVaultDoor"
+              "通过 锻造 获取 1× 深渊矿石锭",
+              "通过 锻造 获取 1× 深渊宝库钥匙",
+              "扒窃 1× 深渊宝库大门"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -925,7 +925,7 @@
           {
             "id": "0",
             "goals": [
-              "通关 1× AbyssalVault"
+              "通关 1× 深渊宝库"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -940,7 +940,7 @@
           {
             "id": "0",
             "goals": [
-              "敏捷完成 1× AbyssalVaultEscape"
+              "灵巧完成 1× 逃离深渊宝库"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -956,12 +956,12 @@
     "name_zh": "倒霉的占卜师",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:The Ivory Athenaeum(MQ12)"
+      "Quest:象牙藏书院(MQ12)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ12"
     ],
-    "rewards": "120,000 Gold Pieces, 100× Reinforced Snare, 100× Reinforced Small Bird Catcher",
+    "rewards": "120,000 金币, 100× 加固圈套陷阱, 100× 加固小型捕鸟用具",
     "steps": [
       {
         "id": "0",
@@ -970,10 +970,10 @@
           {
             "id": "0",
             "goals": [
-              "狩猎捕获 1× Dreamtail",
-              "通过 Hunting 获取 1× Dreamleaf",
-              "通过 Beastcrafting 获取 3× Ground Dreamleaf",
-              "通过 Herblore 获取 1× Seer's Incense"
+              "狩猎捕获 1× 梦尾兽",
+              "通过 狩猎 获取 1× 梦叶",
+              "通过 猎物加工 获取 3× 研磨后的梦境之叶",
+              "通过 草药学 获取 1× 先知熏香"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -982,7 +982,7 @@
           {
             "id": "1",
             "goals": [
-              "生火燃烧 1× SeersIncense"
+              "生火燃烧 1× 先知熏香"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -997,8 +997,8 @@
           {
             "id": "0",
             "goals": [
-              "击杀 3× Soulsmith Novice",
-              "击杀 3× Soulsmith Whelp"
+              "击杀 3× 初学炼魂师",
+              "击杀 3× 幼年炼魂师"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1014,12 +1014,12 @@
     "name_zh": "星光满天",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:Unfortunate Teller(MQ13)"
+      "Quest:倒霉的占卜师(MQ13)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ13"
     ],
-    "rewards": "130,000 Gold Pieces, 500× Stardust, 100× Cherry Pie",
+    "rewards": "130,000 金币, 500× 星尘, 100× 樱桃馅饼",
     "steps": [
       {
         "id": "0",
@@ -1029,9 +1029,9 @@
             "id": "0",
             "goals": [],
             "condition_goals": [
-              "敏捷技巧 Climbing Lv.20",
-              "敏捷技巧 Jumping Lv.20",
-              "敏捷技巧 Evading Lv.20"
+              "灵巧技巧 攀爬 Lv.20",
+              "灵巧技巧 跳跃 Lv.20",
+              "灵巧技巧 躲避 Lv.20"
             ],
             "costs_items": [],
             "costs_currencies": []
@@ -1045,8 +1045,8 @@
           {
             "id": "0",
             "goals": [
-              "击杀 6× Soulsmith Novice",
-              "击杀 6× Soulsmith Whelp"
+              "击杀 6× 初学炼魂师",
+              "击杀 6× 幼年炼魂师"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1061,9 +1061,9 @@
           {
             "id": "0",
             "goals": [
-              "占星观测 1× MQ14Ceedyr",
-              "占星观测 1× MQ14Iridan",
-              "占星观测 1× MQ14Syllia"
+              "星象学观测 1× 塞迪尔的指引之路",
+              "星象学观测 1× 艾丽丹的指引之路",
+              "星象学观测 1× 希里亚的指引之路"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1079,12 +1079,12 @@
     "name_zh": "寒地探秘",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:Starlit Sky(MQ14)"
+      "Quest:星光满天(MQ14)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ14"
     ],
-    "rewards": "160,000 Gold Pieces, 350× Yew Log, 2500× Coal, 100× Emerald",
+    "rewards": "160,000 金币, 350× 紫衫木, 2500× 煤炭, 100× 绿宝石",
     "steps": [
       {
         "id": "0",
@@ -1093,11 +1093,11 @@
           {
             "id": "0",
             "goals": [
-              "通过 Crafting 获取 1× Warm Hat",
-              "通过 Crafting 获取 1× Warm Body",
-              "通过 Crafting 获取 1× Warm Legs",
-              "通过 Crafting 获取 1× Warm Boots",
-              "通过 Crafting 获取 1× Warm Gloves"
+              "通过 制造 获取 1× 温暖帽",
+              "通过 制造 获取 1× 温暖背心",
+              "通过 制造 获取 1× 温暖护腿",
+              "通过 制造 获取 1× 温暖靴",
+              "通过 制造 获取 1× 温暖手套"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1106,7 +1106,7 @@
           {
             "id": "1",
             "goals": [
-              "生火燃烧 3× MapleLog"
+              "生火燃烧 3× 枫木"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1115,7 +1115,7 @@
           {
             "id": "2",
             "goals": [
-              "采矿 1× IcyDoorway"
+              "采矿 1× 寒冰之门"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1124,7 +1124,7 @@
           {
             "id": "3",
             "goals": [
-              "生火燃烧 3× MahoganyLog"
+              "生火燃烧 3× 桃花心木"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1133,7 +1133,7 @@
           {
             "id": "4",
             "goals": [
-              "采矿 1× IcyDoorway"
+              "采矿 1× 寒冰之门"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1142,7 +1142,7 @@
           {
             "id": "5",
             "goals": [
-              "生火燃烧 3× YewLog"
+              "生火燃烧 3× 紫衫木"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1151,7 +1151,7 @@
           {
             "id": "6",
             "goals": [
-              "采矿 1× IcyDoorway"
+              "采矿 1× 寒冰之门"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1166,7 +1166,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 1× Ice Yeti"
+              "击杀 1× 冰霜雪人"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1182,12 +1182,12 @@
     "name_zh": "修船出海",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:Cold Plunge(MQ15)"
+      "Quest:寒地探秘(MQ15)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ15"
     ],
-    "rewards": "160,000 Gold Pieces, 25× Eagle Nest, 250× Elk Hide, 250× Runite Bar",
+    "rewards": "160,000 金币, 25× 鹰巢, 250× 马鹿皮, 250× 符文锭",
     "steps": [
       {
         "id": "0",
@@ -1196,9 +1196,9 @@
           {
             "id": "0",
             "goals": [
-              "农耕种植 1× Corn",
-              "农耕种植 1× Watermelon",
-              "农耕种植 1× Tomato"
+              "农务种植 1× 玉米",
+              "农务种植 1× 西瓜",
+              "农务种植 1× 番茄"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1213,7 +1213,7 @@
           {
             "id": "0",
             "goals": [
-              "Smithing 制作 1× ShipKeelRepair"
+              "锻造 制作 1× 船龙骨修理工具"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1228,7 +1228,7 @@
           {
             "id": "0",
             "goals": [
-              "Crafting 制作 1× ShipSailRepair"
+              "制造 制作 1× 船帆修理工具"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1244,12 +1244,12 @@
     "name_zh": "沉没之塔",
     "category": "MelvorBase:Act2",
     "requirements": [
-      "Quest:Ship Shape(MQ16)"
+      "Quest:修船出海(MQ16)"
     ],
     "prereq_quests": [
       "MelvorBase:MQ16"
     ],
-    "rewards": "300,000 Gold Pieces, 2000× Stardust, 500× Dawnsteel Bar, 400× Lasagna, 100× Sporlyle Herb Seed, 2000× Dawnsteel Arrows, 4000× Decay Rune",
+    "rewards": "300,000 金币, 2000× 星尘, 500× 黎明钢锭, 400× 千层面, 100× 斯波里尔草种子, 2000× 黎明钢箭矢, 4000× 衰败符文",
     "steps": [
       {
         "id": "0",
@@ -1259,7 +1259,7 @@
             "id": "0",
             "goals": [],
             "condition_goals": [
-              "占星 Syllia 解锁主节点 ≥ 2"
+              "星象学 希里亚 解锁主节点 ≥ 2"
             ],
             "costs_items": [],
             "costs_currencies": []
@@ -1273,9 +1273,9 @@
           {
             "id": "0",
             "goals": [
-              "击杀 10× Melee Amalgamation",
-              "击杀 10× Ranged Amalgamation",
-              "击杀 10× Magic Amalgamation"
+              "击杀 10× 近战融合体",
+              "击杀 10× 远程融合体",
+              "击杀 10× 魔法融合体"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1290,7 +1290,7 @@
           {
             "id": "0",
             "goals": [
-              "通过 Herblore 获取 1× Potion of Rebirth"
+              "通过 草药学 获取 1× 重生药水"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1305,7 +1305,7 @@
           {
             "id": "0",
             "goals": [
-              "敏捷完成 1× FleshboundPassage"
+              "灵巧完成 1× 血肉通道"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1314,7 +1314,7 @@
           {
             "id": "1",
             "goals": [
-              "敏捷完成 1× SinewChasm"
+              "灵巧完成 1× 筋腱裂谷"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1329,7 +1329,7 @@
           {
             "id": "0",
             "goals": [
-              "击杀 1× Talm"
+              "击杀 1× 塔尔姆"
             ],
             "condition_goals": [],
             "costs_items": [],
@@ -1346,7 +1346,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1393,7 +1393,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1476,7 +1476,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1559,7 +1559,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1642,7 +1642,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1707,7 +1707,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1772,7 +1772,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1855,7 +1855,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -1920,7 +1920,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2021,7 +2021,7 @@
     "category": "MelvorBase:MainQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2086,7 +2086,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2099,7 +2099,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2112,7 +2112,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2131,7 +2131,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2144,7 +2144,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2161,7 +2161,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2174,7 +2174,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2187,7 +2187,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2206,7 +2206,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2219,7 +2219,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2236,7 +2236,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2249,7 +2249,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2262,7 +2262,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2281,7 +2281,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2294,7 +2294,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2313,7 +2313,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2326,7 +2326,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2343,7 +2343,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2356,7 +2356,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2369,7 +2369,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2388,7 +2388,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2401,7 +2401,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2420,7 +2420,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2433,7 +2433,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2450,7 +2450,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2463,7 +2463,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2476,7 +2476,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2495,7 +2495,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2508,7 +2508,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2527,7 +2527,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2540,7 +2540,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2559,7 +2559,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2572,7 +2572,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2589,7 +2589,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2602,7 +2602,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2615,7 +2615,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2634,7 +2634,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2647,7 +2647,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2666,7 +2666,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2679,7 +2679,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2698,7 +2698,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2711,7 +2711,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2728,7 +2728,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2741,7 +2741,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2754,7 +2754,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2773,7 +2773,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2786,7 +2786,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2805,7 +2805,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2818,7 +2818,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2837,7 +2837,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2850,7 +2850,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2867,7 +2867,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -2880,7 +2880,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2893,7 +2893,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2912,7 +2912,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2925,7 +2925,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2944,7 +2944,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2957,7 +2957,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -2976,7 +2976,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -2989,7 +2989,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3006,7 +3006,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -3019,7 +3019,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3032,7 +3032,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3051,7 +3051,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3064,7 +3064,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3083,7 +3083,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3096,7 +3096,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3115,7 +3115,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3128,7 +3128,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3145,7 +3145,7 @@
     "category": "MelvorBase:SideQuests",
     "requirements": [],
     "prereq_quests": [],
-    "rewards": "69 Gold Pieces",
+    "rewards": "69 金币",
     "steps": [
       {
         "id": "0",
@@ -3158,7 +3158,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3171,7 +3171,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3190,7 +3190,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3203,7 +3203,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3222,7 +3222,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3235,7 +3235,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3254,7 +3254,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3267,7 +3267,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],
@@ -3286,7 +3286,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:NormalLog",
-                "name": "Normal Log",
+                "name": "普通原木",
                 "qty": 1
               }
             ],
@@ -3299,7 +3299,7 @@
             "costs_items": [
               {
                 "item": "MelvorBase:OakLog",
-                "name": "Oak Log",
+                "name": "橡木",
                 "qty": 1
               }
             ],

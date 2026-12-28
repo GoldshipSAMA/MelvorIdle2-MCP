@@ -60,6 +60,7 @@ namespace Melvor2Bridge
                     var skEntry = new Dictionary<string, object>
                     {
                         ["id"] = Bridge.Prop(entity, "Id")?.ToString(),
+                        ["name"] = Bridge.ZhOf(sname),
                         ["level"] = level,
                         ["xp"] = (long)xp
                     };
@@ -101,6 +102,7 @@ namespace Melvor2Bridge
                     var item = new Dictionary<string, object>
                     {
                         ["entity"] = Bridge.Prop(entity, "Id")?.ToString(),
+                        ["entity_name"] = Bridge.EntityName(entity),
                         ["component"] = Bridge.Prop(action, "Id")?.ToString(),
                         ["action"] = Bridge.NameOf(desc),
                         ["action_id"] = Bridge.Prop(desc, "Id")?.ToString(),
@@ -191,10 +193,12 @@ namespace Melvor2Bridge
                 {
                     var item = Bridge.Prop(st, "Item");
                     var id = Bridge.Prop(item, "Id")?.ToString();
-                    var name = Bridge.NameOf(item);
+                    var rawName = Bridge.NameOfRaw(item);
+                    var name = Bridge.ZhOf(rawName);
                     var qty = Convert.ToInt32(Bridge.Prop(st, "Quantity") ?? 0);
                     if (f != null
                         && (id == null || id.IndexOf(f, StringComparison.OrdinalIgnoreCase) < 0)
+                        && (rawName == null || rawName.IndexOf(f, StringComparison.OrdinalIgnoreCase) < 0)
                         && (name == null || name.IndexOf(f, StringComparison.OrdinalIgnoreCase) < 0))
                         continue;
                     list.Add(new Dictionary<string, object>
@@ -330,10 +334,12 @@ namespace Melvor2Bridge
                 foreach (var entity in all)
                 {
                     var eid = Bridge.Prop(entity, "Id")?.ToString() ?? "";
-                    var ename = entity.GetType().Name;
+                    var enameRaw = entity.GetType().Name;
+                    var ename = Bridge.EntityName(entity);
                     if (needle != null
                         && eid.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0
-                        && ename.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0)
+                        && enameRaw.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0
+                        && (ename == null || ename.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0))
                         continue;
 
                     var comps = Bridge.Prop(entity, "Components") as IDictionary;
@@ -878,9 +884,11 @@ namespace Melvor2Bridge
                     var eid = Bridge.Prop(entity, "Id")?.ToString() ?? "";
                     var sname = entity.GetType().Name;
                     if (sname.EndsWith("Entity")) sname = sname.Substring(0, sname.Length - 6);
+                    var snameZh = Bridge.ZhOf(sname);
                     if (needle != null
                         && sname.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0
-                        && eid.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0)
+                        && eid.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0
+                        && (snameZh == null || snameZh.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0))
                         continue;
 
                     var mg = comps["MasteryGuild"];
@@ -922,6 +930,7 @@ namespace Melvor2Bridge
                     {
                         ["entity"] = eid,
                         ["skill"] = sname,
+                        ["skill_name"] = snameZh,
                         ["rank_number"] = rankNum,
                         ["rank_name"] = Bridge.NameOf(curRank),
                         ["points"] = curPts,
@@ -965,10 +974,12 @@ namespace Melvor2Bridge
             {
                 var cData = Bridge.Prop(ac, "Constellation");
                 var cid = Bridge.Prop(cData, "Id")?.ToString() ?? "";
-                var cname = Bridge.NameOf(cData);
+                var cnameRaw = Bridge.NameOfRaw(cData) ?? "";
+                var cname = Bridge.ZhOf(cnameRaw);
                 if (needle != null
                     && cid.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0
-                    && cname.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0)
+                    && cnameRaw.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0
+                    && (cname == null || cname.IndexOf(needle, StringComparison.OrdinalIgnoreCase) < 0))
                     continue;
 
                 double knowledge = Convert.ToDouble(Bridge.Prop(ac, "Knowledge") ?? 0.0);

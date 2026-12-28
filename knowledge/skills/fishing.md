@@ -1,30 +1,30 @@
-# Fishing（钓鱼）
+# 钓鱼（Fishing）
 
 > 实体 ID：`MelvorBase:Fishing` | 组件：`Action` | 钓点：24
 
 | ID | 名称 | 区域 | 等级 | 经验 | 间隔(s) | 鱼率 | 鱼获池 | 特殊掉落 |
 |---|---|---|---|---|---|---|---|---|
-| `MelvorBase:ShallowPools` | Shallow Pools | ShallowShores | 1 | 8 | 4.0-8.0 | 80% | Raw Shrimp(w=1) | Bait Box (1%) |
-| `MelvorBase:CalmShallows` | Calm Shallows | ShallowShores | 6 | 13 | 5.0-11.0 | 80% | Raw Sardine(w=1), Raw Shrimp(w=1) | Pearl Clam (0.5%) |
-| `MelvorBase:QuietBend` | Quiet Bend | ShrapnelRiver | 12 | 17 | 6.0-12.0 | 80% | Raw Herring(w=1) | 3× Rope (3%) |
-| `MelvorBase:DockWaters` | Dock Waters | LemvorPier | 18 | 25 | 5.0-17.0 | 80% | Raw Perch(w=1) | Seaweed Clump (0.7%), 3× Bait Box (2%) |
-| `MelvorBase:PebbleBank` | Pebble Bank | ShrapnelRiver | 23 | 35 | 8.0-16.0 | 90% | Raw Herring(w=4), Raw Trout(w=5) | Rusty Ancient Dagger (0.5%) |
-| `MelvorBase:WindsweptShores` | Windswept Shores | WindyCoastline | 27 | 16 | 2.0-10.0 | 90% | Raw Mackerel(w=1) | Steadfast Net (0.2%) |
-| `MelvorBase:PierWalk` | Pier Walk | LemvorPier | 32 | 42 | 6.0-18.0 | 80% | Raw Perch(w=1), Raw Pike(w=1) | Lemon Chest (0.5%) |
-| `MelvorBase:MoonlitStream` | Moonlit Stream | ShrapnelRiver | 35 | 22 | 6.0-12.0 | 90% | Raw Moonlight Minnow(w=1) | Moonlight Charm (0.1%) |
-| `MelvorBase:RapidRuns` | Rapid Runs | ShrapnelRiver | 39 | 54 | 9.0-17.0 | 90% | Raw Trout(w=2), Raw Salmon(w=3) | Shrapnel Repellent Gloves (0.2%) |
-| `MelvorBase:RockyShores` | Rocky Shores | ShallowShores | 44 | 68 | 6.0-22.0 | 90% | Raw Sardine(w=4), Raw Lobster(w=5) | Seashell Necklace (0.1%) |
-| `MelvorBase:ShimmeringDepths` | Shimmering Depths | GlowingDepths | 49 | 34 | 4.0-10.0 | 100% | Raw Glowfin(w=1) | 2× Glow Spore, Glowstone Ring (0.02%) |
-| `MelvorBase:SeaEdge` | Sea Edge | LemvorPier | 55 | 96 | 9.0-19.0 | 90% | Raw Sea Bream(w=1) | Seaweed Clump (3%) |
-| `MelvorBase:WindyBay` | Windy Bay | WindyCoastline | 62 | 77 | 5.0-15.0 | 90% | Raw Mackerel(w=4), Raw Cod(w=5) |  |
-| `MelvorBase:GustyCliffside` | Gusty Cliffside | WindyCoastline | 67 | 134 | 10.0-18.0 | 90% | Raw Mackerel(w=2), Raw Cod(w=3), Raw Sea Bass(w=4) | Torn Ancient Sailcloth (0.05%) |
-| `MelvorBase:LifebinderPool` | Lifebinder Pool | LifebinderPool | 69 | 129 | 20.0-60.0 | 100% | Raw Soulfin(w=1) |  |
-| `MelvorBase:VibrantShallows` | Vibrant Shallows | CoralReef | 73 | 152 | 11.0-19.0 | 90% | Raw Lionfish(w=1) | 4× Bait Box (2%) |
-| `MelvorBase:MidnightCove` | Midnight Cove | WindyCoastline | 75 | 129 | 10.0-17.0 | 80% | Raw Striped Mullet(w=1) | 25× Rope (1.5%) |
-| `MelvorBase:GlowingRift` | Glowing Rift | GlowingDepths | 78 | 207 | 13.0-23.0 | 100% | Raw Glowfin(w=2), Raw Glowing Jellyfish(w=3) | 10× Glow Spore, Deep Sea Glowstone (0.01%) |
-| `MelvorBase:TunaRun` | Tuna Run | OpenOcean | 82 | 209 | 12.0-22.0 | 80% | Raw Tuna(w=1) | Seaweed Clump (2%) |
-| `MelvorBase:SharkCove` | Shark Cove | CoralReef | 88 | 282 | 17.0-25.0 | 90% | Raw Shark(w=1) | Shark Tooth Necklace (0.01%) |
-| `MelvorBase:LuminousAbyss` | Luminous Abyss | GlowingDepths | 93 | 285 | 14.0-26.0 | 100% | Raw Glowing Jellyfish(w=1), Raw Glowing Squid(w=4) | 15× Glow Spore, Lost Fishing Ring (0.01%) |
-| `MelvorBase:BountifulCorals` | Bountiful Corals | CoralReef | 95 | 315 | 18.0-26.0 | 90% | Raw Lionfish(w=2), Raw Shark(w=3), Raw Giant Eel(w=4) | Rainbow Coral (0.01%) |
-| `MelvorBase:SunlitStretch` | Sunlit Stretch | OpenOcean | 96 | 358 | 19.0-29.0 | 90% | Raw Tuna(w=2), Raw Manta Ray(w=7) | Shimmering Scale Ring (0.01%) |
-| `MelvorBase:DeepBlue` | Deep Blue | OpenOcean | 98 | 409 | 22.0-30.0 | 100% | Raw Manta Ray(w=9), Raw Whale(w=1) | Barnacle Covered Chest (0.15%) |
+| `MelvorBase:ShallowPools` | 浅水潭 | ShallowShores | 1 | 8 | 4.0-8.0 | 80% | 生虾(w=1) | 诱饵盒 (1%) |
+| `MelvorBase:CalmShallows` | 平静浅滩 | ShallowShores | 6 | 13 | 5.0-11.0 | 80% | 生沙丁鱼(w=1), 生虾(w=1) | 珍珠蛤 (0.5%) |
+| `MelvorBase:QuietBend` | 静谧河湾 | ShrapnelRiver | 12 | 17 | 6.0-12.0 | 80% | 生鲱鱼(w=1) | 3× 绳索 (3%) |
+| `MelvorBase:DockWaters` | 码头水域 | LemvorPier | 18 | 25 | 5.0-17.0 | 80% | 生鲈鱼(w=1) | 海草丛 (0.7%), 3× 诱饵盒 (2%) |
+| `MelvorBase:PebbleBank` | 卵石滩 | ShrapnelRiver | 23 | 35 | 8.0-16.0 | 90% | 生鲱鱼(w=4), 生鳟鱼(w=5) | 生锈的古代匕首 (0.5%) |
+| `MelvorBase:WindsweptShores` | 风蚀海岸 | WindyCoastline | 27 | 16 | 2.0-10.0 | 90% | 生鲭鱼(w=1) | 坚固的网 (0.2%) |
+| `MelvorBase:PierWalk` | 码头栈道 | LemvorPier | 32 | 42 | 6.0-18.0 | 80% | 生鲈鱼(w=1), 生狗鱼(w=1) | 柠檬宝箱 (0.5%) |
+| `MelvorBase:MoonlitStream` | 月光溪流 | ShrapnelRiver | 35 | 22 | 6.0-12.0 | 90% | 生月光鲦鱼(w=1) | 月光护身符 (0.1%) |
+| `MelvorBase:RapidRuns` | 湍急河段 | ShrapnelRiver | 39 | 54 | 9.0-17.0 | 90% | 生鳟鱼(w=2), 生鲑鱼(w=3) | 防破片手套 (0.2%) |
+| `MelvorBase:RockyShores` | 岩石海岸 | ShallowShores | 44 | 68 | 6.0-22.0 | 90% | 生沙丁鱼(w=4), 生龙虾(w=5) | 贝壳项链 (0.1%) |
+| `MelvorBase:ShimmeringDepths` | 波光深处 | GlowingDepths | 49 | 34 | 4.0-10.0 | 100% | 生荧光鳍鱼(w=1) | 2× 荧光孢子, 发光石戒指 (0.02%) |
+| `MelvorBase:SeaEdge` | 海边 | LemvorPier | 55 | 96 | 9.0-19.0 | 90% | 生海鲷(w=1) | 海草丛 (3%) |
+| `MelvorBase:WindyBay` | 风啸海湾 | WindyCoastline | 62 | 77 | 5.0-15.0 | 90% | 生鲭鱼(w=4), 生鳕鱼(w=5) |  |
+| `MelvorBase:GustyCliffside` | 狂风崖岸 | WindyCoastline | 67 | 134 | 10.0-18.0 | 90% | 生鲭鱼(w=2), 生鳕鱼(w=3), 生海鲈鱼(w=4) | 破损的古代帆布 (0.05%) |
+| `MelvorBase:LifebinderPool` | 生命缚誓者之池 | LifebinderPool | 69 | 129 | 20.0-60.0 | 100% | 生魂鳍鱼(w=1) |  |
+| `MelvorBase:VibrantShallows` | 生机浅滩 | CoralReef | 73 | 152 | 11.0-19.0 | 90% | 生狮子鱼(w=1) | 4× 诱饵盒 (2%) |
+| `MelvorBase:MidnightCove` | 午夜海湾 | WindyCoastline | 75 | 129 | 10.0-17.0 | 80% | 生鲻鱼(w=1) | 25× 绳索 (1.5%) |
+| `MelvorBase:GlowingRift` | 荧光裂隙 | GlowingDepths | 78 | 207 | 13.0-23.0 | 100% | 生荧光鳍鱼(w=2), 生发光水母(w=3) | 10× 荧光孢子, 深海发光石 (0.01%) |
+| `MelvorBase:TunaRun` | 金枪鱼洄游区 | OpenOcean | 82 | 209 | 12.0-22.0 | 80% | 生金枪鱼(w=1) | 海草丛 (2%) |
+| `MelvorBase:SharkCove` | 鲨鱼湾 | CoralReef | 88 | 282 | 17.0-25.0 | 90% | 生鲨鱼(w=1) | 鲨鱼牙项链 (0.01%) |
+| `MelvorBase:LuminousAbyss` | 辉光深渊 | GlowingDepths | 93 | 285 | 14.0-26.0 | 100% | 生发光水母(w=1), 生发光乌贼(w=4) | 15× 荧光孢子, 失落钓鱼戒指 (0.01%) |
+| `MelvorBase:BountifulCorals` | 丰饶珊瑚礁 | CoralReef | 95 | 315 | 18.0-26.0 | 90% | 生狮子鱼(w=2), 生鲨鱼(w=3), 生巨鳗(w=4) | 彩虹珊瑚 (0.01%) |
+| `MelvorBase:SunlitStretch` | 阳光水域 | OpenOcean | 96 | 358 | 19.0-29.0 | 90% | 生金枪鱼(w=2), 生蝠鲼(w=7) | 闪耀鳞片戒指 (0.01%) |
+| `MelvorBase:DeepBlue` | 深蓝海域 | OpenOcean | 98 | 409 | 22.0-30.0 | 100% | 生蝠鲼(w=9), 生鲸鱼(w=1) | 覆盖藤壶的宝箱 (0.15%) |

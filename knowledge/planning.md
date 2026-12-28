@@ -25,9 +25,9 @@
 |---|---|---|
 | **任务制作/破墙/击杀步**（如 `CanyonSupport`、`FortressWall2`） | `{"quest_step_done": {"quest": "MelvorBase:MQ5", "step": "2"}}` | **严禁用 `action_count`**！多步工匠（`Steps>1`）与伐木墙（`BaseMaxHealth>1`）每次子步/挥斧都计 1 次 `action_count`，会提前 10×–50× 中断；且 **`step` 必须是字符串 `"0"/"1"/"2"`**（不可写数字 `0`） |
 | **任务中段单步**（如 MQ6 `FortressWall1`、`ReinforcedWoodcuttersAxe`） | 破墙用 `{"item_gained": {"item": "MelvorBase:WillowLog", "amount": 20}, "until_exhausted": true}`；造单件用 `{"item_qty": {"item": "MelvorBase:ReinforcedWoodcuttersAxe", "gte": 1}}` | 仓库已有旧存货时，任务制造 Goal **只计该 Task 激活后的新增量**，用 `quest_step_done` 或 `item_gained`，勿用 `item_qty` |
-| **下游依赖的前置备料/冲级步**（如凑 200 锭买工具、冲 Smithing 50 解占星） | `{"item_qty": {"item": "MelvorBase:AdamantiteBar", "gte": 200}, "until_exhausted": true}` 或 `{"skill_level": {"skill": "MelvorBase:Smithing", "gte": 50}}` | **勿在 `until_mode:"any"` 下混加过短的 `duration_seconds` 或 `action_count`**，否则提前超时会导致下游 `shop_buy` / `astrology_unlock_node` 全部失败 |
+| **下游依赖的前置备料/冲级步**（如凑 200 锭买工具、冲 Smithing 50 解星象学） | `{"item_qty": {"item": "MelvorBase:AdamantiteBar", "gte": 200}, "until_exhausted": true}` 或 `{"skill_level": {"skill": "MelvorBase:Smithing", "gte": 50}}` | **勿在 `until_mode:"any"` 下混加过短的 `duration_seconds` 或 `action_count`**，否则提前超时会导致下游 `shop_buy` / `astrology_unlock_node` 全部失败 |
 | **单步配方定次/清库存**（如烧木、单步熔炼、烹饪） | `{"item_gained": {"item": "...", "amount": 100}, "until_exhausted": true}` 或纯清仓 `{"until_exhausted": true}` | 多步护甲/武器（`Steps: 4–8`）同样用 `item_qty` / `item_gained` / `skill_level` / `duration_seconds`，勿用 `action_count` |
-| **纯定时挂机 / 战斗击杀 / 地下城** | `{"duration_seconds": 3600}` / `{"kill_count": 10}` / `{"dungeon_count": 3}` | 战斗/偷窃/灵巧步必须配 `select_food` + `safety` |
+| **纯定时挂机 / 战斗击杀 / 地下城** | `{"duration_seconds": 3600}` / `{"kill_count": 10}` / `{"dungeon_count": 3}` | 战斗/扒窃/灵巧步必须配 `select_food` + `safety` |
 
 ### 2. 简易正反示例
 
@@ -44,7 +44,7 @@
 ```
 
 ```json
-// ✅ 正确：前置冲级 + 买商店 + 解占星（不加过短 action_count/duration 截断）
+// ✅ 正确：前置冲级 + 买商店 + 解星象学（不加过短 action_count/duration 截断）
 [
   {
     "label": "锻造冲破 Smithing Lv.50",
@@ -53,7 +53,7 @@
     "until": { "skill_level": { "skill": "MelvorBase:Smithing", "gte": 50 }, "until_exhausted": true }
   },
   { "label": "买锻造仓库 II", "op": "shop_buy", "params": { "purchase": "MelvorBase:BankSpaceSmithing2", "skip_if_purchased": true } },
-  { "label": "解占星 IridanA3", "op": "astrology_unlock_node", "params": { "constellation": "MelvorBase:Iridan", "node": "MelvorBase:IridanA3", "skip_if_unlocked": true } }
+  { "label": "解星象学 IridanA3", "op": "astrology_unlock_node", "params": { "constellation": "MelvorBase:Iridan", "node": "MelvorBase:IridanA3", "skip_if_unlocked": true } }
 ]
 ```
 
@@ -68,7 +68,7 @@
 - `action_count` / `sub_action_count`: **仅适用于 1 步配方或纯计时外计数**；多步工匠（`Steps>1`）与多血量伐木禁止用来计成品数！
 
 ### 4. 其他高频避坑清单
-- **占星解锁**：`free_minor_slots > 0` 不等于可解锁——每个节点有独立技能等级门槛！必须只解锁 `get_astrology()` 返回的 `unlockable_minor_nodes` / `unlockable_major_nodes`（或在计划前段先练满等级），并带 `skip_if_unlocked: true`。
+- **星象学解锁**：`free_minor_slots > 0` 不等于可解锁——每个节点有独立技能等级门槛！必须只解锁 `get_astrology()` 返回的 `unlockable_minor_nodes` / `unlockable_major_nodes`（或在计划前段先练满等级），并带 `skip_if_unlocked: true`。
 - **商店购买**：游戏已下架 38 个旧版一体工具 ID（如 `MithrilPickaxe`、`SteelFishingRod`），只用 `get_live_shop()` 或 `search_knowledge(..., kind="shop")` 中的在售 ID，并带 `skip_if_purchased: true`（可配 `buy_prereqs: true`）。
 - **装备穿戴**：穿戴前核实等级门槛（如 Steel 武器需 Attack 30、Steel 防具需 Defence 30、Mithril 需 40）；部分烹饪品需高 Cooking（如 `Tuna` 需 Cooking 82，未达标时可直接 `bank_sell` 生鱼）。
 - **任务配方显隐**：带 `DisplayRequirements: QuestStepActive` 的配方（如 `SteelRockAnchor`、`ReinforcedWoodcuttersAxe`）必须等对应任务 Step/Task 变为 `Active` 后才能启动。
@@ -85,11 +85,11 @@
    - **Rank 5（40%）**：额外解锁 **+1 工具带槽位 + 10% XP**。
 3. **工具带、套装与商店**：优先顺序 `Auto-Eat` → `Bank Capacity`（防爆仓）→ 工具配件升级（`*Head`/`*Handle`/`*Pole`/`*Reel` + `equip_tool`）→ 技能套装（3 件套触发，见 `skills:upgrades`）。
 4. **全局永久加成**：
-   - **占星**：次节点按累计知识给槽（不扣知识），每解 4 个次节点赠 1 个主节点名额；点出高 ROI 节点。
-   - **生火篝火 & 祈祷核心**：挂生火前 `firemaking_bonfire_add` 续篝火；Lv.72/82 可烧 `BlessedCore` / `BlessedIronCore`。
-   - **狩猎 / 偷窃 / 敏捷**：狩猎支持 `start_action` 直传 `trap` / `use_bait` / `auto_swap`；偷窃注意眩晕扣血；敏捷注意 Max Hit 死亡风险。
+   - **星象学**：次节点按累计知识给槽（不扣知识），每解 4 个次节点赠 1 个主节点名额；点出高 ROI 节点。
+   - **生火篝火 & 祝福核心**：挂生火前 `firemaking_bonfire_add` 续篝火；Lv.72/82 可烧 `BlessedCore` / `BlessedIronCore`。
+   - **狩猎 / 扒窃 / 灵巧**：狩猎支持 `start_action` 直传 `trap` / `use_bait` / `auto_swap`；扒窃注意眩晕扣血；灵巧注意 Max Hit 死亡风险。
 5. **被动零占位技能（Farming & Ranching）**：完全不占主动作槽！队列开头及每 2–3 小时穿插：`farming_harvest_all` → `farming_plant_all` → `farming_water_all` → `ranching_maintain`（可扩建围栏/升阶/买动物）。
-6. **战斗 / 灵巧 / 偷窃安全守卫（Proactive Auto-Eat）**：
+6. **战斗 / 灵巧 / 扒窃安全守卫（Proactive Auto-Eat）**：
    - 游戏内置 Auto-Eat 默认仅在 **25% Max HP**（2 档 30% / 3 档 35%）触发。**灵巧障碍 Max Hit 常高于内置血线，单靠内置会暴毙并销毁工具带装备！**
    - 优先选 `Max Hit < 内置血线` 的赛道；若 `内置血线 ≤ Max Hit < Max HP`，必须先 `select_food` 并开启主动进食：
      ```json
@@ -114,7 +114,7 @@
   },
   "steps": [
     { "label": "农田收割", "op": "farming_harvest_all" },
-    { "label": "牧场维护", "op": "ranching_maintain" },
+    { "label": "畜牧维护", "op": "ranching_maintain" },
     {
       "label": "长周期保底：远洋钓场 TunaRun 2h",
       "op": "start_action",
